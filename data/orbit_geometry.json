@@ -1,0 +1,64 @@
+{
+  "source_amplitude_ratio": "67/900",
+  "speed_ratio": "9/40",
+  "inflection_threshold": "81/1600",
+  "beats_per_return": 49,
+  "reference_inflections_exact": 98,
+  "beat_phase_of_inflections": [
+    0.17561467412041784,
+    0.8243853258795821
+  ],
+  "turning_number": 9,
+  "convergence": [
+    {
+      "samples_per_beat": 32,
+      "sample_count": 1568,
+      "curvature_max_abs_error": 7.776214067423126e-05,
+      "inflections_by_stencil": 98,
+      "position_winding": 9.0,
+      "tangent_winding": 9.0
+    },
+    {
+      "samples_per_beat": 64,
+      "sample_count": 3136,
+      "curvature_max_abs_error": 4.8709713142969235e-06,
+      "inflections_by_stencil": 98,
+      "position_winding": 9.0,
+      "tangent_winding": 9.000000000000002
+    },
+    {
+      "samples_per_beat": 128,
+      "sample_count": 6272,
+      "curvature_max_abs_error": 3.0460912592289446e-07,
+      "inflections_by_stencil": 98,
+      "position_winding": 9.0,
+      "tangent_winding": 9.000000000000002
+    }
+  ],
+  "controls": [
+    {
+      "amplitude_ratio": 0.025,
+      "position_winding": 9.0,
+      "tangent_winding": 9.000000000000002,
+      "curvature_sign_changes": 0
+    },
+    {
+      "amplitude_ratio": 0.1,
+      "position_winding": 9.000000000000002,
+      "tangent_winding": 9.000000000000002,
+      "curvature_sign_changes": 98
+    },
+    {
+      "amplitude_ratio": 0.4,
+      "position_winding": 9.000000000000002,
+      "tangent_winding": -40.0,
+      "curvature_sign_changes": 0
+    },
+    {
+      "amplitude_ratio": 1.4,
+      "position_winding": -40.0,
+      "tangent_winding": -40.00000000000001,
+      "curvature_sign_changes": 0
+    }
+  ]
+}

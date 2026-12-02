@@ -1,0 +1,151 @@
+{
+  "result": "passed",
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0"
+  },
+  "clean_inputs": "Eight analysis scripts and sources/source_parameters.json; output folders initially empty.",
+  "scripts_completed": [
+    "source_return",
+    "source_figures",
+    "orbit_geometry",
+    "model_study",
+    "model_inverse",
+    "model_packets",
+    "relational",
+    "null_lift"
+  ],
+  "comparison": "Exact schemas, integer and symbolic values; all finite floating values within absolute_tolerance + relative_tolerance * abs(reference). Software version metadata excluded.",
+  "absolute_tolerance": 3e-08,
+  "relative_tolerance": 2e-06,
+  "numerical_records": {
+    "model_band_balanced.csv": {
+      "compared_floats": 3244,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 811
+    },
+    "model_band_reference.csv": {
+      "compared_floats": 3244,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 811
+    },
+    "model_geometry.csv": {
+      "compared_floats": 5005,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 1001
+    },
+    "model_inverse_heldout.csv": {
+      "compared_floats": 4804,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 1201
+    },
+    "model_inverse_summary.json": {
+      "compared_floats": 74,
+      "exact_values": 17,
+      "max_abs_difference": 0.0
+    },
+    "model_inverse_training.csv": {
+      "compared_floats": 8005,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 1601
+    },
+    "model_inverse_trials.csv": {
+      "compared_floats": 4207,
+      "exact_values": 601,
+      "max_abs_difference": 0.0,
+      "data_rows": 601
+    },
+    "model_packets.csv": {
+      "compared_floats": 6010,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 601
+    },
+    "model_packets_summary.json": {
+      "compared_floats": 36,
+      "exact_values": 42,
+      "max_abs_difference": 0.0
+    },
+    "model_stripe.csv": {
+      "compared_floats": 23807,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 3401
+    },
+    "model_summary.json": {
+      "compared_floats": 76,
+      "exact_values": 1,
+      "max_abs_difference": 0.0
+    },
+    "null_lift.csv": {
+      "compared_floats": 7224,
+      "exact_values": 1204,
+      "max_abs_difference": 0.0,
+      "data_rows": 1204
+    },
+    "null_lift.json": {
+      "compared_floats": 14,
+      "exact_values": 5,
+      "max_abs_difference": 0.0
+    },
+    "orbit_geometry.csv": {
+      "compared_floats": 4004,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 1001
+    },
+    "orbit_geometry.json": {
+      "compared_floats": 23,
+      "exact_values": 19,
+      "max_abs_difference": 0.0
+    },
+    "relational.csv": {
+      "compared_floats": 4810,
+      "exact_values": 962,
+      "max_abs_difference": 0.0,
+      "data_rows": 962
+    },
+    "relational.json": {
+      "compared_floats": 14,
+      "exact_values": 6,
+      "max_abs_difference": 0.0
+    },
+    "source_axis_scan.csv": {
+      "compared_floats": 72,
+      "exact_values": 0,
+      "max_abs_difference": 0.0,
+      "data_rows": 36
+    },
+    "source_radius_scan.csv": {
+      "compared_floats": 78,
+      "exact_values": 10,
+      "max_abs_difference": 0.0,
+      "data_rows": 11
+    },
+    "source_results.json": {
+      "compared_floats": 98,
+      "exact_values": 16,
+      "max_abs_difference": 0.0
+    }
+  },
+  "scientific_pngs_regenerated_and_decoded": [
+    "model_bands.png",
+    "model_geometry.png",
+    "model_inverse.png",
+    "model_packets.png",
+    "null_lift.png",
+    "orbit_geometry.png",
+    "relational.png",
+    "source_modes.png",
+    "source_ring.png"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "periodic_length": 50.26548245743669,
+    "mode_offsets": [
+      -16,
+      -15,
+      -14,
+      -13,
+      -12,
+      -11,
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "k_spacing": 0.125,
+    "gaussian_sigma_k": 0.5,
+    "node_relation": "N_x = 8 k^2",
+    "time_range": [
+      0.0,
+      2.5645654315018716
+    ]
+  },
+  "runs": [
+    {
+      "central_k": 8,
+      "N_x": 512,
+      "a": 0.09817477042468103,
+      "central_ka": 0.7853981633974483,
+      "ray_final": 5.370356439526039,
+      "centroid_final": 4.9459847263214645,
+      "fractional_final_centroid_lag": 0.0790211446825357,
+      "max_fractional_difference_from_integrated_frozen_group": 0.0003097917790442375,
+      "max_abs_static_centroid_vs_exact": 3.254641001149139e-11
+    },
+    {
+      "central_k": 16,
+      "N_x": 2048,
+      "a": 0.02454369260617026,
+      "central_ka": 0.39269908169872414,
+      "ray_final": 5.370356439526039,
+      "centroid_final": 5.263494020448915,
+      "fractional_final_centroid_lag": 0.019898571031638047,
+      "max_fractional_difference_from_integrated_frozen_group": 2.7752914064108862e-05,
+      "max_abs_static_centroid_vs_exact": 5.0964565900812886e-11
+    },
+    {
+      "central_k": 32,
+      "N_x": 8192,
+      "a": 0.006135923151542565,
+      "central_ka": 0.19634954084936207,
+      "ray_final": 5.370356439526039,
+      "centroid_final": 5.343594046547883,
+      "fractional_final_centroid_lag": 0.004983355067679165,
+      "max_fractional_difference_from_integrated_frozen_group": 5.5054179569308665e-06,
+      "max_abs_static_centroid_vs_exact": 5.969980065856362e-11
+    },
+    {
+      "central_k": 64,
+      "N_x": 32768,
+      "a": 0.0015339807878856412,
+      "central_ka": 0.09817477042468103,
+      "ray_final": 5.370356439526039,
+      "centroid_final": 5.3636629381395045,
+      "fractional_final_centroid_lag": 0.0012463793533833084,
+      "max_fractional_difference_from_integrated_frozen_group": 1.3649415277621836e-06,
+      "max_abs_static_centroid_vs_exact": 6.252331985479032e-11
+    }
+  ],
+  "successive_log2_lag_ratios": [
+    -1.9895739142334683,
+    -1.9974755549204588,
+    -1.9993741306862627
+  ]
+}

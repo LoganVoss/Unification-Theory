@@ -1,0 +1,28 @@
+{
+  "engine": "151.0.7922.34",
+  "inputs": [
+    "data/source_results.json",
+    "data/relational.csv",
+    "data/relational.json"
+  ],
+  "comparison": {
+    "samples": 962,
+    "max": 7.993605777301127e-15,
+    "wrong": 0
+  },
+  "uniform_beat_samples": 40001,
+  "sampled_active_fraction": {
+    "0.47": 0.49041273968150795,
+    "0.235": 0.4816129596760081
+  },
+  "document_requests": 1,
+  "external_requests": 0,
+  "page_errors": [],
+  "checks": [
+    "reference, balanced and mean-preserving single mode",
+    "both interaction ranges",
+    "one beat and 49-beat windows",
+    "play, pause, scrub and complete-period endpoint",
+    "desktop 1220px and mobile 375px layout"
+  ]
+}

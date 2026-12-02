@@ -1,0 +1,268 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.82in,right=0.82in,top=0.84in,bottom=0.82in,headheight=15pt,headsep=16pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\definecolor{ink}{HTML}{112434}
+\definecolor{ocean}{HTML}{0B5E81}
+\definecolor{muted}{HTML}{466372}
+\definecolor{linec}{HTML}{A8CBD6}
+\hypersetup{colorlinks=true,urlcolor=ocean,linkcolor=ocean,pdftitle={Unification Theory},pdfsubject={Counter-rotating matter modes and the geometry of propagation},pdfauthor={Logan Voss},bookmarksnumbered=false}
+\graphicspath{{../figures/}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\footnotesize\color{muted}Unification Theory}
+\rhead{\sffamily\footnotesize\color{muted}Logan Voss}
+\lfoot{\sffamily\footnotesize\color{muted}Theoretical and computational physics\enspace /\enspace Research preprint}
+\rfoot{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 0.5pt}
+\setlength{\abovedisplayskip}{8pt}\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{6pt}
+\color{ink}\raggedbottom\setlength{\emergencystretch}{1.2em}
+\newcommand{\parthead}[3]{\clearpage\phantomsection\pdfbookmark[1]{#2}{#1}\vspace*{-5pt}{\sffamily\small\bfseries\color{ocean}#3\par}\vspace{2pt}{\LARGE\bfseries #2\par}\vspace{6pt}}
+\newcommand{\subh}[1]{\par\vspace{4pt}{\sffamily\normalsize\bfseries\color{ocean}#1}\par\vspace{-2pt}}
+\newcommand{\fig}[4]{\par\vspace{3pt}\begin{center}\includegraphics[width=\linewidth,height=#2,keepaspectratio]{#1}\end{center}\vspace{-7pt}{\small\sffamily\textbf{Figure #3.} #4\par}\vspace{4pt}}
+\newcommand{\ev}[2]{\href{https://github.com/LoganVoss/Unification-Theory/blob/main/#1}{#2}}
+\newcommand{\record}[2]{\par\vspace{2pt}{\small\sffamily\color{muted}Evidence\enspace\textperiodcentered\enspace\ev{#1}{#2}.}\par}
+\newcommand{\dd}{\mathrm{d}}
+\begin{document}
+\thispagestyle{empty}\pdfbookmark[0]{Unification Theory}{front}
+{\sffamily\small\bfseries\color{ocean}THEORETICAL AND COMPUTATIONAL PHYSICS\hfill 2 DECEMBER 2026\par}
+\vspace{6pt}{\color{linec}\hrule height 1pt}\vspace{15pt}
+{\fontsize{40}{43}\selectfont\bfseries Unification Theory\par}
+\vspace{4pt}{\Large Counter-rotating matter modes and the geometry of propagation\par}
+\vspace{7pt}{\large\sffamily Logan Voss}\hfill{\small\sffamily Research preprint\enspace /\enspace Version 1.0}\par
+\vspace{8pt}\includegraphics[width=\linewidth,height=2.68in,keepaspectratio,trim=0 206 0 206,clip]{header.jpg}\par
+{\sffamily\footnotesize\color{muted}Cover artwork by Logan Voss. Figures 1--9 show model calculations. Figure 10 uses published laboratory data.}\par
+\subh{Abstract}
+Can matter and the geometry it experiences be read from the same dynamical variables? Here matter modes are classical mechanical excitations. A planar oscillator with signed frequencies $+9/20$ and $-2$ gives a tractable answer. Its projected orbit has 49-fold rotational symmetry and 98 ordinary inflections. We recover a closed orbit for the nonlinear 49-anchor force by solving a single turning-angle condition. On a square array of these oscillators, a positive interaction makes the radial beat set the propagation metric of the array's own fluctuations. The locked beat and its dispersion-dependent coupling exclude the first parametric instability gap. A higher gap supports energy transfer with finite backreaction. Two noisy simulated probe traces recover the unordered carrier-mode magnitudes and predict a withheld wavelength with a normalized error of $0.117\%$ in a specified trial. A separate permutation-invariant interaction switches a 49-site network between one connected component and 49 isolated sites. An exact Einstein--scalar plane wave supplies a relativistic comparison with the same oscillator scale. These are analytic and computational results for specified dynamics. The experimental benchmark reprocesses 15,538 published condensate phase profiles. A direct test of the proposed coupling requires calibrated propagation and reciprocal energy exchange in the same array.
+\vfill{\small\sffamily\color{muted}Keywords\enspace\textperiodcentered\enspace emergent geometry, normal modes, analogue gravity, Floquet theory, dynamical graphs}\par
+{\color{linec}\hrule height .5pt}\vspace{4pt}
+{\sffamily\small\href{https://github.com/LoganVoss/Unification-Theory}{Research repository and reproducible evidence}\hfill Logan Voss}
+\parthead{modes}{The orbit contains two clocks}{01\quad /\quad SOURCE DYNAMICS}
+The starting observation is a thin, intricately folded ring in a plane. One oscillation of the visible radius takes only a forty-ninth of the time needed for the position and velocity to return together. Which of these clocks would a field coupled to the orbit actually measure?
+    
+Use complex position $Z=x+iy$, normalized time $t$ and unit mass. The source's harmonic reference combines a restoring force with a velocity-dependent force perpendicular to motion [1]. The sign convention is $J(v_x,v_y)=(v_y,-v_x)$. In complex coordinates,
+\begin{equation}
+\ddot Z+i\Omega\dot Z+k Z=0,\qquad (\Omega,k)=(31/20,9/10),\qquad
+(Z_0,\dot Z_0)=(17/10,11i/10).
+\end{equation}
+Write $S=\sqrt{\Omega^2+4k}=49/20$, $u=(S-\Omega)/2=9/20$ and $v=(S+\Omega)/2=2$. Solving the characteristic equation and matching the launch gives
+\begin{equation}
+ Z(t)=A e^{iut}+B e^{-ivt},\qquad A=90/49,\quad B=-67/490 .
+\end{equation}
+\fig{source_modes.png}{2.45in}{1}{Idealized counter-rotating mode superposition. The blue segment spans one radial beat. The point marks the launch. Balancing the amplitudes makes the trace pass through the origin and increases the modulation of its squared radius.}
+The envelope follows immediately: $|Z|^2=|A|^2+|B|^2+2\operatorname{Re}(A\bar B e^{iSt})$. The reference radius ranges from $1.7$ to $967/490$. During one beat $T_b=2\pi/S$, both modes rotate by the same phase modulo $2\pi$, so $Z(t+T_b)=e^{2\pi i9/49}Z(t)$. The integers 9 and 49 are coprime, and both modes are present. The earliest return of the complete state is $T=49T_b=40\pi$. In the co-rotating variable $U=e^{i\Omega t/2}Z$, the entire figure reduces to an ellipse of frequency $\nu=S/2=49/40$.
+    
+The rational Fock--Darwin oscillator and its higher-order integrals have an established theory [2]. Here the scientific use of the orbit is as a calibrator. It gives a known input phase, a reversible change of frame, and two inequivalent observables: the orientation of the trajectory and the instantaneous beating radius. The interactions below couple to the latter.
+\record{data/source_results.json}{Exact coefficients, return and rotational-equivariance checks}
+\parthead{shape}{Why the thin ring bends backwards}{02\quad /\quad A GEOMETRIC DIAGNOSTIC}
+A trace can wind counterclockwise around the origin yet briefly turn clockwise. The signed curvature of the reference orbit does this twice on every beat. It gives a position-only diagnostic for the relative strength of the two modes.
+    
+Let $a=|A|$, $b=|B|$ and absorb the initial phase into $\theta=St+\delta$. Away from a stationary point the signed plane curvature is $K_p=\operatorname{Im}(\overline{\dot Z}\ddot Z)/|\dot Z|^3$. Direct differentiation gives the numerator
+\begin{equation}
+ D=u^3a^2-v^3b^2+uv(v-u)ab\cos\theta .
+\end{equation}
+Its extreme values factor into $(ua+vb)(u^2a-v^2b)$ and $(ua-vb)(u^2a+v^2b)$. For $0<u<v$, opposite signs occur precisely when $(u/v)^2<b/a<u/v$. The strict inequalities give two simple zeros per beat. At $b/a=u/v$ the velocity vanishes and the ordinary curvature formula ceases to apply. At $b/a=1$ the curve passes through the origin and its winding about that point becomes undefined.
+\fig{orbit_geometry.png}{2.9in}{2}{One beat of the reference orbit (left) and its signed curvature (right). The open circles mark the two changes of bending direction. At $b/a=67/900$, curvature changes sign at beat fractions 0.175615 and 0.824385. The geometric diagnostic uses the traced position alone.}
+For the source, $(9/40)^2<67/900<9/40$. Across 49 beats this gives exactly 98 ordinary inflections. The winding of $Z$ remains $+9$ until $b/a$ exceeds one, while the winding of its tangent changes from $+9$ to $-40$ already at $b/a=9/40$. One obtains the counts by factoring $e^{iut}$ out of each complex curve and asking whether the remaining circle encloses zero.
+    
+At 32, 64 and 128 samples per beat, periodic fourth-order finite differences identify all 98 changes. The maximum absolute curvature errors against the differentiated solution are $7.78\times10^{-5}$, $4.87\times10^{-6}$ and $3.05\times10^{-7}$. This describes the extrinsic shape of a planar trace. Curvature of a propagation metric below has a separate definition and a separate measurement.
+\record{data/orbit_geometry.json}{Threshold controls, winding counts and sampling refinement}
+\parthead{anchors}{Restoring the nonlinear return}{03\quad /\quad CONTINUATION OF THE SOURCE ORBIT}
+Let 49 anchors lie at $p_j=R(\cos(2\pi j/49),\sin(2\pi j/49))$, $c=2kR/49$ and $V=c\sum_j|p_j-r|$. The dynamics are $\ddot r=-\nabla V+\Omega J\dot r$ in the source operating window $5<|p_j-r|<240$ for every anchor. At $R=20$ and the original launch, the full-state defect after $40\pi$ is 0.104902. A direct integration checks all 49 distances at every force evaluation.
+    
+\subh{One condition closes all four state coordinates}
+Let $P_\alpha$ reflect the plane about a symmetry axis of the polygon. The involution $(r,\dot r)\mapsto(P_\alpha r,-P_\alpha\dot r)$ reverses the flow, since reflection reverses $J$. The initial state lies on the fixed set of the horizontal-axis involution. Stop at the first positive radial maximum $\tau$, where $r\cdot\dot r=0$. If its angle equals $\alpha=9\pi/49$, a second reversing symmetry applies. Their product rotates position and velocity by $2\alpha$. Composing 49 times proves a full-state return at $98\tau$.
+\fig{source_ring.png}{2.3in}{3}{Shooting on the turning axis fixes the nonlinear orbit. The radius sweep tests the predicted leading coupling shift. The half-segment and its reflection determine the complete orbit by symmetry.}
+The harmonic turning angle $\pi u/S$ has derivative $-2\pi k/S^3\ne0$ in $\Omega$. A transverse radial maximum and the implicit function theorem give a locally continuing solution for sufficiently weak smooth perturbations. At $R=20$, numerical shooting gives $\Omega_*=1.5505910899654$ and $98\tau=125.5844365777$. DOP853 returns within $2.3\times10^{-12}$ in the four-dimensional Euclidean state norm. RK45 at the same parameters returns within $1.6\times10^{-10}$. At $\Omega=1.55$, reading at 98 times its own first-maximum time leaves a defect of 0.0451. Halving position and velocity at $\Omega_*,98\tau_*$ leaves 0.0394, where $\tau_*$ is the tuned turning time.
+    
+The leading force correction is $-[k/(8R^2)]|Z|^2 Z$. Removing the secular terms in the two rotating modes gives $R^2(\Omega_*-31/20)=18138719/76832000+O(R^{-2})$. The observed scaled shifts at $R=10,20,40,80$ are 0.237498, 0.236436, 0.236171 and 0.236105, approaching 0.236083. The formal large-$R$ limit uses the analytic force inside the common operating region.
+\record{sources/source_notes.md}{Perturbation derivation, force inputs, bracket and solver controls}
+\parthead{metric}{A propagation metric from one field}{04\quad /\quad EFFECTIVE SPACETIME}
+Place copies of (1) at the vertices of a periodic square lattice of spacing $a_0$. Each site carries just one complex displacement $z_i$. For each undirected nearest-neighbor pair counted once, choose the interaction
+\begin{equation}
+ V_{ij}=\frac{|z_j-z_i|^2}{2a_0^2}\left(c_0^2+\lambda\left|\frac{z_i+z_j}{2}\right|^2\right),
+ \qquad c_0^2>0,\quad\lambda\ge0 .
+\end{equation}
+The equation of motion adds $-\nabla_i\sum V_{ij}$ to the real planar force in (1). The spatially uniform solution $z_i=Z(t)$ is exact because the edge differences vanish. Its small spatial fluctuations are excitations of the same coordinates that generate their propagation speed. The potential is a modeling choice. All numerical examples use $c_0^2=\lambda=1$.
+    
+Write $z_i=Z+e^{-i\Omega t/2}\psi_i$. The quadratic edge energy is $C(t)|\psi_j-\psi_i|^2/(2a_0^2)$, where $C=c_0^2+\lambda|Z|^2$. Each of the two real polarizations satisfies $\ddot\psi_i+\nu^2\psi_i-C\Delta_a\psi_i=0$ at linear order. On long spatial wavelengths, the normalized kinetic density determines the following $2+1$ metric and effective mass:
+\begin{equation}
+ \dd s^2=-C^2\dd t^2+C(\dd x^2+\dd y^2),\qquad
+ (\Box_g-m_{\rm eff}^2)\psi=0,\quad m_{\rm eff}^2=\nu^2/C^2 .
+\end{equation}
+Indeed $\sqrt{-g}=C^2$ and $\sqrt{-g}\,g^{\mu\nu}=\operatorname{diag}(-1,C,C)$. The characteristics obey $|\dd\mathbf{x}/\dd t|=\sqrt C$. For proper time $\dd\tau=C\dd t$ and spatial scale factor $\sqrt C$, the scalar curvature in the convention of Section 10 is
+\begin{equation}
+ \mathcal R=2\ddot C/C^3-5\dot C^2/(2C^4).
+\end{equation}
+\fig{model_geometry.png}{2.35in}{4}{The reference modes generate a changing ray speed and intrinsic Ricci scalar. A single mode chosen to match their mean squared radius gives constant speed. The right panel shows the difference in integrated ray travel for several emission times.}
+The source launch yields $\sqrt C=1.97231$ to $2.21237$. The sampled Ricci range is $[-0.05142,0.10244]$. The sign changes even though $C$ remains positive throughout. The mechanism specializes the effective-metric construction for field fluctuations [3,4]. The square adjacency, two spatial indices, unit inertia and laboratory clock remain explicit inputs.
+\record{data/model_geometry.csv}{Time-resolved propagation coefficient, curvature and ray displacement}
+\parthead{bands}{A forbidden resonance and an accessible one}{05\quad /\quad SPECTRAL SELECTION}
+A periodic metric can pump a mode even if its mean is fixed. The tempting first resonance sits at twice the onsite frequency. Here the onsite oscillator is exactly the point at which the modulation of the fluctuation equation switches off.
+    
+For a Fourier mode with $\kappa^2=4a_0^{-2}\sum_{d=x,y}\sin^2(k_da_0/2)$, write $C=\bar C(1+h\cos 2x)$ with $x=\nu t$ after a phase shift. Define $s=\kappa^2\bar C/\nu^2$. The two polarizations each obey
+\begin{equation}
+ \psi_{xx}+[1+s+sh\cos(2x)]\psi=0,\qquad |h|<1 .
+\end{equation}
+In the standard Mathieu operator $-\partial_x^2+2q\cos 2x$, the spectral parameter is $1+s$ and $q=-sh/2$. On antiperiodic functions over $[0,\pi]$, the first two eigenvalues bound the first instability gap [5]. On the trial subspace $\{\cos x,\sin x\}$ the largest Rayleigh quotient is $1+|q|$. By the min--max principle the second antiperiodic eigenvalue is no larger. Since $1+s>1+|q|$ for $s>0$, this family misses the entire first gap. At $s=0$ there is no pump.
+\fig{model_bands.png}{2.45in}{5}{A higher parametric band grows for each two-mode carrier, with distinct widths and growth rates. The scales on the first two panels differ. The right panel compares a prescribed pump to exchange with a finite carrier.}
+The second gap is accessible. A one-period fundamental matrix $M$ of (7) has determinant one. Its unstable amplitude rate in laboratory time is $\nu\,\operatorname{arcosh}(|\operatorname{tr}M|/2)/\pi$. The table compares the characteristic-value and time-integration calculations.
+\begin{center}\small\begin{tabular}{lrrr}\toprule
+Launch & Lower $s$ & Upper $s$ & Peak amplitude rate\\\midrule
+Source reference & 2.997552 & 3.012313 & 0.00225651\\
+Balanced, $A=B=1$ & 2.921303 & 3.484008 & 0.08102434\\
+Single mode, matched mean & \multicolumn{2}{c}{No interval of exponential growth} & 0\\\bottomrule
+\end{tabular}\end{center}
+Characteristic and integrated-trace edges agree within $3.4\times10^{-11}$ in $s$. The two-mode peaks differ by a factor of 35.9 for these launches. Both mean stiffness and modulation depth change between them. A finite box must admit a discrete $\kappa$ inside the selected interval.
+\record{data/model_summary.json}{Band edges, discriminants, refinement and circular controls}
+\parthead{feedback}{Finite energy and finite wavelengths}{06\quad /\quad TESTING THE EFFECTIVE DESCRIPTION}
+\subh{Backreaction can be followed without a closure approximation}
+On an even periodic lattice, choose a balanced carrier and the exact real stripe sector in co-rotating coordinates $z_{n,m}=e^{-i\Omega t/2}[X(t)+(-1)^n W(t)]$. Across a horizontal edge the midpoint is $X$ and the difference is $\pm2W$. Vertical edges have zero difference. The full nonlinear force preserves the sector. With $Q=4/a_0^2$, the reduced equations and conserved energy per site are
+\begin{align}
+ \ddot X&=-(\nu^2+\lambda QW^2)X, &\ddot W&=-[\nu^2+Q(c_0^2+\lambda X^2)]W,\\
+ 2E&=\dot X^2+\nu^2X^2+\dot W^2+[\nu^2+Q(c_0^2+\lambda X^2)]W^2. &&
+\end{align}
+Counting the interaction energy with the stripe, its instantaneous energy gain is $\lambda Q X\dot X W^2$ per site. For $a_0=1.5812944$ and launch $(X,\dot X,W,\dot W)=(2,0,0.01,0.0316552)$, its share grows from $0.0325\%$ to $14.95\%$ at 16.87 beats (Fig.~5c). Relative total-energy drift stays below $1.7\times10^{-12}$ in this run. Holding $X=2\cos\nu t$ fixed assigns the probe 445 times the initial total energy after 34 beats. That growth identifies where the linear pump approximation has exhausted its finite energy budget.
+    
+\subh{The cone has a controlled measurement}
+For the right-moving packets prepared here, the measured centroid lags the geometric ray. For a joint short-wave and fine-lattice limit, synthesize 33 Fourier modes per packet on a periodic domain of length $16\pi$. Set central wave number $k_c=8,16,32,64$ and $N_x=8k_c^2$, with motion constant in $y$. Then $k_c\to\infty$ while $k_c a_0\to0$. Each modal equation is integrated with the exact lattice dispersion. Track the packet by the first circular moment of its intensity.
+\fig{model_packets.png}{2.3in}{6}{Finite packet propagation approaches the ray derived from the metric. Shrinking the lattice spacing and wavelength together controls both spatial dispersion and the mass correction.}
+The predicted displacement over one beat is $\int_0^{T_b}\sqrt{C(t)}\,\dd t=5.3703564$. Measured packet lags are 7.902\%, 1.990\%, 0.498\% and 0.125\%. Successive error orders are 1.990, 1.997 and 1.999 along this refinement path. These tests distinguish the propagation cone from the motion of the rosette in Fig.~1.
+\record{data/model_packets_summary.json}{Packet definitions, static-solution check and refinement sequence}
+\parthead{inverse}{Reading the carrier through its waves}{07\quad /\quad INVERSE PROBLEM}
+Suppose the carrier is hidden. Acquire two position traces of the same spatial mode with independent initial conditions. The calibrated onsite frequency and lattice wavenumber are known. Fit $C(t)=\theta_0+\theta_c\cos(2\nu t)+\theta_s\sin(2\nu t)$, allowing the phase to float. For any compact test window $w$ with $w=w'=0$ at its ends, integration by parts gives a linear observation:
+\begin{equation}
+ \kappa^2\int w(t)\psi(t) C(t)\,\dd t
+ =-\int[w''(t)+\nu^2 w(t)]\psi(t)\,\dd t .
+\end{equation}
+This form places the two derivatives on the known window. Unequal-amplitude modes can then be reconstructed from the fitted extrema. Set $r_{\max,\min}=\sqrt{(C_{\max,\min}-c_0^2)/\lambda}$ for known $\lambda>0$. The unordered magnitudes are $(r_{\max}+r_{\min})/2$ and $(r_{\max}-r_{\min})/2$. Conjugating the launch and reversing $\Omega$ preserves $C(t)$, so the inverse leaves handedness undetermined.
+\fig{model_inverse.png}{2.45in}{7}{Noisy synthetic probe samples, stiffness-recovery error across noise draws, and a prediction at a withheld wavelength. The held-out trajectory uses different initial conditions.}
+At $\kappa=0.78$, the two training channels span eight beats, with 1,601 samples each. Forty-six overlapping windows generate 92 equations. Readout noise is independent additive Gaussian noise, scaled separately to each channel's noiseless RMS. Across 200 draws at 1\%, the central 95\% empirical ranges are $[0.13525,0.13824]$ and $[1.83639,1.83705]$, around exact magnitudes 0.136735 and 1.836735. The windows share observations. These quantiles describe simulated noise draws and carry no claim of experimental coverage.
+    
+A separate prediction uses $\kappa=1.37$, initial data $(0.8,-0.35)$ and six beats. For the first 1\% draw, the RMS error relative to the noiseless held-out signal RMS is 0.1165\%, compared with 6.3099\% for a fitted constant $C$. The test uses the postulated harmonic family and known dispersion. Timing errors, unmodeled harmonics and correlated instrument drift would require additional calibration. A phase-sensitive measurement of $Z$ would remove the mirror ambiguity.
+\record{data/model_inverse_summary.json}{Fit conditions, seed, noise distributions and holdout scores}
+\parthead{links}{When the orbit decides who can interact}{08\quad /\quad RELATIONAL CONNECTIVITY}
+Can the orbit determine the links themselves? Consider $N=49$ identical sites with internal planar carrier coordinates $z_i$ and a real probe displacement $y_i$. Each carrier has the dynamics of (1), and each $y_i$ has unit inertia. Sum the following interaction over \emph{all} unordered pairs:
+\begin{equation}
+ V_{\rm rel}=\tfrac12\sum_{i<j} w(|z_i-z_j|^2)(y_i-y_j)^2 .
+\end{equation}
+Choose a finite internal range $\ell$ and set $w(d^2)=F(b)$, where $b=\operatorname{clip}[(\ell^2-d^2)/(0.19\ell^2),0,1]$ and $F(b)=6b^5-15b^4+10b^3$. The positive-support graph has no prescribed neighbor list. The twice continuously differentiable weight equals one up to $0.9\ell$ and vanishes at and beyond $\ell$. Relabeling sites leaves the energy invariant.
+    
+At $y_i=\dot y_i=0$ the carrier force from (11) vanishes. Set $z_j=e^{2\pi i j/N} Z(t)$, with velocities rotated in the same way. This circularly ordered initial state can also be prepared from the time-shifted copies in Section 1 because 9 is invertible modulo 49. The internal distance to shell $m$ is $d_m(t)=2|Z(t)|\sin(\pi m/N)$. The numerical force uses all pair distances.
+\fig{relational.png}{3.25in}{8}{Four snapshots of the active graph, plotted in internal state coordinates. Each column pair uses one fixed interaction range. Orange links curve inward to distinguish second neighbors. Their drawn length has no metric meaning. The lower curves show a Fourier eigenvalue of the weighted Laplacian. A zero interval at right marks complete disconnection.}
+For $\ell=0.47$, the first shell always couples, and the second switches on for 49.0401\% of a radial beat. For $\ell=0.235$, only the first shell can couple, and it is active for 48.1607\%. The latter network alternates between a connected cycle and 49 isolated sites. The internal norm and ordered launch are inputs. Ordering from generic initial data remains open.
+\record{data/relational.json}{Component counts, duty cycles, spectral and finite-load checks}
+\parthead{spectral}{Measuring an emergent neighbor relation}{09\quad /\quad GRAPH SPECTRUM AND BACKREACTION}
+Let $w_m=w(d_m^2)$. Linearization about the quiet-probe carrier gives $\ddot{\boldsymbol y}=-L\boldsymbol y$, where $L_{ij}=-w_{ij}$ off the diagonal and $L_{ii}=\sum_{j\ne i}w_{ij}$. On the circular solution, the eigenvalue of mode $n$ is exactly
+\begin{equation}
+ \Lambda_n(t)=4\sum_{m=1}^{24} w_m(t)\sin^2(\pi mn/49).
+\end{equation}
+This provides two different ways to read a link. At one instant, displace only site $j$ by $\epsilon$ from rest. The acceleration of each other site $i$ is $w_{ij}\epsilon$. Across repeated preparations this directly reconstructs the adjacency matrix. A global measurement can instead excite a Fourier mode to measure its instantaneous restoring coefficient. At $\ell=0.47$, the first nonuniform coefficient spans $0.016420$ to $0.075678$. At $\ell=0.235$, its minimum reaches zero. A matrix assembled after randomly permuting all site labels reproduces the entire analytic spectrum to $6.8\times10^{-14}$ across the two ranges and sampled times.
+    
+\subh{A threshold with a measurable tolerance}
+A shell switches when $|Z|=r_*=\ell/[2\sin(\pi m/49)]$. For the reference launch, $AB<0$ and its active fraction over a beat is
+\begin{equation}
+ f_m=\pi^{-1}\arccos\left[\frac{r_*^2-A^2-B^2}{2AB}\right]
+\end{equation}
+when the argument lies in $[-1,1]$, with saturation to zero or one outside the switching regime. Internal position error at most $\epsilon$ per site moves any pair distance by at most $2\epsilon$. For $\ell=0.235$ the first-shell distances at the two radius extrema are 0.21784 and 0.25288. Thus $\epsilon<0.00858$ preserves the connected and disconnected classifications at those respective instants. Close to a switching time, even a small offset can shift the apparent edge count; the smooth weights in (12) retain that information.
+    
+\subh{A finite probe changes its own network}
+The reaction force on carrier $i$ from one pair is $-w'(|z_i-z_j|^2)(z_i-z_j)(y_i-y_j)^2$. It first appears at second order in the probe amplitude. In a full 49-site integration at $\ell=0.47$, displacing one $y$ by 0.08 moves the carrier up to 0.05193 from its unloaded trajectory over two beats. Refining the ODE tolerance changes the sampled state by less than $5.3\times10^{-7}$. Relative energy drift is below $1.7\times10^{-11}$. During disconnection, sites retain their current velocities and past correlations. The instantaneous ability to transmit acceleration between sites is what vanishes.
+    
+A dynamical graph has a broader precedent in quantum graphity [6]. The present construction gives an exactly timed change of graph support in a finite classical system. Its clock, internal state space and force law determine the changing connectivity. Inferring a unique Lorentzian manifold or a spatial dimension from these 49 sites alone would require additional measures and a scale limit. Voss's earlier \href{https://chatgpt.com/space/file/libfile_48427d2463708191aa08aac6774c8750}{\emph{Spacetime Engineering}} (8 November 2026) derives an effective metric on a constrained elastic network and studies an externally driven conformal protocol. In (11), the carrier's own motion opens and closes the links.
+\record{code/relational.py}{All-pair forces, classification, spectral calculation and integration}
+\parthead{lift}{An exact Einstein--scalar comparison}{10\quad /\quad RELATIVISTIC EMBEDDING}
+The lattice derives a wave metric from an interaction. One can also seek a relativistic field solution whose transverse geodesics obey the same oscillator equation. An Eisenhart--Duval lift [7] supplies the connection. Einstein--scalar plane waves are an established class [8]. Use normalized units with light speed one, affine null coordinate $u_0$, a coordinate $v_0$ along the parallel null vector $\partial_{v_0}$, and transverse Cartesian coordinates $X,Y$. A four-dimensional plane wave has line element
+\begin{equation}
+ \dd s^2=\dd X^2+\dd Y^2-2\dd u_0\dd v_0
+       -h(u_0)(X^2+Y^2)\dd u_0^2 .
+\end{equation}
+With $R^a{}_{bcd}=\partial_c\Gamma^a_{db}-\partial_d\Gamma^a_{cb}+\cdots$, the transverse tidal components are $R_{u_0 i u_0 j}=h\delta_{ij}$. The only nonzero Ricci component is $R_{u_0u_0}=2h$ and the Ricci scalar vanishes. A null, minimally coupled massless scalar $\phi(u_0)$ obeys $\Box_g\phi=0$ for arbitrary differentiable profile, since $g^{u_0u_0}=0$, $g^{v_0u_0}=-1$ and $\det g=-1$. Einstein's trace-reversed equation with zero cosmological constant reduces to
+\begin{equation}
+ R_{ab}=8\pi G\,\partial_a\phi\partial_b\phi,
+ \qquad h(u_0)=4\pi G[\phi'(u_0)]^2 .
+\end{equation}
+The transverse geodesics satisfy $X''+hX=Y''+hY=0$, where primes use $u_0$ and the initial affine normalization is fixed. Their relative accelerations detect curvature despite the vanishing Ricci scalar. This isotropic example has Ricci focusing supplied by the scalar stress. Its trace-free tidal component vanishes.
+    
+\subh{The scale that survives the rotating screen}
+On a patch of constant $h=\nu^2$, take $u_0=t$ and $Z=e^{-i\Omega t/2}(X+iY)$. Direct differentiation recovers (1) with $k=h-\Omega^2/4$. Consequently the source's beat scale obeys
+\begin{equation}
+ S^2=\Omega^2+4k=4h=16\pi G(\phi')^2 .
+\end{equation}
+For the reference, $h=2401/1600$. Holding $h$ fixed and changing the screen's rotation changes the two apparent circular frequencies while preserving tidal focusing in the parallel frame. In particular the nonrotating screen displays an ordinary ellipse. This construction embeds the orbit exactly. A planar trace alone has insufficient information to identify a gravitational source, the sign of $\phi'$, or the independently chosen screen rotation.
+    
+The spacetime ansatz, its dimension, Einstein's equation and a scalar matter species enter explicitly here. The graph and the plane wave share a calibrated oscillator scale. Their metrics describe different probes and have different dimensions. Deriving the Einstein--scalar equations as a continuum limit of the graph would require a new result. The code differentiates the metric symbolically, computes its connection and Ricci tensor, and checks every component of (15).
+\record{code/null_lift.py}{Symbolic field equations, geodesic connections and transfer matrices}
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Construction & Quantity setting the response & Independent probe\\\midrule
+Square array & Carrier intensity $|Z|^2$ & Wave-packet travel\\
+All-pairs system & Internal separation $|z_i-z_j|$ & Acceleration after a displacement\\
+Scalar plane wave & Null scalar stress $(\phi')^2$ & Relative focusing of rays\\\bottomrule
+\end{tabular}\end{center}
+
+\parthead{pulse}{Equal integrated stress, different focusing}{11\quad /\quad AN EXACT ORDER TEST}
+Consider two contiguous slabs of scalar stress. In each slab $h=\omega^2$ and the duration is $\pi/(4\omega)$, so both advance the transverse oscillator by $\pi/4$. Choose frequencies $\nu$ and $2\nu$, take $h=0$ outside the pair, and reverse their order between runs. Both runs have the same duration and the same $\int h\,\dd u_0=3\pi\nu/4$, hence the same integrated null stress for the common affine normalization.
+    
+The transfer matrix for displacement and slope in an individual slab is
+\begin{equation}
+ P(\omega,\theta)=\begin{pmatrix}
+ \cos\theta & \sin\theta/\omega\\-\omega\sin\theta & \cos\theta
+ \end{pmatrix},\qquad\det P=1.
+\end{equation}
+The two products have identical off-diagonal entries, $3/(4\nu)$ and $-3\nu/2$. Their diagonal entries are interchanged. For a pair of initially parallel rays with a positive unit signed separation, the exit separation is $+1/4$ in the weak-first order and $-1/2$ in the strong-first order. The terminal slopes agree at $-3\nu/2=-1.8375$. The negative sign records a crossing of the marked rays inside the pair. Merely measuring their common exit slope misses the order entirely.
+\fig{null_lift.png}{2.35in}{9}{Swapping two scalar-stress slabs preserves integrated focusing strength and changes the sign of the exit separation. The two rays carry distinct labels. A crossing of rays is a caustic of this congruence.}
+Numerical integration with continuity of position and slope across the interface agrees with both transfer matrices to $5.1\times10^{-14}$. A continuous scalar can be obtained by integrating $\phi'=\sqrt{h/(4\pi G)}$. Abrupt slabs are piecewise profiles, or limits of smooth transitions. Finite bounded focusing here supports a caustic with finite tidal components. No assertion about black-hole interiors or Big Bang curvature follows from this example.
+    
+Plane-wave memory studies motivate tracking both displacement and relative velocity [9]. Here the two explicitly sourced profiles yield an order-sensitive displacement at identical terminal slope. The same transfer-matrix experiment can be implemented in an oscillator with switched stiffness. Such an experiment tests the propagation calculation, while an identification of actual null scalar stress would require independent gravitational and matter measurements.
+\record{data/null_lift.json}{Full matrices, integrated strengths and independent numerical residuals}
+\parthead{bench}{What real phase measurements reveal}{12\quad /\quad LABORATORY BENCHMARK}
+Tajik and collaborators measured the relative phase of two parallel one-dimensional quantum gases following a quench. Their experiment tracked correlation fronts through homogeneous and inhomogeneous media [10]. A previous Voss manuscript drew on two of these scans [13]. Here all four deposited scans are reprocessed from the original phase profiles [11]. They provide an empirical example of a field measurement sensitive to propagation. The apparatus implements its own Hamiltonian.
+    
+For each shot $s$, difference adjacent relative phases to obtain $v_s(z)=(\hbar/m)\Delta\phi_s/\Delta z$, using the deposited analysis calibration $\Delta z=1.9465\,\mu\mathrm m$. At each time form the uncentered second moment $C_v(z,z')=N_s^{-1}\sum_s v_s(z)v_s(z')$. The 15,538 profiles give 59 matrices. The homogeneous scan 9185 and sharp-edge scan 10419 account for 7,184 profiles and 27 matrices. Figure 10 uses a common color scale to compare their spatial structure.
+\fig{../benchmark/correlations.png}{3.4in}{10}{Laboratory data reprocessed from Tajik et al. [10,11]. Each panel shows the relative-velocity second moment at the labeled time. Red and blue denote positive and negative values, clipped for display at $\pm10^{-8}\,\mathrm{m^2\,s^{-2}}$. The spatial windows differ between scans.}
+Within $|(z+z')/2|\le8\,\mu\mathrm m$, define $D$ as mean $C_v$ at separations $[7,14)$ minus mean $C_v$ at $[22,34)\,\mu\mathrm m$ (34 and 51 pixel pairs). From 0 to 5 ms, $\Delta D$ is $1.301\pm0.154$ for scan 9185 and $1.706\pm0.187$ for 10419, in $10^{-8}\,\mathrm{m^2\,s^{-2}}$. The smooth-edge scan gives $0.847\pm0.129$ at 6 ms and the supplementary homogeneous scan gives $1.126\pm0.120$ at 5 ms. Values after $\pm$ are one shot-level standard error for independent time ensembles. Both alternating shot halves give the same direction in all four scans.
+    
+The separation windows were chosen after inspecting the correlations. This contrast describes redistribution across separations. It provides neither a fitted front velocity nor a test of the proposed oscillator coupling. Testing (4) requires the force calibration and two-wavelength protocol on the next page.
+\record{benchmark/README.md}{Experimental data, CC BY 4.0 attribution, raw checksums and reconstruction}
+\parthead{tests}{What an experiment could distinguish}{13\quad /\quad INTERPRETATION AND FALSIFIABILITY}
+The central physical change in the square array is operational. A local observer can infer the metric coefficient from propagating disturbances, then watch those disturbances change the carrier that set it. A prescribed drive could reproduce the first half of that observation. The return flow of energy tests the second half. Analogue quantum-field experiments in ultracold gases have already demonstrated field dynamics on engineered curved backgrounds [12]. Implementing the particular midpoint-dependent potential (4) and its generalized force is an independent experimental task.
+    
+Earlier work by Voss [13] used an anisotropic spatial metric with $g_{xx}=e^{-2bz}$ and $g_{yy}=e^{2bz}$, $g_{tt}=-1$, $g_{zz}=1$, giving $\mathcal R=-2b^2$. The present array instead makes the radial intensity set a time-dependent isotropic scale and lets finite probes act back on its source. The earlier study's empirical dataset belongs to that separate construction.
+\subh{Measure the force before fitting the geometry}
+An oscillator emulator with two displacement quadratures per site could implement the gyroscopic force and programmable conservative edge forces. First calibrate unit inertia, onsite $\Omega,k$, lattice spacing and dissipation from isolated, small-amplitude runs. On one isolated pair, vary the midpoint and the difference independently. The restoring coefficient should follow $c_0^2+\lambda|z_{\rm mid}|^2$; the midpoint force should scale with the squared difference. A digital implementation that sets the spring coefficient but omits the midpoint force implements a pumped medium with a different energy law.
+    
+\subh{Make predictions before inspecting the second probe}
+Prepare a uniform two-mode carrier. Fit $C(t)$ using two weak readout channels at one wavelength. Preselect the second wavelength, launch and clock registration, then predict the full second trace without refitting. Repeat with one circular mode at the same mean $|Z|^2$, and with a conjugated launch under reversed $\Omega$. The first control predicts constant speed and zero Ricci scalar. The mirror predicts the same scalar readout as the original. Detectable modulation under the first control or a reproducible handedness signal under the second would require a different interaction or an identified instrument asymmetry.
+    
+\subh{Test the energy transfer and the switching clock}
+For a finite stripe, record $X,W,\dot X,\dot W$ and both sides of the energy-transfer law in Section 6. Calibrate losses independently. A growth rate alone cannot identify reciprocal flow. For the narrow reference band, the predicted maximum rate is only 0.00226 per unit time; damping of comparable magnitude can mask it. The balanced launch gives a wider, faster test. In the relational array, apply a weak single-site displacement at preselected beat phases and read neighboring accelerations. Finite readout sensitivity imposes a minimum detectable weight. Near the range cutoff, the measured duty cycle will depend on that threshold; comparison to the smooth $w(d^2)$ is more informative than a binary drawing.
+    
+\subh{Physical reach}
+Both real polarizations of one modeled field share a cone. Universal coupling of independently constituted matter species, the emergence of the laboratory clock, a four-dimensional low-energy gravitational action and quantitative agreement with gravitational observations remain open. The finite graph's temporary disconnection gives an exact mechanism for loss of communication channels. It cannot by itself resolve a curvature singularity of the physical universe. The sharpest achievement here is a relation among data an observer could collect independently: a carrier beat, a propagation law, a reconstructed mode pair and the return of energy to the carrier.
+\parthead{records}{Evidence, authorship and references}{14\quad /\quad RESEARCH RECORD}
+\subh{Reproduction}
+The repository contains the source parameters, eight model programs, a separate experimental-data analysis, CSV trajectories, noise trials, figures, the editable manuscript and an offline interactive figure. From a clean environment, install the pinned requirements and run \texttt{python reproduce.py}. The program regenerates the numerical studies in a temporary directory and checks their outputs against the distributed records. The figure code and per-study data are linked at the point of use.\enspace
+\ev{REPRODUCE.md}{Reproduction instructions}\enspace$\cdot$\enspace\ev{data/reproduction_check.json}{Verification record}\enspace$\cdot$\enspace\ev{visualizations/phase-to-geometry.html}{Interactive source}.
+    
+\subh{Data and authorship}
+This is a theoretical and computational preprint by Logan Voss. The launch, harmonic reference, finite-anchor model, recorded visualizations and cover artwork were supplied by the author. OpenAI Codex assisted with mathematical development, software, numerical experiments, figure production and drafting. Figures 1--9 use simulated data. Figure 10 reprocesses the published Tajik et al. measurements [10,11]. The published source parameters suffice for public reproduction. The private source and its local mirror share provenance. Their checksums and the distinctions among input models are recorded in the \ev{sources/source_notes.md}{source notes}. The oscillator and all-pairs couplings await experimental testing.
+    
+\subh{References}
+{\small\setlength{\parskip}{2pt}
+\textbf{[1]} L. Voss. \emph{Voss--Lorentz Force Verification} (2026), research page and reproducibility companion. \href{https://chatgpt.com/space/page_55398e42b3c48191b4e35c325fbb3e64}{Author's source page (account access may be required)}.\par
+\textbf{[2]} E. Drigho-Filho, \c{S}. Kuru, J. Negro and L. M. Nieto. Superintegrability of the Fock--Darwin system. \emph{Annals of Physics} \textbf{383}, 101--119 (2017). \href{https://doi.org/10.1016/j.aop.2017.05.003}{doi:10.1016/j.aop.2017.05.003}.\par
+\textbf{[3]} C. Barcel\'{o}, S. Liberati and M. Visser. Analog gravity from field theory normal modes? \emph{Classical and Quantum Gravity} \textbf{18}, 3595--3610 (2001). \href{https://arxiv.org/abs/gr-qc/0104001}{Author manuscript}.\par
+\textbf{[4]} M. Visser. Acoustic black holes: horizons, ergospheres and Hawking radiation. \emph{Classical and Quantum Gravity} \textbf{15}, 1767--1791 (1998). \href{https://arxiv.org/abs/gr-qc/9712010}{Author manuscript}.\par
+\textbf{[5]} NIST Digital Library of Mathematical Functions. Mathieu functions and Hill's equation, §28.17, stability. \href{https://dlmf.nist.gov/28.17}{Definitions and stability diagram}.\par
+\textbf{[6]} T. Konopka, F. Markopoulou and S. Severini. Quantum graphity: a model of emergent locality. \emph{Physical Review D} \textbf{77}, 104029 (2008). \href{https://arxiv.org/abs/0801.0861}{Author manuscript}.\par
+\textbf{[7]} C. Duval, G. Burdet, H. P. K\"{u}nzle and M. Perrin. Bargmann structures and Newton--Cartan theory. \emph{Physical Review D} \textbf{31}, 1841 (1985). \href{https://doi.org/10.1103/PhysRevD.31.1841}{doi:10.1103/PhysRevD.31.1841}.\par
+\textbf{[8]} J. G. Russo. Exact gravitational plane waves and two-dimensional gravity. \emph{Physics Letters B} \textbf{784}, 142--145 (2018). \href{https://arxiv.org/abs/1805.08663}{Author manuscript}.\par
+\textbf{[9]} P.-M. Zhang, C. Duval, G. W. Gibbons and P. A. Horv\'{a}thy. The memory effect for plane gravitational waves. \emph{Physics Letters B} \textbf{772}, 743--746 (2017). \href{https://arxiv.org/abs/1704.05997}{Author manuscript}.\par
+\textbf{[10]} M. Tajik \emph{et al.} Experimental observation of curved light-cones in a quantum field simulator. \emph{PNAS} \textbf{120}, e2301287120 (2023). \href{https://arxiv.org/abs/2209.09132}{Author manuscript}.\par
+\textbf{[11]} M. Tajik \emph{et al.} Experimental observation of curved light-cones in a quantum field simulator, research data (2023). \href{https://doi.org/10.5281/zenodo.7686404}{Zenodo dataset, CC BY 4.0}.\par
+\textbf{[12]} C. Viermann \emph{et al.} Quantum field simulator for dynamics in curved spacetime. \emph{Nature} \textbf{611}, 260--264 (2022). \href{https://doi.org/10.1038/s41586-022-05313-9}{doi:10.1038/s41586-022-05313-9}.\par
+\textbf{[13]} L. Voss. \emph{Interaction-Controlled Causal Geometry and Low-Frequency Gravitational Fluctuations} (24 November 2026). \href{https://chatgpt.com/space/file/libfile_fde3_f-d4408b7fd8c48191ae96ad5c6f7638f5_56133c6187a88191a704b0ac1af960d8}{Author's Library manuscript (account access may be required)}.\par}
+\end{document}

@@ -1,0 +1,148 @@
+{
+  "source_doi": "10.5281/zenodo.7686404",
+  "data_license": "CC BY 4.0",
+  "method": "Uncentered second moment of nearest-neighbor relative-phase gradient.",
+  "scans": {
+    "9185": {
+      "condition": "Homogeneous",
+      "raw_md5": "73febdec923b83c4c7fb8afc2014b467",
+      "total_profiles": 3206,
+      "time_points": 14,
+      "profiles_by_time": [
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229
+      ],
+      "positions_after_difference": 32,
+      "early_time_ms": 5,
+      "short_pairs": 34,
+      "long_pairs": 51,
+      "D0": -0.5485811274047795,
+      "D_early": 0.7523778075818482,
+      "delta_D": 1.3009589349866277,
+      "alternating_shot_split_delta_D": [
+        1.1090743558146363,
+        1.4945267122215313
+      ],
+      "SE_delta_D": 0.15421039754816357
+    },
+    "10419": {
+      "condition": "Inhomogeneous, sharp edges",
+      "raw_md5": "4ed0479bfaebbad8781212fe88977e82",
+      "total_profiles": 3978,
+      "time_points": 13,
+      "profiles_by_time": [
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306,
+        306
+      ],
+      "positions_after_difference": 64,
+      "early_time_ms": 5,
+      "short_pairs": 34,
+      "long_pairs": 51,
+      "D0": -0.4522098840558778,
+      "D_early": 1.2540411876432482,
+      "delta_D": 1.7062510716991262,
+      "alternating_shot_split_delta_D": [
+        1.4869589321001728,
+        1.9255432112980793
+      ],
+      "SE_delta_D": 0.18695151816451325
+    },
+    "8935": {
+      "condition": "Inhomogeneous, smooth edges",
+      "raw_md5": "714d3eef8a32287b122806fead40584c",
+      "total_profiles": 2576,
+      "time_points": 14,
+      "profiles_by_time": [
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        184
+      ],
+      "positions_after_difference": 64,
+      "early_time_ms": 6,
+      "short_pairs": 34,
+      "long_pairs": 51,
+      "D0": -0.3542231872097066,
+      "D_early": 0.49304942675778446,
+      "delta_D": 0.8472726139674911,
+      "alternating_shot_split_delta_D": [
+        0.7840452192603957,
+        0.9105000086745862
+      ],
+      "SE_delta_D": 0.12900185361866867
+    },
+    "10455": {
+      "condition": "Homogeneous, supplementary",
+      "raw_md5": "16a6b44296b18019c3119ac0eff90d13",
+      "total_profiles": 5778,
+      "time_points": 18,
+      "profiles_by_time": [
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321,
+        321
+      ],
+      "positions_after_difference": 32,
+      "early_time_ms": 5,
+      "short_pairs": 34,
+      "long_pairs": 51,
+      "D0": -0.43606395710080276,
+      "D_early": 0.6898275089416531,
+      "delta_D": 1.125891466042456,
+      "alternating_shot_split_delta_D": [
+        1.0582787636288924,
+        1.193926747846104
+      ],
+      "SE_delta_D": 0.11961095421003039
+    }
+  },
+  "total_profiles": 15538,
+  "total_matrices": 59
+}

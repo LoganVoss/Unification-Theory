@@ -1,0 +1,120 @@
+{
+  "versions": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4"
+  },
+  "parameters": {
+    "omega": 1.55,
+    "k": 0.9,
+    "nu": 1.225,
+    "beat_period": 2.5645654315018716,
+    "c0_squared": 1.0,
+    "lambda": 1.0,
+    "reference_modes": [
+      1.836734693877551,
+      -0.13673469387755102
+    ],
+    "balanced_modes": [
+      1.0,
+      1.0
+    ]
+  },
+  "reference_geometry": {
+    "C_mean": 4.392290712203248,
+    "C_harmonic": -0.5022907122032486,
+    "C_min": 3.8899999999999997,
+    "C_max": 4.894581424406497,
+    "speed_min": 1.972308292331602,
+    "speed_max": 2.2123700920972733,
+    "ricci_range_sampled": [
+      -0.05142456647586122,
+      0.10243974958560748
+    ],
+    "recovered_unordered_mode_magnitudes": [
+      0.136734693877551,
+      1.8367346938775508
+    ],
+    "inverse_max_error": 2.220446049250313e-16
+  },
+  "single_mode_geometry": {
+    "C_mean": 4.392290712203248,
+    "C_harmonic": 0.0,
+    "C_min": 4.392290712203248,
+    "C_max": 4.392290712203248,
+    "speed_min": 2.095779261325784,
+    "speed_max": 2.095779261325784,
+    "ricci_range_sampled": [
+      -0.0,
+      -0.0
+    ],
+    "recovered_unordered_mode_magnitudes": [
+      0.0,
+      1.8418172309442782
+    ],
+    "inverse_max_error": 0.0
+  },
+  "bands": {
+    "reference": {
+      "h": -0.11435734679576594,
+      "s_edges": [
+        2.9975522612094108,
+        3.012312847466722
+      ],
+      "kappa_edges": [
+        1.0119846661114464,
+        1.0144732204299631
+      ],
+      "s_peak": 3.0049291160596012,
+      "kappa_peak": 1.0132291276015306,
+      "peak_rate_per_t": 0.002256509978459675,
+      "peak_monodromy_trace": 2.0000334890861504,
+      "peak_monodromy_det_error": 3.0331293032759277e-13,
+      "peak_rate_refinement_abs": 9.4256980692764e-12,
+      "max_s_edge_discrepancy_spectral_vs_DOP853": 3.366817935557265e-11,
+      "max_trace_change_RK4_double_steps": 1.9621528082880424e-09,
+      "circular_control_growth": 0.0,
+      "circular_control_trace_error": 1.1857181902996672e-13
+    },
+    "balanced": {
+      "h": 0.6666666666666666,
+      "s_edges": [
+        2.9213034989986095,
+        3.4840079475847374
+      ],
+      "kappa_edges": [
+        1.2088260232121617,
+        1.3201249216575865
+      ],
+      "s_peak": 3.198037781466913,
+      "kappa_peak": 1.2647866020023282,
+      "peak_rate_per_t": 0.08102434449777576,
+      "peak_monodromy_trace": 2.0433331947210753,
+      "peak_monodromy_det_error": 1.6919798895287386e-13,
+      "peak_rate_refinement_abs": 1.1170231406509856e-13,
+      "max_s_edge_discrepancy_spectral_vs_DOP853": 8.220091274324659e-13,
+      "max_trace_change_RK4_double_steps": 2.5192703478893463e-09,
+      "circular_control_growth": 0.0,
+      "circular_control_trace_error": 1.5298873279334657e-13
+    }
+  },
+  "reciprocal_stripe": {
+    "stripe_spacing": 1.581294422975172,
+    "kappa_squared": 1.5996851486045958,
+    "initial_X_V_W_U": [
+      2.0,
+      0.0,
+      0.01,
+      0.03165515812872186
+    ],
+    "normalized_duration_carrier_beats": 34,
+    "peak_probe_energy_fraction": 0.14947656560007078,
+    "peak_time_in_beats": 16.869999999999997,
+    "initial_probe_energy_fraction": 0.0003250844748820811,
+    "one_way_probe_fraction_at_final": 445.1656045265292,
+    "max_relative_energy_drift": 1.6146945139280252e-12,
+    "max_state_discrepancy_tolerance_refinement": 9.82539830746143e-12,
+    "max_full_lattice_force_discrepancy": 1.1796119636642288e-15,
+    "trapezoid_integrated_work_max_relative_residual": 2.2127734455556967e-05
+  }
+}
