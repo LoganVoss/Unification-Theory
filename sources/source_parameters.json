@@ -1,0 +1,15 @@
+{
+  "model_units": "dimensionless",
+  "reference": {
+    "omega": "31/20", "k": "9/10",
+    "initial_position": ["17/10", "0"], "initial_velocity": ["0", "11/10"],
+    "signed_frequencies": ["9/20", "-2"], "amplitudes": ["90/49", "-67/490"],
+    "source_page": "https://chatgpt.com/space/page_55398e42b3c48191b4e35c325fbb3e64"
+  },
+  "anchor_ring": {
+    "anchor_count": 49, "reference_radius": 20, "strict_distance_window": [5, 240],
+    "strength_per_anchor": "2*k*R/N", "fixed_modulation": 1,
+    "source_full_state_return_error": 0.10490185353472457,
+    "source_outer_force_relative_error": 0.0012215230456160589
+  }
+}

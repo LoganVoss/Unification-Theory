@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase to geometry · Unification Theory</title>
+<style>
+:root{color-scheme:light;--ink:#172d40;--muted:#526571;--rule:#c4d3d9;--teal:#007697;--orange:#af4c26;--navy:#173b60;--wash:#f4f8f8}
+*{box-sizing:border-box}
+body{margin:0;background:#fcfdfc;color:var(--ink);font:16px/1.5 Inter,"Helvetica Neue",sans-serif}
+main{max-width:1280px;margin:auto;padding:36px clamp(14px,4.5vw,64px) 40px}
+header{border-top:4px solid var(--navy);padding-top:14px}
+.kicker{font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+h1{font:normal clamp(38px,5vw,65px)/1.08 Baskervville,Georgia,serif;letter-spacing:-.035em;margin:12px 0}
+header p{max-width:790px;color:var(--muted);margin:0 0 24px}
+.controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 18px;padding:15px 0;border-block:1px solid var(--rule)}
+label{display:flex;flex-direction:column;gap:3px;color:var(--muted);font-size:12px;font-weight:650}
+button,select{font:inherit;font-size:14px;color:var(--ink);background:white;border:1px solid #839ba7;border-radius:4px;padding:8px 10px;min-height:36px}
+select{max-width:100%}
+button{min-width:83px;background:var(--navy);color:white;border-color:var(--navy);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d38736;outline-offset:3px}
+.scrub{flex:1 1 170px}input{width:100%;min-width:90px;accent-color:var(--teal);height:32px;margin:0}
+.output{font-variant-numeric:tabular-nums;font-size:12px}
+.plots{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:24px}
+article{min-width:0;padding:0 12px}
+article+article{border-left:1px solid var(--rule)}
+article h2{font-size:16px;margin:0 0 2px;letter-spacing:-.015em}
+article p,.notes{font-size:13px;color:var(--muted)}
+article p{margin:8px 0 0}
+svg{display:block;width:100%;max-width:480px;height:auto;margin:8px auto}
+svg text{font:10px Inter,Arial,sans-serif;fill:var(--muted)}
+.keys{font-size:12px;display:flex;flex-wrap:wrap;gap:4px 10px;margin:8px 0}
+.key::before{display:inline-block;content:"";width:14px;height:3px;background:var(--swatch);vertical-align:middle;margin-right:4px}
+.results{display:grid;grid-template-columns:repeat(5,1fr);margin:26px 0 12px;padding:12px 0;border-block:1px solid var(--rule);background:var(--wash)}
+.results div{padding:0 12px}.results span{display:block;font-size:12px;color:var(--muted)}
+.results output{font:normal 22px/1.25 "IBM Plex Mono",monospace;color:var(--navy)}
+details{margin:15px 0;color:var(--muted);font-size:13px}summary{cursor:pointer;font-weight:650;color:var(--ink)}details p{margin:7px 0}
+.math{font-family:STIX Two Text,Georgia,serif;color:var(--ink);font-size:1.05em}
+@media(max-width:815px){.plots{grid-template-columns:1fr 1fr}.plots article:last-child{grid-column:1/-1;border-left:0;max-width:500px;margin:20px auto 0}.results{grid-template-columns:repeat(3,1fr);row-gap:12px}}
+@media(max-width:550px){main{padding-top:16px}.plots{grid-template-columns:1fr}.plots article+article{border-left:0;border-top:1px solid var(--rule);padding-top:14px;margin-top:15px}.plots article:last-child{grid-column:auto;max-width:100%}article{padding:0}.results{grid-template-columns:repeat(2,1fr)}button{min-width:72px}}
+</style>
+</head>
+<body><main>
+<header><div class="kicker">Unification Theory &nbsp; / &nbsp; Logan Voss</div>
+<h1>Phase to geometry</h1>
+<p>Two circular modes set one radius. Forty-nine rotated copies of the carrier use that radius to select their interacting neighbors.</p></header>
+<section class="controls" aria-label="Simulation controls">
+<label>Launch<select id="launch"><option value="reference">Reference</option><option value="balanced">Equal amplitudes</option><option value="single">Single mode, equal mean</option></select></label>
+<label>Interaction range ℓ<select id="cutoff"><option>0.47</option><option>0.235</option></select></label>
+<label>Time window<select id="window"><option value="1">One radial beat</option><option value="49">Full reference period</option></select></label>
+<button id="play" type="button" aria-pressed="false">Play</button>
+<label class="scrub" for="time"><span>Time <output class="output" id="time-text"></output></span><input id="time" type="range" min="0" max="9800" step="1" value="0"></label>
+</section>
+<section class="plots" aria-label="Linked phase and geometry plots">
+<article><h2>Counter-rotating modes</h2>
+<svg id="orbit" viewBox="0 0 300 255" role="img" aria-label="Analytic trajectory with the two mode vectors added head to tail"></svg>
+<div class="keys"><span class="key" style="--swatch:#007697">+0.45 mode</span><span class="key" style="--swatch:#af4c26">−2 mode</span></div>
+<p id="amplitudes"></p></article>
+<article><h2>Interactions among 49 sites</h2>
+<svg id="graph" viewBox="0 0 300 255" role="img" aria-label="Graph of carrier-state pairs within the selected interaction range"></svg>
+<div class="keys"><span class="key" style="--swatch:#007697">First neighbor</span><span class="key" style="--swatch:#af4c26">Second</span><span class="key" style="--swatch:#657283">More distant</span></div>
+<p>Sites keep their seed order. Second-neighbor links curve inward for visibility. Each pair’s internal-state separation sets its weight.</p></article>
+<article><h2>Radius and link weights</h2>
+<svg id="history" viewBox="0 0 300 255" role="img" aria-label="Radius and first two neighbor weights over one beat with current phase cursor"></svg>
+<div class="keys"><span class="key" style="--swatch:#173b60">Radius</span><span class="key" style="--swatch:#007697">First weight</span><span class="key" style="--swatch:#af4c26">Second weight</span></div>
+<p>The cursor follows the carrier phase. Each beat rotates the reference orbit by 18π/49.</p></article>
+</section>
+<section class="results" aria-label="Current analytical values">
+<div><span>Radius |z|</span><output id="radius"></output></div>
+<div><span>Neighbors per site</span><output id="degree"></output></div>
+<div><span>Connected components</span><output id="components"></output></div>
+<div><span>First weight</span><output id="w1"></output></div>
+<div><span>Second weight</span><output id="w2"></output></div>
+</section>
+<details><summary>Equations and normalization</summary>
+<p class="math">z(t) = A exp(9it/20) + B exp(−2it), &nbsp; zⱼ = exp(2πij/49) z(t), &nbsp; dₘ = 2|z| sin(πm/49).</p>
+<p>Each site has two neighbors in each shell m = 1,…,24. A pair interacts when its distance d is below ℓ. With s = clip[(ℓ² − d²)/(0.19ℓ²), 0, 1], its weight is s³(10 − 15s + 6s²). Weights reach unity for d ≤ 0.9ℓ. Line opacity indicates weight. The circular seed is prescribed. The support graph follows from the pair rule.</p>
+<p>All quantities are dimensionless. One beat lasts 40π/49. The full reference period lasts 40π. The single-mode control preserves the reference time-averaged squared radius. This view follows the zero-probe analytical orbit. The repository also contains finite-probe simulations with backreaction.</p>
+</details>
+</main>
+<script>
+"use strict";
+const N=49, TURN=2*Math.PI, BEAT=40*Math.PI/49;
+const blue="#007697", orange="#af4c26", navy="#173b60", gray="#657283", rule="#c4d3d9";
+const byId=id=>document.getElementById(id);
+const scales={reference:[90/49,-67/490],balanced:[1,1],single:[Math.hypot(90/49,67/490),0]};
+function modeState(t,a,b){
+  const p=.45*t,q=-2*t,ax=a*Math.cos(p),ay=a*Math.sin(p),bx=b*Math.cos(q),by=b*Math.sin(q);
+  const x=ax+bx,y=ay+by; return {ax,ay,x,y,r:Math.hypot(x,y)};
+}
+function shellWeight(r,m,ell){
+  const d=2*r*Math.sin(Math.PI*m/N);
+  const t=Math.min(1,Math.max(0,(ell*ell-d*d)/((1-.9**2)*ell*ell)));
+  return t**3*(10+t*(6*t-15));
+}
+function liveWeights(r,ell){return Array.from({length:24},(_,j)=>shellWeight(r,j+1,ell));}
+function point(x,y){return x.toFixed(3)+","+y.toFixed(3);}
+function el(tag,attrs,parent,txt){
+  const child=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  Object.keys(attrs).forEach(k=>child.setAttribute(k,attrs[k]));
+  if(txt!==undefined) child.textContent=txt;
+  if(parent) parent.appendChild(child); return child;
+}
+function line(parent,x1,y1,x2,y2,color,width,dash){
+  const attrs={x1,y1,x2,y2,stroke:color,"stroke-width":width};
+  if(dash)attrs["stroke-dasharray"]=dash;
+  return el("line",attrs,parent);
+}
+const orbit=byId("orbit"),graph=byId("graph"),history=byId("history");
+const cx=150,cy=122,scale=52;
+const X=x=>cx+x*scale,Y=y=>cy-y*scale;
+line(orbit,17,cy,283,cy,rule,.8);line(orbit,cx,6,cx,237,rule,.8);
+el("text",{x:277,y:cy+14},orbit,"x");el("text",{x:cx+6,y:12},orbit,"y");
+const trace=el("path",{fill:"none",stroke:"#aacbd2","stroke-width":.75},orbit);
+const slow=line(orbit,cx,cy,cx,cy,blue,2.3),fast=line(orbit,cx,cy,cx,cy,orange,2.3);
+const dot=el("circle",{r:3.4,fill:navy,stroke:"white","stroke-width":.8},orbit);
+const elbow=el("circle",{r:2.4,fill:blue},orbit);
+const outer=110;
+const sites=Array.from({length:N},(_,i)=>[cx+outer*Math.cos(TURN*i/N),cy-outer*Math.sin(TURN*i/N)]);
+const shells=[];
+for(let m=24;m>=1;m--){
+  let path="";
+  for(let i=0;i<N;i++){
+    const j=(i+m)%N,u=sites[i],v=sites[j];path+="M"+point(...u);
+    if(m===2){
+      const midx=(u[0]+v[0])/2,midy=(u[1]+v[1])/2;
+      path+="Q"+point(cx+.70*(midx-cx),cy+.70*(midy-cy))+" "+point(...v);
+    }else{path+="L"+point(...v);}
+  }
+  const color=m===1?blue:m===2?orange:gray;
+  shells[m]=el("path",{d:path,fill:"none",stroke:color,"stroke-width":m<3?2.1:.55},graph);
+}
+for(const [x,y] of sites)el("circle",{cx:x,cy:y,r:2.1,fill:navy},graph);
+const L=29,R=288,tops=[18,137],height=69;
+for(let k=0;k<2;k++){
+  const y=tops[k],max=k===0?2:1;
+  line(history,L,y,L,y+height,rule,.9); line(history,L,y+height,R,y+height,rule,.9);
+  line(history,L,y,R,y,rule,.6,"3 3");
+  el("text",{x:L-8,y:y+4,"text-anchor":"end"},history,String(max));
+  el("text",{x:L-8,y:y+height+3,"text-anchor":"end"},history,"0");
+  el("text",{x:L+4,y:y+height+15},history,k===0?"Radius  |z|":"Weight");
+}
+for(const p of [0,.5,1])el("text",{x:L+p*(R-L),y:235,"text-anchor":"middle"},history,String(p));
+el("text",{x:(L+R)/2,y:251,"text-anchor":"middle"},history,"Fraction of carrier beat");
+const plotted=[navy,blue,orange].map(color=>el("path",{fill:"none",stroke:color,"stroke-width":2},history));
+plotted[2].setAttribute("stroke-dasharray","4 2");
+const cursor=line(history,L,tops[0],L,tops[1]+height,gray,1,"3 3");
+let a,b,ell,beats,playing=false,lastFrame=0,fraction=0;
+const range=byId("time");
+function chartPosition(phase,v,k){
+  return point(L+phase*(R-L),tops[k===0?0:1]+height*(1-v/(k===0?2:1)));
+}
+function resetPlots(){
+  [a,b]=scales[byId("launch").value];ell=Number(byId("cutoff").value);beats=Number(byId("window").value);
+  byId("amplitudes").textContent="Signed amplitudes  A = "+a.toFixed(4)+", B = "+b.toFixed(4)+". Pale trace shows the full reference time span.";
+  let path="";
+  for(let j=0;j<=4000;j++){const s=modeState(49*BEAT*j/4000,a,b);path+=(j?"L":"M")+point(X(s.x),Y(s.y));}
+  trace.setAttribute("d",path);
+  const histories=["","",""];
+  for(let j=0;j<=500;j++){
+    const phase=j/500,r=modeState(phase*BEAT,a,b).r;
+    const vals=[r,shellWeight(r,1,ell),shellWeight(r,2,ell)];
+    vals.forEach((v,k)=>histories[k]+=(j?"L":"M")+chartPosition(phase,v,k));
+  }
+  histories.forEach((d,k)=>plotted[k].setAttribute("d",d)); render();
+}
+function render(){
+  const t=fraction*beats*BEAT,s=modeState(t,a,b),w=liveWeights(s.r,ell);
+  slow.setAttribute("x2",X(s.ax));slow.setAttribute("y2",Y(s.ay));
+  fast.setAttribute("x1",X(s.ax));fast.setAttribute("y1",Y(s.ay));
+  fast.setAttribute("x2",X(s.x));fast.setAttribute("y2",Y(s.y));
+  elbow.setAttribute("cx",X(s.ax));elbow.setAttribute("cy",Y(s.ay));
+  dot.setAttribute("cx",X(s.x));dot.setAttribute("cy",Y(s.y));
+  w.forEach((weight,j)=>shells[j+1].setAttribute("opacity",weight===0?0:
+    (j<2?.18+.82*weight:.03+.32*weight)));
+  const beatNumber=fraction*beats,phase=fraction===1?1:beatNumber%1,u=L+phase*(R-L);
+  cursor.setAttribute("x1",u);cursor.setAttribute("x2",u);
+  const n=2*w.filter(weight=>weight>0).length;
+  byId("time-text").textContent="t = "+t.toFixed(3)+"  ·  "+beatNumber.toFixed(2)+" beats";
+  byId("radius").textContent=s.r.toFixed(4);byId("degree").textContent=n;
+  byId("components").textContent=n?1:N;
+  byId("w1").textContent=w[0].toFixed(4);byId("w2").textContent=w[1].toFixed(4);
+}
+function stop(){
+  playing=false;byId("play").textContent="Play";byId("play").setAttribute("aria-pressed","false");lastFrame=0;
+}
+function tick(now){
+  if(!playing)return;
+  if(lastFrame)fraction=Math.min(1,fraction+(now-lastFrame)/(beats===1?6400:31000));
+  lastFrame=now;range.value=Math.round(Number(range.max)*fraction);render();
+  if(fraction===1)stop();else requestAnimationFrame(tick);
+}
+range.addEventListener("input",()=>{stop();fraction=Number(range.value)/Number(range.max);render();});
+byId("play").addEventListener("click",()=>{
+  if(playing){stop();return;}
+  if(fraction>=1)fraction=0;
+  playing=true;byId("play").textContent="Pause";byId("play").setAttribute("aria-pressed","true");
+  requestAnimationFrame(tick);
+});
+for(const id of ["launch","cutoff","window"]){
+  byId(id).addEventListener("change",()=>{stop();resetPlots();});
+}
+resetPlots();
+</script></body></html>

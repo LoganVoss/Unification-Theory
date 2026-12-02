@@ -1,0 +1,39 @@
+{
+  "einstein_scalar": {
+    "determinant": -1,
+    "R_uu": "2*h(u)",
+    "ricci_scalar": "0",
+    "scalar_wave_operator": "0",
+    "nonzero_trace_reversed_Einstein_residuals": 0
+  },
+  "Weak then strong": {
+    "transfer_matrix": [
+      [
+        0.2500000000000003,
+        0.6122448979591838
+      ],
+      [
+        -1.8375000000000004,
+        -0.49999999999999956
+      ]
+    ],
+    "determinant": 1.0000000000000007,
+    "integrated_h": 2.8863382504856228,
+    "DOP853_max_error": 4.6906922790412864e-14
+  },
+  "Strong then weak": {
+    "transfer_matrix": [
+      [
+        -0.4999999999999996,
+        0.6122448979591838
+      ],
+      [
+        -1.8375000000000004,
+        0.2500000000000003
+      ]
+    ],
+    "determinant": 1.0000000000000007,
+    "integrated_h": 2.8863382504856228,
+    "DOP853_max_error": 5.0459636469213365e-14
+  }
+}

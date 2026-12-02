@@ -1,0 +1,36 @@
+{
+  "0.47": {
+    "switched_shell": 2,
+    "critical_radius": 1.8377010945846894,
+    "active_fraction": 0.4904006564641015,
+    "component_counts": [
+      1
+    ],
+    "max_spectrum_error": 3.8191672047105385e-14,
+    "first_harmonic_gap_range": [
+      0.016419972353507777,
+      0.07567819697440639
+    ]
+  },
+  "0.235": {
+    "switched_shell": 1,
+    "critical_radius": 1.8339253405930411,
+    "active_fraction": 0.4816065656250883,
+    "component_counts": [
+      1,
+      49
+    ],
+    "max_spectrum_error": 6.727951529228449e-14,
+    "first_harmonic_gap_range": [
+      0.0,
+      0.014554002530211394
+    ]
+  },
+  "nonlinear": {
+    "relative_energy_drift": 1.6535911270061277e-11,
+    "max_state_change_refined": 5.197905242892986e-07,
+    "max_carrier_departure": 0.05192852458398931,
+    "launch_probe_amplitude": 0.08,
+    "beats": 2
+  }
+}
