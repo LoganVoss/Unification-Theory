@@ -1,0 +1,134 @@
+{
+  "sites": [
+    16,
+    16
+  ],
+  "polarizations": 2,
+  "spacing": 1.0,
+  "hbar": 0.01,
+  "onsite_frequency": 1.225,
+  "mean_launch": [
+    1.7,
+    0.0,
+    0.0,
+    2.4175
+  ],
+  "C_mean": 3.8899999999999997,
+  "C_mean_dot": 0.0,
+  "squeeze_magnitude_in_selected_bands": 0.5,
+  "low_band_kappa_squared": [
+    0.25,
+    2.2
+  ],
+  "high_band_kappa_squared": [
+    5.5,
+    8.1
+  ],
+  "momenta_per_polarization": [
+    52,
+    61
+  ],
+  "occupation_in_bands": 0.2715403174076219,
+  "high_cosine_root_bracket": [
+    -1.0,
+    0.0
+  ],
+  "quartic_energy_differences_at_bracket": [
+    -1.6483289699730226e-06,
+    3.074853543736517e-06
+  ],
+  "state_A": {
+    "low_cos": 0.0,
+    "high_cos": 0.0,
+    "classical_energy": 5.090556250000001,
+    "quadratic_fluctuation_energy": 0.049576876209447444,
+    "quartic_fluctuation_energy": 1.1553203705971373e-05,
+    "full_energy": 5.140144679413154,
+    "gradient_variance": 0.011413356307738763,
+    "C_mean_ddot": 2.9490308005412693,
+    "R_mean": 0.1001983339063652,
+    "retarded_moment_intercept": 1.512038356307739,
+    "retarded_moment_slope": 3.8905978363815197,
+    "purity_determinant_error": 1.6940658945086007e-20,
+    "max_harmonic_occupation_error": 1.6653345369377348e-16
+  },
+  "state_B": {
+    "low_cos": 0.5,
+    "high_cos": -0.6431541249898857,
+    "classical_energy": 5.090556250000001,
+    "quadratic_fluctuation_energy": 0.049576876209447444,
+    "quartic_fluctuation_energy": 1.1553203705971371e-05,
+    "full_energy": 5.140144679413154,
+    "gradient_variance": 0.00971751255238109,
+    "C_mean_ddot": 2.9588327774472347,
+    "R_mean": 0.10053137273213338,
+    "retarded_moment_intercept": 1.5103425125523815,
+    "retarded_moment_slope": 3.891163121845771,
+    "purity_determinant_error": 1.6940658945086007e-20,
+    "max_harmonic_occupation_error": 1.6653345369377348e-16
+  },
+  "exact_initial_contrasts_B_minus_A": {
+    "full_energy": 0.0,
+    "quadratic_fluctuation_energy": 0.0,
+    "quartic_fluctuation_energy": -1.6940658945086007e-21,
+    "gradient_variance": -0.001695843755357673,
+    "C_mean_ddot": 0.009801976905965404,
+    "R_mean": 0.0003330388257681699,
+    "retarded_moment_intercept": -0.0016958437553575845,
+    "retarded_moment_slope": 0.000565285464251275
+  },
+  "gauss_hermite_unsplit_edge_checks": {
+    "state_A": {
+      "energy": 5.140144679413153,
+      "C_mean_ddot": 2.94903080054128
+    },
+    "state_B": {
+      "energy": 5.140144679413165,
+      "C_mean_ddot": 2.9588327774472347
+    }
+  },
+  "displaced_potential_moment_checks": {
+    "state_A": {
+      "kappa_squared": [
+        0.0,
+        0.15224093497742647,
+        1.2346331352698203,
+        1.3868740702472468,
+        4.0,
+        8.0
+      ],
+      "measured_moments": [
+        1.512038356307779,
+        2.104346608539648,
+        6.31549936111347,
+        6.907807613345317,
+        17.074429701833825,
+        32.636821047359966
+      ],
+      "fitted_intercept": 1.5120383563077655,
+      "fitted_slope": 3.8905978363815246,
+      "max_fit_residual": 3.907985046680551e-14
+    },
+    "state_B": {
+      "kappa_squared": [
+        0.0,
+        0.15224093497742647,
+        1.2346331352698203,
+        1.3868740702472468,
+        4.0,
+        8.0
+      ],
+      "measured_moments": [
+        1.5103425125523817,
+        2.102736824371926,
+        6.314501437523146,
+        6.906895749342591,
+        17.074994999935488,
+        32.63964748731862
+      ],
+      "fitted_intercept": 1.5103425125523977,
+      "fitted_slope": 3.8911631218457785,
+      "max_fit_residual": 4.529709940470639e-14
+    }
+  }
+}

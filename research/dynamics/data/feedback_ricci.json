@@ -1,0 +1,14 @@
+{
+  "coordinates": [
+    "t",
+    "x",
+    "y"
+  ],
+  "metric": [
+    "-C^2",
+    "C",
+    "C"
+  ],
+  "Ricci_scalar": "(-3*C(t, x, y)**2*Derivative(C(t, x, y), (x, 2)) - 3*C(t, x, y)**2*Derivative(C(t, x, y), (y, 2)) + 2*C(t, x, y)*Derivative(C(t, x, y), (t, 2)) + C(t, x, y)*Derivative(C(t, x, y), x)**2 + C(t, x, y)*Derivative(C(t, x, y), y)**2 - 5*Derivative(C(t, x, y), t)**2/2)/C(t, x, y)**4",
+  "residual": "0"
+}

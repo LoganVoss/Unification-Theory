@@ -1,0 +1,336 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.8in,right=.8in,top=.82in,bottom=.82in,headheight=15pt,headsep=16pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\definecolor{ink}{HTML}{142C39}
+\definecolor{ocean}{HTML}{075B76}
+\definecolor{muted}{HTML}{476575}
+\definecolor{linec}{HTML}{A8CBD6}
+\hypersetup{colorlinks=true,urlcolor=ocean,linkcolor=ocean,pdftitle={Unification Theory II - Gravity from counter-rotating matter waves},pdfauthor={Logan Voss},pdfsubject={Microscopic scalar gravity, wave backreaction, and directional probe cancellation}}
+\graphicspath{{figures/}{../../figures/}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\footnotesize\color{muted}Unification Theory\enspace / \enspace Dynamics}
+\rhead{\sffamily\footnotesize\color{muted}Logan Voss}
+\lfoot{\sffamily\footnotesize\color{muted}Theoretical and computational physics\enspace / \enspace Research preprint II}
+\rfoot{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus .5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{5pt}
+\color{ink}\raggedbottom\setlength{\emergencystretch}{1.2em}
+\newcommand{\parthead}[3]{\clearpage\phantomsection\pdfbookmark[1]{#2}{#1}\vspace*{-5pt}{\sffamily\small\bfseries\color{ocean}#3\par}\vspace{2pt}{\LARGE\bfseries #2\par}\vspace{6pt}}
+\newcommand{\subh}[1]{\par\vspace{3pt}{\sffamily\normalsize\bfseries\color{ocean}#1}\par\vspace{-2pt}}
+\newcommand{\fig}[4]{\par\vspace{2pt}\begin{center}\includegraphics[width=\linewidth,height=#2,keepaspectratio]{#1}\end{center}\vspace{-7pt}{\small\sffamily\textbf{Figure #3.} #4\par}\vspace{4pt}}
+\newcommand{\repo}[2]{\href{https://github.com/LoganVoss/Unification-Theory/blob/main/#1}{#2}}
+\newcommand{\ev}[2]{\repo{research/dynamics/#1}{#2}}
+\newcommand{\record}[2]{\par\vspace{2pt}{\small\sffamily\color{muted}Evidence\enspace\textperiodcentered\enspace\ev{#1}{#2}.}\par}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\Ric}{\mathcal R}
+\begin{document}
+\thispagestyle{empty}\pdfbookmark[0]{Unification Theory II}{front}
+{\sffamily\small\bfseries\color{ocean}THEORETICAL AND COMPUTATIONAL PHYSICS\hfill 2 DECEMBER 2026\par}
+\vspace{6pt}{\color{linec}\hrule height 1pt}\vspace{13pt}
+{\fontsize{39}{43}\selectfont\bfseries Unification Theory\par}
+\vspace{4pt}{\LARGE Gravity from counter-rotating matter waves\par}
+\vspace{8pt}{\large\sffamily Logan Voss}\hfill{\small\sffamily Research preprint\enspace / \enspace Second edition}\par
+\vspace{8pt}\includegraphics[width=\linewidth,height=2.44in,keepaspectratio,trim=0 240 0 240,clip]{header.jpg}\par
+{\sffamily\footnotesize\color{muted}Cover artwork by Logan Voss. Numbered figures report analytic solutions and numerical experiments.}\par
+\subh{Abstract}
+Can a wave change the spacetime through which the next wave travels? Starting from a lattice of planar oscillators with counter-rotating normal modes, we derive an exact local force law for the coefficient that controls wave propagation. The interaction energy fixes the source, including its sign. Two preparations with identical co-rotating energy at every site and identical initial continuum metric and metric velocity produce opposite reconstructed scalar curvatures at the same point. In a second experiment, two freely evolving waves write a spatial interference pattern into the carrier. Its stationary radial response obeys a lattice Poisson equation. At a predicted carrier radius the response cancels the leading stationary interference fringe in a horizontal bond probe. A measurement over 1.75 slow periods, calibrated at one wave amplitude, reduces the fitted offset by factors of 89 to 564 at three held-out amplitudes. We also construct quantum preparations with identical mean energy and harmonic occupations but different exact initial accelerations of the mean carrier. These results establish reciprocal scalar gravitational dynamics for a specified \(2+1\)-dimensional effective metric. Cyclic optical focusing excludes Einstein dynamics with positive coupling and null-energy-respecting matter on those solutions. The regulated one-loop correction also departs from a pure Einstein--Hilbert form. All results in this edition are mathematical or computational.
+\vfill{\small\sffamily\color{muted}Keywords\enspace\textperiodcentered\enspace analogue gravity, backreaction, interference, discrete fields, quantum fluctuations}\par
+{\color{linec}\hrule height .5pt}\vspace{4pt}
+{\sffamily\small\href{https://github.com/LoganVoss/Unification-Theory}{Paper, data and reproducible calculations}\hfill\repo{research/archive/Unification-Theory-v1.pdf}{First edition in the research archive}}
+
+\parthead{action}{The oscillator that supplies both fields}{01\quad / \quad MICROSCOPIC INPUT}
+The orbit in Figure 1 has two descriptions. In the laboratory its measured path decomposes into two unequal circles turning in opposite directions. In a rotating frame it sees an ellipse. The distance to the origin is the same in either frame. An interaction sensitive to that distance can turn the beat into a changing transmission speed. The question in this edition is how the transmitted waves change the beat in return.
+\begin{equation}
+ \ddot z+i\Omega\dot z+kz=0,\quad (\Omega,k)=(31/20,9/10),\qquad
+ u=e^{i\Omega t/2}z,\quad \nu=\sqrt{k+\Omega^2/4}=49/40 .
+\end{equation}
+With \((z,\dot z)=(1.7,1.1i)\) at launch, \(u=Ae^{i\nu t}+Be^{-i\nu t}\), \(A=90/49,\ B=-67/490\). The signed laboratory frequencies are \(9/20\) and \(-2\). The metric samples their difference \(2\nu\).
+\fig{source_modes.png}{2.05in}{1}{Idealized counter-rotating mode superposition from the first edition. The radial beat survives a rotation of the coordinate frame. A single circular mode gives a constant reference for the interference experiment.}
+Give each vertex of a periodic square array one complex position \(u_i\), interpreted as two real unit-inertia coordinates. On an edge \(ij\), set \(m=(u_i+u_j)/2,\ d=u_j-u_i,\ C_m=b+\lambda |m|^2\). The spacing is \(a\), \(b>0\), \(\lambda>0\). Each undirected edge contributes once to the archived action in rotating coordinates,
+\begin{equation}\label{act}
+ L=\tfrac12\sum_i(|\dot u_i|^2-\nu^2|u_i|^2)
+       -\tfrac1{2a^2}\sum_{\langle ij\rangle} C_m |d|^2 .
+\end{equation}
+The continuum convention extracts the common site-density factor \(a^{-2}\) from the action. All simulations use dimensionless oscillator units with \(b=\lambda=1\). The lattice, inertial normalization and clock are physical inputs. Smooth inhomogeneous fields have a common Cartesian principal coefficient \(C=b+\lambda |u|^2\). The two polarizations share densitized inverse metric \(\sqrt{-g}\,g^{\mu\nu}=\mathrm{diag}(-1,C,C)\), giving \(\dd s^2=-C^2\dd t^2+C\,\dd\mathbf{x}^2\). Both the time and space kinetic densities fix this metric representative. Ray directions alone determine its conformal class.
+\par{\small\sffamily\color{muted}Source\enspace\textperiodcentered\enspace\repo{research/archive/Unification-Theory-v1.pdf}{Voss, first edition, Sections 1 and 4}.}
+
+\parthead{balance}{An exact local law for the metric coefficient}{02\quad / \quad FORCE BALANCE}
+Let \(C_i=b+\lambda |u_i|^2\) and \(\Delta_a f_i=a^{-2}\sum_{j\sim i}(f_j-f_i)\). Splitting each bond energy equally between its endpoints gives
+\begin{equation}
+ e_i=\tfrac12(|\dot u_i|^2+\nu^2|u_i|^2)
+       +\tfrac1{4a^2}\sum_{j\sim i}C_m|d|^2 .
+\end{equation}
+At every vertex, for arbitrary initial conditions, Eq.~\eqref{act} implies
+\begin{equation}\label{local}
+ \boxed{\ \ddot C_i-\tfrac12\Delta_a(C^2)_i+4\nu^2(C_i-b)
+ =4\lambda e_i-\frac{\lambda}{a^2}\sum_{j\sim i}(3C_m-b)|d|^2.\ }
+\end{equation}
+The last term is measurable from relative displacements. It can reverse the sign of the metric acceleration produced by a fixed local energy.
+\subh{Derivation}
+Differentiate the edge potential with respect to \(u_i\) as a two-vector. Its force on the left endpoint is \(f_{ij}=(C_m d-\lambda m|d|^2/2)/a^2\). Then \(\ddot C_i=2\lambda(|\dot u_i|^2-\nu^2|u_i|^2+\sum u_i\cdot f_{ij})\). On a single edge, use \(2\lambda u_i\cdot d=C_j-C_i-\lambda|d|^2\) and \(C_i+C_j=2C_m+\lambda |d|^2/2\) to obtain
+\begin{equation}
+ 2\lambda a^2 u_i\cdot f_{ij}
+  =\tfrac12(C_j^2-C_i^2)-\lambda(2C_m-b)|d|^2 .
+\end{equation}
+Substituting the site energy gives Eq.~\eqref{local}. The periodic sum of the flux vanishes. If \(Z=\sum_i(C_i-b)\), \(E=\sum_i e_i\), and \(V_2,V_4\) are the quadratic and quartic \emph{edge} energies, the resulting virial identity is
+\begin{equation}
+ \ddot Z+4\nu^2Z=4\lambda E-8\lambda V_2-12\lambda V_4 .
+\end{equation}
+\subh{Two independent readings of the same force}
+In a \(72^2\) lattice we evolved Cartesian positions and velocities under the edge force. Across three inhomogeneous or reference preparations and 23 sampled times, evaluating both sides of Eq.~\eqref{local} gave a maximum site residual of \(2.16\times10^{-12}\). The mean virial residual was below \(8.9\times10^{-15}\). Estimating the initial acceleration from positions at three times, instead of substituting the force, recovered the two spatial source fields to relative \(L^2\) error \(3.72\times10^{-6}\). The first comparison checks algebra and implementation. The second tests what a finite-cadence measurement could reconstruct.
+\record{notes/feedback_derivation.md}{Local derivation, energy convention, independent time readout and residuals}
+
+\parthead{continuum}{How a matter phase sources curvature}{03\quad / \quad CONTINUUM FIELD EQUATIONS}
+On smooth configurations the leading continuum density of Eq.~\eqref{act} is \((|u_t|^2-\nu^2|u|^2-C|\nabla u|^2)/2\). Write \(u=r e^{i\theta}\), \(D=C-b=\lambda r^2\). Wherever \(D>0\), this is exactly
+\begin{equation}
+ {\cal L}=\frac{C_t^2-C|\nabla C|^2}{8\lambda D}
+        -\frac{\nu^2D}{2\lambda}
+        +\frac{D}{2\lambda}(\theta_t^2-C|\nabla\theta|^2).
+\end{equation}
+Varying the amplitude and phase separately gives a closed pair of equations,
+\begin{align}
+ C_{tt}-C\Delta C-\frac{C_t^2-b|\nabla C|^2}{2D}+2\nu^2D
+    &=2D[\theta_t^2-(2C-b)|\nabla\theta|^2],\label{scalar}\\
+ \partial_t(D\theta_t)&=\nabla\!\cdot(CD\nabla\theta).\label{phase}
+\end{align}
+Equation~\eqref{phase} conserves angular charge. The radial wave and the phase wave share the characteristic speed \(\sqrt C\). The factor \(D\) in the phase current controls amplitude transport. A temporal phase rotation and a spatial phase gradient enter Eq.~\eqref{scalar} with opposing signs. The polar coordinates fail at \(u=0\), where the original Cartesian equation and Eq.~\eqref{local} remain regular and \(C=b\).
+\subh{Curvature as a sourced observable}
+With sign convention \(R_{\mu\nu}=\partial_\rho\Gamma^\rho_{\mu\nu}-\partial_\nu\Gamma^\rho_{\mu\rho}+\cdots\), direct contraction of the connection yields
+\begin{equation}
+ \Ric=\frac{2C_{tt}}{C^3}-\frac{5C_t^2}{2C^4}
+      -\frac{3\Delta C}{C^2}+\frac{|\nabla C|^2}{C^3}.
+\end{equation}
+The smooth limit of Eq.~\eqref{local} has source \(4\lambda e-2\lambda(3C-b)|\nabla u|^2\), where \(e=(|u_t|^2+\nu^2|u|^2+C|\nabla u|^2)/2\). Eliminating \(C_{tt}\) gives a direct relation between microscopic measurements and curvature,
+\begin{equation}
+ C^3\Ric=8\lambda e-4\lambda(3C-b)|\nabla u|^2-8\nu^2D
+          -C\Delta C+3|\nabla C|^2-\frac{5 C_t^2}{2C}.
+\end{equation}
+The source law retains stress information through strain. Its predictive content comes from specifying the phase and geometry together. One scalar fixes both the lapse \(C\) and the spatial scale \(\sqrt C\) in laboratory coordinates. The underlying variational problem therefore supplies one scalar gravitational response, alongside one matter phase. Varying an independent lapse or spatial tensor would introduce degrees of freedom absent from Eq.~\eqref{act}.
+\record{code/feedback_ricci.py}{Symbolic Ricci contraction from the connection}
+\record{notes/radial_derivation.md}{Field variation, Hamiltonian and charge constraint}
+
+\parthead{poisson}{Two free waves generate a Poisson source}{04\quad / \quad STATIONARY RESPONSE}
+Use a circular carrier \(u_i=e^{i\nu t}(R+w_i)\), with \(C_*=b+\lambda R^2\). In this second rotating frame the linear operator on \(w\) is \(\partial_t^2+2i\nu\partial_t-C_*\Delta_a\). For a real radial force and a Fourier mode \(q\), elimination of the tangential displacement gives the retarded radial susceptibility
+\begin{equation}
+ \chi_{xx}(s,q)=\frac{C_*\kappa_q^2-s^2}{(C_*\kappa_q^2-s^2)^2-4\nu^2s^2},
+ \quad s=\omega+i0^+,\qquad \kappa_q^2=\frac4{a^2}\sum_d\sin^2(q_da/2).
+\end{equation}
+The positive poles are \(h_q-\nu\) and \(h_q+\nu\), \(h_q=\sqrt{\nu^2+C_*\kappa_q^2}\). The low branch softens quadratically. The static response at \(q\ne0\) is \(1/(C_*\kappa_q^2)\). A source for this response already exists among the free waves of Eq.~\eqref{act}.
+\subh{A source formed from two modes}
+Launch \(w_i=\epsilon e^{i\phi} f_i e^{-i(\nu+h_p)t}+O(\epsilon^2)\), with \(f_i=(e^{ik_1\cdot x_i}+e^{ik_2\cdot x_i})/\sqrt2\) and \(\kappa_{k_1}^2=\kappa_{k_2}^2=\kappa_p^2\). These waves counter-rotate relative to the uniform carrier in the \(u\) frame. Average four initial phases \(\phi=0,\pi/2,\pi,3\pi/2\). Expanding the exact force on one bond and dividing its surviving quadratic term by \(\epsilon^2\) gives
+\begin{equation}
+ \frac{\lambda R}{a^2}
+  \left[\overline{(f_i+f_j)/2}\,(f_j-f_i)-\tfrac12|f_j-f_i|^2\right]
+ =\frac{\lambda R}{a^2}\bar f_i(f_j-f_i).
+\end{equation}
+The neighbor sum is \(\lambda R\bar f_i\Delta_a f_i=-\lambda R\kappa_p^2|f_i|^2\), real and time independent. Subtracting its spatial average removes the uniform mode. The intensity fringe \(1+\cos(q\cdot x)\), \(q=k_1-k_2\), sources a stationary particular solution of the radial equation,
+\begin{equation}\label{poiss}
+ \Delta_a x_{\rm stat}=\frac{\lambda R\kappa_p^2}{C_*}
+       (|f|^2-\overline{|f|^2}),\qquad
+ X_q=-\frac{\lambda R\kappa_p^2}{C_*\kappa_q^2}.
+\end{equation}
+Here \(X_q\) is the cosine amplitude of \(x_{\rm stat}\) per \(\epsilon^2\). With zero initial second-order displacement and velocity the measured radial amplitude is \(X_q F_q(t)\), where
+\begin{equation}\label{step}
+ F_q=1-\tfrac12(1+\nu/h_q)\cos[(h_q-\nu)t]
+      -\tfrac12(1-\nu/h_q)\cos[(h_q+\nu)t].
+\end{equation}
+The undamped response keeps oscillating. Its fitted constant component has the inverse lattice Laplacian; the observation time required to resolve it grows as \(\kappa_q^{-2}\). Taking long wavelength at fixed time gives a finite response. The interference experiment probes a zero-mean spatial grating, so it gives no external mass law or three-dimensional Newton constant.
+\record{code/interference.py}{Nonlinear force integrator, phase cycle, response poles and estimator}
+
+\parthead{probe}{A directional fringe can disappear}{05\quad / \quad DIFFERENTIAL PROBE}
+A probe need only displace the right end of a bond a small amount and read the acceleration of the left end. Repeating the displacement along the two real polarizations and taking half the trace defines
+\begin{equation}
+ B_{ij}=\tfrac{a^2}{2}\operatorname{tr}\!\left(\frac{\partial f_{ij}}{\partial u_j}\right)
+       =b+\lambda\Rea(\bar u_i u_j)=C_m-\lambda|d|^2/4.
+\end{equation}
+The last equality separates the actual incremental transmission coefficient from the coefficient in the bond energy. They agree on a uniform background. The zero-frequency cosine amplitude of the phase-cycled \(B_{i,i+\hat d}\), projected at bond midpoints and divided by \(\epsilon^2\), is
+\begin{equation}\label{null}
+ P_d=\lambda\left[\cos((k_{1d}+k_{2d})a/2)
+       -\cos(q_da/2)\,\frac{2\lambda R^2\kappa_p^2}{C_*\kappa_q^2}\right].
+\end{equation}
+The first term is the direct cross-correlation of the two waves. The second samples the common carrier displacement \(X_q\) from Eq.~\eqref{poiss}. For \(q_x=0\), put \(\beta=\cos((k_{1x}+k_{2x})a/2)\). When positive and finite, the predicted zero is
+\begin{equation}
+ R_*^2=\frac{b\beta\kappa_q^2}{\lambda(2\kappa_p^2-\beta\kappa_q^2)} .
+\end{equation}
+\fig{interference.png}{2.77in}{2}{Left, the measured carrier depression follows the predicted inverse spatial eigenvalue over five fringe orientations at fixed pump eigenvalue. Right, the direct interference signal is positive while the displaced carrier contributes a negative fringe. Their sum crosses zero at \(R_*=0.84074321\). Symbols come from full nonlinear trajectories.}
+On a \(24^2\) torus of side \(2\pi\) with \(k_1=(3,2)\), \(k_2=(3,-2)\), the fitted horizontal coefficients at \(R/R_*=0.7,1,1.3\) are \(+0.268029,\allowbreak +0.000331,\allowbreak -0.221918\) for \(\epsilon=0.015\). The leading predictions are \(+0.267852,\ 0,\ -0.222323\). The cancellation concerns the horizontal stationary \emph{modulation}. The unmodulated signal, time-dependent response and other bond directions remain measurable.
+\record{data/interference.json}{Predictions, measured coefficients and controls for every launch}
+
+\parthead{scaling}{What a null signal looks like in time}{06\quad / \quad AMPLITUDE AND CONTROL EXPERIMENTS}
+The predicted null offers a sensitive test. A model that holds the carrier fixed would give \(P_x=\cos(3a)=0.707107\) at every carrier radius in this experiment. The microscopic model predicts a carrier shift of the same size and opposite sign at \(R_*\). The oscillations around that zero directly test whether anything happened inside the array.
+\fig{interference_trace.png}{2.72in}{3}{At the predicted cancellation radius the horizontal probe oscillates while its leading fitted offset vanishes. The four launch amplitudes resolve the remaining nonlinear correction. The left dashed curve is the quadratic prediction. The right scaling guide has slope two and is anchored at the smallest measured residual. Probe samples come from finite displacements of simulated bonds.}
+At each of 161 times in \(1.75\) slow periods, four simulated preparations supply a phase-averaged spatial cosine coefficient. For the probe, central displacements \(\pm\delta,\pm2\delta\) in each polarization give a Richardson-extrapolated trace at \(\delta=2\times10^{-5}\). Other forces incident on the receiving site cancel in the differential acceleration. The force probe and the closed bond formula agree within \(8\times10^{-12}\) across the experiments. We fit a constant and two cosines at the independently predicted poles. That constant differs from the arithmetic mean of a short trace.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Wave amplitude \(\epsilon\)&0.0600&0.0300&0.0150&0.0075\\ \midrule
+Fitted \(P_x\) at \(R_*\) &0.0053359&0.0013275&0.0003314&0.00008282\\
+\(P_x/\epsilon^2\)&1.4822&1.4750&1.4729&1.4724\\\bottomrule
+\end{tabular}\end{center}
+Since \(P_x\) already divides the physical fringe by \(\epsilon^2\), the uncancelled physical offset in this finite-window fit scales as the fourth power of amplitude within the tested range. Frequency shifts and higher harmonics can contribute to that finite-window offset. With one traveling wave at the same \(\epsilon\), the selected horizontal cosine coefficient is below \(4\times10^{-13}\). Tightening the relative ODE tolerance from \(10^{-9}\) to \(2\times10^{-11}\) changes the fitted null at \(\epsilon=0.015\) by under \(10^{-8}\). For the five orientations in Figure 2 the radial offset agrees with Eq.~\eqref{poiss} to \(0.27\%\) or better. These are deterministic convergence and control tests.
+\record{data/interference.csv}{Time series, both probe directions, radial measurement and predicted trace}
+
+\parthead{paired}{Equal energy can bend spacetime in opposite directions}{07\quad / \quad A SPATIALLY RESOLVED TEST}
+Set \(R=2\) and \(C_*=5\). Prepare one array with an initially static phase texture, \(u_i=Re^{i\theta_i},\ \dot u_i=0\) (G). Prepare another at uniform position with angular velocity, \(u_i=R,\ \dot u_i=iR\omega_i\) (K). Each texture comprises two compact bumps on a torus of side 12. Opposite angular velocities on its two halves give zero total angular charge. Choose
+\begin{equation}
+ \omega_i^2=a^{-2}\sum_{j\sim i} C_m(1-\cos\delta_{ij}),\qquad
+ \delta_{ij}=\theta_j-\theta_i ,
+\end{equation}
+where \(C_m=b+\lambda R^2\cos^2(\delta_{ij}/2)\) is evaluated in G. The two site energies then match exactly, including the nonlinear bond energy. Both preparations have identical site coefficients \(C_i,\dot C_i\). Their finite-bond incremental coefficients differ by \(\lambda R^2(1-\cos\delta_{ij})=O(a^2)\) for a smooth texture. The matched metric is the continuum reconstruction.
+\fig{feedback_response.png}{2.95in}{4}{Injecting energy into the angular velocity (K) or phase gradient (G) gives opposite changes in the metric. The maps and marked-site time trace refer to the specified compact preparations. Baseline subtraction uses the unloaded oscillator with the same launch radius.}
+Let \(S=\ddot C-\ddot C_{\rm unloaded}\). The exact responses are \(S_{K,i}=2\lambda R^2\omega_i^2\) and \(S_{G,i}=-(2\lambda R^2/a^2)\sum_j(2C_m-b)(1-\cos\delta_{ij})\). As \(a\to0\) their integrated ratio tends to \(-(b+2\lambda R^2)/(b+\lambda R^2)=-9/5\). It is \(-1.796398,-1.798959,-1.799734,-1.799933\) on \(24^2,48^2,96^2,192^2\) grids. In the laboratory \(e_{{\rm lab},i}=e_i-\Omega\,\Ima(\bar u_i\dot u_i)/2\). Total lab energies match because total charge vanishes. Equal mixing of K with its complex conjugate also matches the ensemble-mean laboratory energy at each site and leaves every \(C_i(t)\) unchanged by conjugation symmetry. The maximum rotating-frame local energy mismatch is \(1.43\times10^{-14}\).
+At the marked point \((3.5,6)\) the launch curvature reconstructed from the \(72^2\) time series is \(+0.274492\) for K and \(-1.031541\) for G. Here \(\dot C\) and all spatial derivatives of \(C\) vanish initially, so \(\Ric=2\ddot C/C_*^3\). The preparation changes strain and momentum while holding energy fixed. This tests the specific coefficient of their competition in Eq.~\eqref{local}.
+\record{data/feedback_summary.json}{Finite-grid readouts, source-field errors, matching and solver cross-checks}
+
+\parthead{rays}{A probe ray traverses the wave-generated geometry}{08\quad / \quad OPERATIONAL CONSEQUENCE}
+To ask what a signal would see, reconstruct the speed field \(\sqrt C\) from the full two-dimensional oscillator trajectories. A short-wavelength disturbance with direction \(\mathbf n\) follows the eikonal Hamiltonian \({\cal H}=\sqrt C|\mathbf p|\). In laboratory time,
+\begin{equation}
+ \dot{\mathbf x}=\sqrt C\,\mathbf n,\qquad
+ \dot{\mathbf n}=-(I-\mathbf n\mathbf n^{\mathsf T})\nabla\sqrt C .
+\end{equation}
+At launch both preparations have uniform speed and vanishing first speed derivative. The ray angle has no linear or quadratic term. Expanding the projected speed gradient at the emission point gives
+\begin{equation}
+ \alpha(t)=-\frac{\partial_y S(\mathbf x_0)}{12\sqrt{C_*}}t^3+O(t^4)
+\end{equation}
+for incidence along \(+x\). A displacement of the emitting point relative to a bump changes the sign or magnitude of the gradient. We fix \(\mathbf x_0=(3,6+1/3)\) before evolving either field.
+\fig{feedback_rays.png}{2.63in}{5}{Hamilton rays propagated in the independently evolved oscillator backgrounds. Deflection begins cubically in laboratory time. The two signs are resolved at \(t=0.10\) on all three spatial resolutions. The plotted paths represent eikonal rays.}
+On the \(72^2\) grid the predicted cubic coefficients are \(-2.6115\) (K) and \(+4.6980\) (G). Measurements of \(\alpha(0.01)/0.01^3\) give \(-2.5675,+4.6221\). At \(t=0.10\) the simulated angles are \(-0.001795,+0.003513\) radians. Halving the integration step changes the angles over the run by at most \(7.24\times10^{-7}\) radians. Refining \(36^2\) through \(144^2\) preserves the early sign pair. The continuum cubic coefficients are \(-3.08498,+5.55296\). Later displacements depend more strongly on resolution.
+A laboratory wave packet would need a wavelength short compared with the variation scale of \(C\), long compared with a bond, and a frequency high compared with the onsite gap and the background evolution rate. The computed rays test the characteristic geometry in that hierarchy. The separate first-edition finite-packet experiment concerns a homogeneous time-dependent background.
+\record{data/feedback_rays.json}{Ray geometry, integration settings, spatial refinements and continuum coefficients}
+
+\parthead{intensity}{Finite waves give a regular two-intensity system}{09\quad / \quad AN EXACT INVARIANT SECTOR}
+Weak waves reveal the sign and susceptibility of the source. A different sector permits an exact finite-amplitude test. On an even lattice set \(u_{nm}=X+(-1)^n W\). The stripe is invariant under the original force. Its occupied horizontal bonds have midpoint \(X\), squared difference \(4|W|^2\), and stiffness \(b+D\). Put \(D=\lambda|X|^2,\ M=\lambda|W|^2,\ Q=4/a^2\). The Cartesian amplitudes satisfy
+\begin{equation}
+ \ddot X+fX=0,\quad \ddot W+gW=0,\qquad
+ f=\nu^2+QM,\quad g=\nu^2+Q(b+D).
+\end{equation}
+Each wave changes the other's frequency. Differentiating the real bilinears \(|X|^2,\Rea(\bar X\dot X),|\dot X|^2\) eliminates all unobserved phases and gives
+\begin{equation}
+ \boxed{\ D^{(3)}+4f\dot D+2Q\dot M D=0,\qquad
+ M^{(3)}+4g\dot M+2Q\dot D M=0.\ }
+\end{equation}
+Physical initial triples obey \(2D\ddot D-\dot D^2+4fD^2=4\lambda^2 J_X^2\), \(J_X=\Ima(\bar X\dot X)\), and the analogous relation for \(M\). Initial bilinears of a physical Cartesian launch meet these constraints automatically. The equations require no division by \(D\) or \(M\).
+\fig{radial_stripe.png}{2.50in}{6}{A Cartesian integration and an independent integration of the intensity equations give the same loaded horizontal stiffness. The balanced launch crosses the carrier origin repeatedly. The dashed unloaded control shows the size of the finite-wave effect.}
+At \(Q=1.59968515\) a charged launch changes the bond stiffness by as much as \(0.6081\) from the unloaded solution over ten reference beats. Cartesian and intensity formulations agree to \(3.17\times10^{-11}\). A real balanced launch crosses \(X=0\) ten times, changes stiffness by up to \(2.7591\), and agrees to \(2.39\times10^{-11}\). Relative energy drift is at most \(6.13\times10^{-13}\). For a finite stripe \(b+D\) describes a horizontal bond energy coefficient. A staggered carrier at lattice scale need not possess the isotropic long-wavelength metric of the homogeneous background.
+\record{data/radial_summary.json}{Initial conditions, charge checks, zero crossings, finite loading and tolerances}
+
+\parthead{optics}{An optical test of the gravitational law}{10\quad / \quad HOMOGENEOUS CYCLES}
+For a uniform solution let \(E=(|\dot u|^2+\nu^2|u|^2)/2\) and \(J=\Ima(\bar u\dot u)\). The identity \(|u|^2|\dot u|^2=(\Rea\bar u\dot u)^2+J^2\) gives \(\dot D^2=8\lambda ED-4\nu^2D^2-4\lambda^2 J^2\). In metric proper time \(\dd\tau=C\,\dd t\) with scale factor \(B=\sqrt C\), the expansion rate \(H=\partial_\tau\ln B\) is therefore fixed by two microscopic integrals,
+\begin{equation}
+ H^2=(2\lambda ED-\nu^2D^2-\lambda^2J^2)/C^4 .
+\end{equation}
+A null ray with conserved spatial momentum \(P=B^2|\dd\mathbf{x}/\dd s|\) has \(\dd\tau/\dd s=P/B\) for affine parameter \(s\). Its Ricci contraction is \(R_{kk}=-(P/B)^2\partial_\tau H\). Integrating by parts over a complete beat cancels the periodic endpoint term and gives
+\begin{equation}
+ \int_{\rm beat}R_{kk}\,\dd s
+   =-P\int_{\rm beat}\frac{H^2}{B}\dd\tau
+   =-P\int_0^{\pi/\nu}\frac{\dot C^2}{4C^{7/2}}\dd t .
+\end{equation}
+Every smooth nonconstant periodic carrier gives negative integrated null convergence. At \(P=1\) it is \(-0.00280546\) for the source ellipse, \(-0.525242\) for a balanced \(A=B=1\), and zero for an equal-energy circular control.
+\fig{radial_optics.png}{2.43in}{7}{The reference beat gives alternating instantaneous focusing. Independently integrating the transverse Jacobi equation reproduces the predicted separation. A circular reference also has free optical drift; the curvature history and its integrated sign identify the cyclic effect.}
+In one transverse dimension \(j_{ss}+R_{kk}j=0\) has positive solution \(j=B\) and a second solution \(B\int \dd s/B^2\). From a turning point to the next full-period return, the transfer matrix in \((j,j_s)\) has diagonal \(1,1\), zero lower left entry and upper right \(C(0)\int\sqrt C\,\dd t/P\). In the reference case the latter is \(20.89068655\); direct Jacobi integration agrees to \(1.25\times10^{-12}\). Einstein's equation with positive Newton coupling and matter satisfying the null energy condition would require \(R_{kk}\ge0\) everywhere. That assignment fails for these cyclic metrics. The more general flat-Friedmann obstruction has independent cosmological antecedents [5].
+\record{data/radial_optics_reference.csv}{Affine focusing, curvature and Jacobi solution over one beat}
+
+\parthead{quantum}{Equal quantum energies, different initial forces}{11\quad / \quad EXACT QUANTUM MOMENTS}
+Quantize the two Cartesian coordinates at each site with \([u_{i\alpha},p_{j\beta}]=i\hbar\delta_{ij}\delta_{\alpha\beta}\). Here \(u_{i\alpha}\) denotes a real component. Prepare a translation- and reflection-symmetric Gaussian state about a homogeneous mean \(U=\langle u\rangle\). For edge difference \(D_\mu\xi=(\xi_{i+\hat\mu}-\xi_i)/a\) of the fluctuation \(\xi=u-U\), define \(G=\sum_\mu\langle|D_\mu\xi|^2\rangle\). Translation symmetry cancels the force-divergence term and Gaussian odd moments vanish. At the preparation time the full quartic Hamiltonian gives
+\begin{equation}
+ \ddot U=-(\nu^2+\lambda G)U,\qquad
+ \ddot C_{\rm mean}=2\lambda[|\dot U|^2-(\nu^2+\lambda G)|U|^2],\quad
+ C_{\rm mean}=b+\lambda|U|^2 .
+\end{equation}
+This is an exact initial moment. A quantum state also has fluctuations in its radius, and the propagation of a dressed probe is an independent observable.
+\fig{induced_exact_pair.png}{2.23in}{8}{Two pure Gaussian preparations have the same harmonic occupation in each mode. Choosing a squeeze phase in a second momentum band matches the quartic energy as well. At this intersection the two exact mean accelerations differ.}
+On \(16^2\) sites with \(a=1,\ \hbar=.01\), choose squeeze magnitude \(r=.5\) on two bands \(\kappa^2\in[.25,2.2],[5.5,8.1]\). There are 52 and 61 momenta per polarization. Occupations \(\sinh^2r\) are phase independent. The extra quartic energy is \(\lambda n^2\sum_\mu m_\mu d_\mu/2\), where \(m_\mu,d_\mu\) are component variances of the edge midpoint and difference, \(n=2\). These Gaussian variables are independent by reflection symmetry. Choose low/high squeeze-phase cosines \((0,0)\) for A and \((.5,-.643154125)\) for B. The second cosine solves the quartic energy match with a sign-changing bracket on \([-1,0]\).
+Both full expected energies are \(5.1401446794\) per site, with identical \(C_{\rm mean}=3.89,\dot C_{\rm mean}=0\). Yet \(G_A=.01141336,\ G_B=.00971751\). The difference B minus A in \(\ddot C_{\rm mean}\) is \(+.00980198\). The curvature of the mean-carrier metric differs by \(+.000333039\). Independent Gaussian quadrature of the unexpanded potential and force reproduces the mean-energy and acceleration values within \(1.2\times10^{-14}\). The energy distributions may differ in higher moments.
+\record{data/induced_exact_pair.json}{Full energy, mode occupations, squeeze phases and independent quadrature}
+
+\parthead{response}{Reading the quantum force with a probe}{12\quad / \quad LINEAR RESPONSE AND FINITE-TIME EVOLUTION}
+A short kick reads the quantum source. For one real polarization, use the unit-normalized Fourier coordinate \(u_k\). At \(t>0\) define its retarded response by \(G_R=(i/\hbar)\langle[u_k(t),u_{-k}(0)]\rangle\). Canonical commutation and one time derivative of the microscopic force give
+\begin{equation}
+ G_R(t,k)=t-\tfrac16 K(k)t^3+O(t^4),\qquad
+ K(k)=\nu^2+\lambda G+[C_{\rm mean}+\lambda n(m-a^2 d/4)]\,\kappa_k^2 .
+\end{equation}
+For the homogeneous square-symmetric states of Section 11, each direction has the same \(m,d\) and \(G=2nd\). The mean force can therefore be read from the zero-momentum intercept, \(\ddot C_{\rm mean}=2\lambda(|\dot U|^2-K(0)|U|^2)\). A and B give intercepts \(1.51203836\) and \(1.51034251\). An independent integration of the unexpanded energy for six normalized spatial displacements recovers the intercepts to \(2.7\times10^{-14}\). The spatial slopes \(3.890598,\ 3.891163\) differ from one another although the mean-carrier coefficient is identical. These slopes are moments of the short-time response. Inferring a propagation speed would require its frequency dependence.
+\subh{Evolution beyond the first instant}
+For a separate finite-time calculation, retain the homogeneous mean and Gaussian fluctuation modes \(f_p\) in the quadratic fluctuation Hamiltonian. Their self-consistent equations for \(N\) sites are
+\begin{equation}
+ \ddot U+(\nu^2+L)U=0,\quad L=\frac{\lambda n\hbar}{N}\sum_p\kappa_p^2|f_p|^2,
+ \qquad \ddot f_p+[\nu^2+C(U)\kappa_p^2]f_p=0 .
+\end{equation}
+The instantaneous vacuum launch has \(f_p=(2E_p)^{-1/2},\ \dot f_p=-iE_p f_p,\ E_p=\sqrt{\nu^2+C(U)\kappa_p^2}\). The energy conserved here is the truncated mean-plus-fluctuation energy. Non-Gaussian correlations generated by the full theory at later times are beyond this approximation.
+\fig{induced_paired.png}{2.22in}{9}{Left, the dynamical fluctuations produce a residual after subtracting a calibrated constant load or an instantaneous-vacuum model. Right, a separate single-band pair with equal truncated energies resolves an initial acceleration difference from positions. The two-band construction in Figure 8 matches the full interacting energy.}
+At \(\hbar=.01\) and \(16^2\) sites the vacuum changes the classical \(C\) by up to \(0.068827\) in eight beats. A constant load calibrated at launch leaves \(0.017756\), and an instantaneous-vacuum load leaves \(0.001161\). Thus the shift includes both an onsite frequency change and a smaller time-dependent response. With the circular launch tuned to the loaded frequency, \(C\) stays constant within \(9.6\times10^{-13}\).
+\record{notes/induced_derivation.md}{Commutator sum rule, initial-state matching and truncation assumptions}
+
+\parthead{einstein}{Does the microscopic action induce Einstein dynamics?}{13\quad / \quad A TWO-COEFFICIENT TEST}
+A scalar effective metric can appear in many theories [2--4]. Its existence alone leaves its gravitational action undetermined. Here the lattice supplies a physical ultraviolet regulator, so its quantum correction can be computed on the same background family. In Euclidean time \(\tau_E\), form the two Cartesian fluctuation Hessians \(K_\sigma\) of Eq.~\eqref{act} about a slowly varying, real, prescribed radial background. The correction is \(\hbar\sum_\sigma\mathrm{Tr}\log(-\partial_{\tau_E}^2+K_\sigma)/2\). Static nonzero radial backgrounds are off shell and serve to measure the effective action. Midpoint and difference variations both enter the Hessians.
+For the coefficients of \((\partial_{\tau_E}C)^2\) and \(|\nabla C|^2\) call the microscopic answers \(Z_\tau,Z_x\). On area \(A_s=Na^2\) the temporal kernel gives \(Z_\tau=n\hbar\sum_p\kappa_p^4/(64 A_s E_p^5)\). The spatial coefficient follows from the second variation of the static zero-point energy with respect to a long sinusoidal radial texture. In contrast, integrating the curvature density of \(g_E=\mathrm{diag}(C^2,C,C)\) by parts on the torus gives
+\begin{equation}
+ \int\sqrt{g_E}\,R_E=\int\!\left[\frac{(\partial_{\tau_E} C)^2}{2C^2}
+                  +\frac{|\nabla C|^2}{C}\right]\dd\tau_E\,\dd^2x .
+\end{equation}
+For one constant Einstein--Hilbert coefficient to account for the full computed two-derivative correction, \(Z_x/(2CZ_\tau)\) must equal unity and \(C^2 Z_\tau\) must be independent of \(C\).
+\fig{induced_response.png}{2.39in}{10}{Directional coefficient ratio (left) and rescaled time coefficient (center) as the background varies. The different spacings represent different microscopic cutoffs. Right, an independent real-time vacuum test of the same field's fluctuation feedback.}
+For \(a=1\) the ratios at \(C=1.25,2,4,8\) are \(2.22023,\ 0.71331,\ 0.35469,\ 0.24083\). An isolated crossing at \(C=1.64141\) fails to extend to neighboring states. Full static Hessian diagonalization and a periodic Euclidean transfer calculation check the respective kernels to relative errors \(5.04\times10^{-8}\) and \(3.55\times10^{-8}\). This discriminates a pure constant-coefficient curvature term from the full regulated correction on this background family. A curvature contribution combined with additional operators remains possible. No universal Newton constant follows from this test.
+\record{data/induced_coefficients.csv}{Regulator and background dependence of the derivative coefficients}
+
+
+\parthead{retune}{Tuning the finite-window response}{14\quad / \quad HELD-OUT TEST}
+The leading cancellation radius is independent of wave amplitude. Can one calibration predict where to set the carrier in a finite-amplitude measurement? Let \(\widehat P_x\) be the horizontal coefficient fitted over 1.75 slow periods. Near the simple zero its regular expansion is
+\begin{equation}
+ \widehat P_x(R,\epsilon)=P_x'(R_*)(R-R_*)+c\,\epsilon^2
+  +O((R-R_*)^2,\epsilon^2|R-R_*|,\epsilon^4).
+\end{equation}
+Equation~\eqref{null} supplies the slope \(P_x'(R_*)=-0.98549968\). A single run at \(R_*\) and \(\epsilon_0=.0075\) supplies the empirical coefficient \(\hat c=\widehat P_x(R_*,\epsilon_0)/\epsilon_0^2=1.4723610\). Its calibration error is \(O(\epsilon_0^2)\). The resulting predicted radius is \(R_{\rm trial}=R_*-\hat c\,\epsilon^2/P_x'(R_*)\). All three test amplitudes are held out from the calibration. At each trial we run the full array at both radii and measure both bond directions.
+\fig{null_shift.png}{2.13in}{11}{Carrier radii predicted before simulation (left) and measured horizontal offsets at the original and retuned radii (right). Each pair uses the same wave amplitude and directions.}
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+\(\epsilon\)&Predicted \(R_{\rm trial}\)&\(\widehat P_x(R_*)\)&\(\widehat P_x(R_{\rm trial})\)&Suppression&\(\widehat P_y(R_{\rm trial})\)\\ \midrule
+.020&.84134082&\(5.894\,10^{-4}\)&\(1.045\,10^{-6}\)&564.0&.38748\\
+.040&.84313365&\(2.363\,10^{-3}\)&\(1.721\,10^{-5}\)&137.4&.38707\\
+.050&.84447827&\(3.699\,10^{-3}\)&\(4.154\,10^{-5}\)&89.0&.38678\\\bottomrule
+\end{tabular}\end{center}
+Each entry divides the physical fringe by \(\epsilon^2\). Oscillations persist. At \(\epsilon=.02\) the RMS residual about the three-term time fit is \(0.00134\), while tightening the ODE tolerance fiftyfold changes the fitted constant by \(9.69\times10^{-11}\).
+\subh{Window sensitivity}
+Refitting the same \(\epsilon=.02\) data over the first 139 of 161 samples (1.51 slow periods) changes the suppression from 564 to 3.72. Over the first 92 samples the retuned offset has greater magnitude. The retuning prediction transfers across the three held-out amplitudes for the calibrated observation window. The analytic cancellation in Eq.~\eqref{null} applies to the leading stationary term.
+\record{data/null_shift.json}{Calibration, predicted radii, held-out traces, control directions and precision check}
+
+\parthead{experiment}{An experiment that can separate three effects}{15\quad / \quad INTERPRETATION AND FALSIFICATION}
+The defining physical claim is reciprocity. The same bond interaction determines how a weak wave propagates, how finite waves change the carrier, and how a later probe responds to that change. These effects have different scales and signs. An array implementing Eq.~\eqref{act} would permit all three to be measured with position and acceleration readouts.
+\subh{1. Establish the microscopic parameters}
+Measure the two signed frequencies of an isolated two-component oscillator. Their half-separation gives \(\nu\). Use uniform circular backgrounds at several radii and small two-polarization bond displacements to infer \(b,\lambda\) from \(B=b+\lambda R^2\). Use measured lattice spacing and mode frequencies to check degeneracy of the pump modes. Calibrate damping and usable observation time against at least one period of the slower response pole.
+\subh{2. Measure what the waves write}
+Excite one pump at a time, then both together at the same individual-mode amplitudes as in the paired launch. Use the four common phase offsets and take the spatial Fourier cosine at \(q\). Predict both poles and the radial offset independently from Eqs.~\eqref{poiss}--\eqref{step}. A resolved fringe in a single-wave control would require checking boundaries, preparation leakage and readout bias before interpreting the paired launch. The single-wave numerical control uses equal total pump power.
+\subh{3. Read the same fringe through a bond}
+Repeat the measurements above and below \(R_*\) and fit both bond directions. In the stated \(24^2\) geometry the horizontal normalized coefficient changes sign while the vertical coefficient at \(R_*,\epsilon=.015\) is \(+0.38783\). A global loss of contrast would erase both. The leading horizontal slope is \(\partial_R P_x=-0.98550\) at the null. At \(\epsilon=.015\) the observed numerical residual corresponds to \(7.46\times10^{-8}\) in the unnormalized bond coefficient. A sign change on either side is easier to resolve than that fourth-order residual. Report the noise floor and uncertainty on the inferred crossing.
+\subh{Which claims would fail?}
+If an implementation satisfies the measured microscopic force and launch conditions yet fails the local acceleration identity, those measurements are mutually inconsistent. If the carrier offset reproduces the Poisson response while a calibrated bond measurement keeps a large horizontal fringe through the predicted crossing, the differential coupling is independently in question. A measured frequency shift or a common ray cone alone cannot establish backreaction.
+The model unifies two effective observables as collective motion of a single microscopic field. Its underlying space has two fixed lattice directions and its evolution uses an external clock. Extending this result to physical spacetime would require identifying gravitational observables in nature and deriving the appropriate dimension, covariance, matter couplings and low-energy tensor dynamics. The cyclic and quantum tests give specific comparison targets.
+
+\parthead{references}{Research record and references}{16\quad / \quad DATA AND METHODS}
+\subh{Replication}
+All second-edition numbers use dimensionless model units. The Cartesian ensembles and quantum preparations are deterministic. Reported solver and quadrature errors are numerical checks. No new laboratory observations enter this edition. The separately deposited first-edition condensate benchmark concerns a different physical system.
+\begin{center}\small
+\begin{tabular}{@{}p{.34\linewidth}p{.60\linewidth}@{}}\toprule
+Evidence record & Independent check or observable\\ \midrule
+\ev{data/feedback_summary.json}{Local balance and matched launches} & Direct Cartesian forces, time-only curvature and mesh refinement\\
+\ev{data/interference.csv}{Phase-cycled time series} & Bond displacements and a two-pole fit at each orientation\\
+\ev{data/null_shift.json}{Held-out cancellation test} & Predicted finite-amplitude radius at three new wave amplitudes\\
+\ev{data/feedback_rays.json}{Characteristic paths} & Ray integration in interpolated lattice backgrounds\\
+\ev{data/radial_summary.json}{Intensity evolution and focusing} & Cartesian dynamics, regular intensities and Jacobi transfer\\
+\ev{data/induced_exact_pair.json}{Matched quantum states} & Full quartic energy and short-time probe Hessian\\
+\ev{data/induced_summary.json}{Fluctuation correction} & Spatial eigenspectrum, time transfer matrix and vacuum evolution\\\bottomrule
+\end{tabular}\end{center}
+Install the pinned \repo{requirements.txt}{Python requirements}. From the repository root run\par{\small\texttt{python research/dynamics/verify.py --rerun}}\par The verifier regenerates the numerical data and plots in a temporary directory, checks them against the published results and tests physical identities. The repository includes the \ev{manuscript.tex}{manuscript source}, \ev{visualizations/bond-probe.html}{offline interactive bond readout} and \repo{research/archive/Unification-Theory-v1.pdf}{unaltered first-edition PDF}. The archive records its checksum.
+\subh{Selected primary sources}
+{\small
+[1] L. Voss, \emph{Unification Theory. Counter-rotating matter modes and the geometry of propagation}, first edition (2026). Microscopic model, source orbit and separate Einstein--scalar comparison. \href{https://github.com/LoganVoss/Unification-Theory/tree/be5da34dc416fe09f15b242a2317deda24a793c2}{Immutable research package}.\par
+[2] C. Barcel\'o, S. Liberati and M. Visser, \emph{Analog gravity from field theory normal modes?}, Class. Quantum Grav. \textbf{18}, 3595 (2001). Normal-mode metrics and one-loop curvature induction. \href{https://doi.org/10.1088/0264-9381/18/17/313}{doi:10.1088/0264-9381/18/17/313}.\par
+[3] F. Girelli, S. Liberati and L. Sindoni, \emph{Gravitational dynamics in Bose--Einstein condensates}, Phys. Rev. D \textbf{78}, 084013 (2008). A modified Poisson response in a condensate. \href{https://doi.org/10.1103/PhysRevD.78.084013}{doi:10.1103/PhysRevD.78.084013}.\par
+[4] A. Belenchia, S. Liberati and A. Mohd, \emph{Emergent gravitational dynamics in a relativistic Bose--Einstein condensate}, Phys. Rev. D \textbf{90}, 104015 (2014). A condensate analogue with Nordstr\"om scalar dynamics. \href{https://doi.org/10.1103/PhysRevD.90.104015}{doi:10.1103/PhysRevD.90.104015}.\par
+[5] N. L. Burwig and D. A. Easson, \emph{Affine ANEC selects the closed FRW branch for geodesically complete cosmology} (2026). Related affine-integral constraint in Friedmann cosmology. \href{https://arxiv.org/abs/2605.18965}{arXiv:2605.18965}.\par}
+\end{document}

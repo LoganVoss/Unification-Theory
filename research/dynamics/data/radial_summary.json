@@ -1,0 +1,180 @@
+{
+  "units": "normalized",
+  "settings": {
+    "lambda": 1.0,
+    "floor": 1.0,
+    "nu": 1.225,
+    "null_affine_momentum_P": 1,
+    "stripe_Q": 1.5996851486045958
+  },
+  "symbolic": {
+    "radial_EL_residual": "0",
+    "phase_EL_residual": "0",
+    "geometric_null_projection_residual": "0"
+  },
+  "optics": {
+    "reference": {
+      "modes": [
+        1.836734693877551,
+        -0.13673469387755102
+      ],
+      "charge": 4.109750000000001,
+      "energy": 5.0905562500000014,
+      "min_C": 3.8899999999999997,
+      "max_C": 4.894581424406498,
+      "min_R": -0.05142456647586122,
+      "max_R": 0.10243974958560759,
+      "max_abs_squared_constraint": 4.263256414560601e-14,
+      "null_Ricci_integral": -0.0028054568657400296,
+      "negative_square_integral": -0.002805456865740054,
+      "affine_beat_P1": 23.665444240538918,
+      "proper_time_beat": 11.264316925623188,
+      "one_beat_ray_distance": 5.3703564395260415,
+      "predicted_shear": 20.8906865497563,
+      "integrated_jacobi_map": [
+        [
+          0.9999999999999128,
+          20.890686549755053
+        ],
+        [
+          -1.7673796454120705e-14,
+          0.9999999999997048
+        ]
+      ],
+      "jacobi_map_max_error": 1.2470025012589758e-12,
+      "max_positive_periodic_jacobi_error": 4.0036862714032395e-12
+    },
+    "balanced": {
+      "modes": [
+        1.0,
+        1.0
+      ],
+      "charge": 0.0,
+      "energy": 3.0012500000000006,
+      "min_C": 1.0,
+      "max_C": 5.0,
+      "min_R": -1.3130022455035555,
+      "max_R": 24.010000000000005,
+      "max_abs_squared_constraint": 2.842170943040401e-14,
+      "null_Ricci_integral": -0.5252416044319549,
+      "negative_square_integral": -0.5252416044319556,
+      "affine_beat_P1": 14.462551526096053,
+      "proper_time_beat": 7.693696294505614,
+      "one_beat_ray_distance": 4.3023405413806195,
+      "predicted_shear": 21.511702706903097,
+      "integrated_jacobi_map": [
+        [
+          1.0000000000014557,
+          21.511702706917212
+        ],
+        [
+          1.519314188347387e-13,
+          1.0000000000016656
+        ]
+      ],
+      "jacobi_map_max_error": 1.411493144587439e-11,
+      "max_positive_periodic_jacobi_error": 1.0872192035549233e-11
+    },
+    "circular": {
+      "modes": [
+        1.8418172309442782,
+        0.0
+      ],
+      "charge": 4.15555612244898,
+      "energy": 5.090556250000001,
+      "min_C": 4.392290712203247,
+      "max_C": 4.39229071220325,
+      "min_R": -1.257790272978199e-16,
+      "max_R": 1.2577902729781998e-16,
+      "max_abs_squared_constraint": 1.4210854715202004e-14,
+      "null_Ricci_integral": 3.1071231905354017e-17,
+      "negative_square_integral": -2.205838143478961e-34,
+      "affine_beat_P1": 23.60752180572209,
+      "proper_time_beat": 11.264316925623186,
+      "one_beat_ray_distance": 5.374763045654633,
+      "predicted_shear": 23.607521805722087,
+      "integrated_jacobi_map": [
+        [
+          1.0000000000000007,
+          23.607521805722108
+        ],
+        [
+          2.2011815482053479e-16,
+          1.0000000000000044
+        ]
+      ],
+      "jacobi_map_max_error": 2.1316282072803006e-14,
+      "max_positive_periodic_jacobi_error": 1.7763568394002505e-15
+    }
+  },
+  "stripe": {
+    "charged": {
+      "beats": 10,
+      "charge_X": 4.109750000000001,
+      "charge_W": 0.0687,
+      "X_W_launch": [
+        [
+          1.7,
+          0.0
+        ],
+        [
+          0.0,
+          2.4175000000000004
+        ],
+        [
+          0.28,
+          0.11
+        ],
+        [
+          -0.09,
+          0.21
+        ]
+      ],
+      "metric_min_sampled": 3.852770578547324,
+      "max_C_error": 3.164668527233516e-11,
+      "max_M_error": 6.394607066084745e-12,
+      "max_all_six_state_errors": 1.2656276027200875e-10,
+      "max_C_departure_unloaded": 0.608117928513014,
+      "absolute_Casimir_residual_X": 2.2453150450019166e-12,
+      "absolute_Casimir_residual_W": 2.5137079917580962e-12,
+      "energy_drift_fraction": 5.2645889453056945e-14,
+      "cartesian_X_zero_crossings": null,
+      "rtol": 6e-12,
+      "coarse_metric_error": 9.850054105697836e-10
+    },
+    "balanced": {
+      "beats": 10,
+      "charge_X": 0.0,
+      "charge_W": 0.0,
+      "X_W_launch": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.12,
+          0.0
+        ],
+        [
+          0.38,
+          0.0
+        ]
+      ],
+      "metric_min_sampled": 1.0000006917541755,
+      "max_C_error": 2.3877344546008317e-11,
+      "max_M_error": 3.295336226116774e-12,
+      "max_all_six_state_errors": 1.4225065569917206e-10,
+      "max_C_departure_unloaded": 2.7591210149471053,
+      "absolute_Casimir_residual_X": 3.805015504065867e-11,
+      "absolute_Casimir_residual_W": 7.352337488830685e-12,
+      "energy_drift_fraction": 6.121726218140186e-13,
+      "cartesian_X_zero_crossings": 10,
+      "rtol": 6e-12,
+      "coarse_metric_error": 8.351523916871884e-10
+    }
+  }
+}

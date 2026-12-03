@@ -1,0 +1,87 @@
+{
+  "n": 72,
+  "spacing": 0.16666666666666666,
+  "step": 0.000625,
+  "emitter": [
+    3.0,
+    6.333333333333333
+  ],
+  "initial_direction": [
+    1.0,
+    0.0
+  ],
+  "units": "dimensionless, angles in radians",
+  "interpretation": "Characteristics reconstructed from the nonlinear lattice fields. Finite-wavelength probe propagation is a separate observable.",
+  "continuum_launch_cubic_coefficients": [
+    -3.084980105093487,
+    5.552964189168277
+  ],
+  "spatial_refinement": [
+    {
+      "n": 36,
+      "a": 0.3333333333333333,
+      "cubic": [
+        -1.235595081096983,
+        2.218945600633752
+      ],
+      "angles_t01": [
+        -0.0006379785715472679,
+        0.0014100528770721345
+      ],
+      "offsets_t03": [
+        0.0003275878266348897,
+        0.0024681919128797247
+      ]
+    },
+    {
+      "n": 72,
+      "a": 0.16666666666666666,
+      "cubic": [
+        -2.6114836700928414,
+        4.69804720309769
+      ],
+      "angles_t01": [
+        -0.0017954518252153743,
+        0.0035139702422318274
+      ],
+      "offsets_t03": [
+        -0.0013742686383189096,
+        0.005508804476196616
+      ]
+    },
+    {
+      "n": 144,
+      "a": 0.08333333333333333,
+      "cubic": [
+        -2.9720288173422587,
+        5.348865115918868
+      ],
+      "angles_t01": [
+        -0.002148494934175503,
+        0.004026672776584809
+      ],
+      "offsets_t03": [
+        -0.0019972481121532937,
+        0.0061861921174006795
+      ]
+    }
+  ],
+  "results": {
+    "velocity": {
+      "analytic_cubic_coefficient": -2.6114836700928414,
+      "measured_angle_over_t3_at_t001": -2.567479623845489,
+      "angle_at_t01_rad": -0.0017950842420163375,
+      "angle_at_t03_rad": 0.0017126732087670037,
+      "transverse_displacement_at_t03": -0.0013742412423338735,
+      "max_abs_angle_change_on_halving": 1.983297094484103e-07
+    },
+    "phase": {
+      "analytic_cubic_coefficient": 4.69804720309769,
+      "measured_angle_over_t3_at_t001": 4.622076026688169,
+      "angle_at_t01_rad": 0.0035130133211161664,
+      "angle_at_t03_rad": 0.019983616771932184,
+      "transverse_displacement_at_t03": 0.005508179150174541,
+      "max_abs_angle_change_on_halving": 7.239594150484918e-07
+    }
+  }
+}
