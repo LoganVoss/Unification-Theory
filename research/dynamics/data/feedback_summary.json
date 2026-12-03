@@ -1,0 +1,91 @@
+{
+  "parameters": {
+    "R": 2.0,
+    "nu": 1.225,
+    "c0_squared": 1.0,
+    "coupling": 1.0,
+    "side": 12.0,
+    "phase_amplitude": 0.8,
+    "bump_radius": 2.0
+  },
+  "dimensionless": true,
+  "probe_site": [
+    3.5,
+    6.0
+  ],
+  "predicted_signed_continuum_ratio": -1.8,
+  "spacings": [
+    {
+      "n": 24,
+      "a": 0.5,
+      "positive_ratio": 1.79639819921757,
+      "ratio_error": 0.003601800782430109,
+      "relative_spatial_l2_error": 0.4028250017247494,
+      "site_energy_max_difference": 2.6645352591003757e-15,
+      "total_charge_max_abs": 0.0,
+      "analytic_vs_direct_accel_max_difference": 4.263256414560601e-14,
+      "Ricci_kinetic_at_point": 0.17316425716026118,
+      "Ricci_gradient_at_point": -0.8478964229518884
+    },
+    {
+      "n": 48,
+      "a": 0.25,
+      "positive_ratio": 1.79895889534763,
+      "ratio_error": 0.0010411046523699508,
+      "relative_spatial_l2_error": 0.1084084418938724,
+      "site_energy_max_difference": 3.552713678800501e-15,
+      "total_charge_max_abs": 0.0,
+      "analytic_vs_direct_accel_max_difference": 2.4158453015843406e-13,
+      "Ricci_kinetic_at_point": 0.2551314771240666,
+      "Ricci_gradient_at_point": -0.9963368171632578
+    },
+    {
+      "n": 96,
+      "a": 0.125,
+      "positive_ratio": 1.7997337095637649,
+      "ratio_error": 0.00026629043623516147,
+      "relative_spatial_l2_error": 0.0286289828064922,
+      "site_energy_max_difference": 7.105427357601002e-15,
+      "total_charge_max_abs": 0.0,
+      "analytic_vs_direct_accel_max_difference": 1.1333156635373598e-12,
+      "Ricci_kinetic_at_point": 0.2816794314647013,
+      "Ricci_gradient_at_point": -1.044632021584768
+    },
+    {
+      "n": 192,
+      "a": 0.0625,
+      "positive_ratio": 1.7999330466147125,
+      "ratio_error": 6.695338528750483e-05,
+      "relative_spatial_l2_error": 0.007257449749555203,
+      "site_energy_max_difference": 1.4210854715202004e-14,
+      "total_charge_max_abs": 0.0,
+      "analytic_vs_direct_accel_max_difference": 4.284572696633404e-12,
+      "Ricci_kinetic_at_point": 0.2888295983260517,
+      "Ricci_gradient_at_point": -1.0576610891186522
+    }
+  ],
+  "observed_spatial_orders": [
+    1.8936761229525545,
+    1.920928788323129,
+    1.9799418291973936
+  ],
+  "time_test": {
+    "n": 72,
+    "dt": 0.000625,
+    "coarse_dt": 0.00125,
+    "T": 0.45,
+    "readout_h": 0.01,
+    "max_pointwise_metric_equation_abs_residual": 2.156497203031904e-12,
+    "max_spatial_mean_virial_abs_residual": 8.881784197001252e-15,
+    "relative_L2_measured_vs_predicted_acceleration": 3.716586902038475e-06,
+    "curvature_from_time_kinetic": 0.27449224990239907,
+    "curvature_from_time_phase": -1.0315408785546274,
+    "measured_signed_integrated_ratio": -1.7995239689539773,
+    "max_abs_C_change_under_step_halving": 1.382749295508745e-05,
+    "fine_relative_energy_drift": 2.9816224011991466e-07,
+    "coarse_relative_energy_drift": 1.192648103498506e-06,
+    "independent_DOP853_vs_verlet_endpoint_C_max": 1.1400266597405562e-07,
+    "delta_C_t015_velocity": 0.2725720081526468,
+    "delta_C_t015_phase": -0.3966679463652003
+  }
+}

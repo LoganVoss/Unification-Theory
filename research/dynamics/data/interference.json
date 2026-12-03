@@ -1,0 +1,444 @@
+{
+  "orientation_0": {
+    "k2": [
+      2,
+      3
+    ],
+    "q": [
+      1,
+      -1
+    ],
+    "kappa_q_squared": 1.9886029125271083,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 1.0,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 6.364363609618755,
+    "pole_frequencies": [
+      1.115476623479546,
+      3.565476623479546
+    ],
+    "predicted_dc_radial": -3.1319014413258226,
+    "fitted_dc_radial": -3.140118757192385,
+    "predicted_dc_edges": [
+      -5.416861840372199,
+      -5.416861840372199
+    ],
+    "fitted_dc_edges": [
+      -5.429976669987878,
+      -5.4299766699878615
+    ],
+    "max_probe_stencil_identity_error": 6.978861932793734e-12,
+    "maximum_radial_trace_error": 0.021391973121826613,
+    "maximum_relative_energy_drift": 4.666725117452586e-09
+  },
+  "orientation_1": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 1.0,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 6.364363609618755,
+    "pole_frequencies": [
+      4.314054602456386,
+      6.764054602456387
+    ],
+    "predicted_dc_radial": -0.4268678150290139,
+    "fitted_dc_radial": -0.42673472418894,
+    "predicted_dc_edges": [
+      -0.1466288488714802,
+      0.26064325625383433
+    ],
+    "fitted_dc_edges": [
+      -0.1462413668609268,
+      0.26090293987541335
+    ],
+    "max_probe_stencil_identity_error": 6.991740519879386e-12,
+    "maximum_radial_trace_error": 0.0009620667617132872,
+    "maximum_relative_energy_drift": 2.4488026051372458e-09
+  },
+  "orientation_2": {
+    "k2": [
+      -2,
+      3
+    ],
+    "q": [
+      5,
+      -1
+    ],
+    "kappa_q_squared": 22.622332969554332,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 1.0,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 6.364363609618755,
+    "pole_frequencies": [
+      5.612052796279158,
+      8.06205279627916
+    ],
+    "predicted_dc_radial": -0.2753079594553892,
+    "fitted_dc_radial": -0.27521692194256103,
+    "predicted_dc_edges": [
+      0.5546118828884163,
+      0.2474480168965253
+    ],
+    "fitted_dc_edges": [
+      0.5547576912228087,
+      0.2476612874962387
+    ],
+    "max_probe_stencil_identity_error": 6.926903495241277e-12,
+    "maximum_radial_trace_error": 0.0004361130606058694,
+    "maximum_relative_energy_drift": 2.9163562675904586e-09
+  },
+  "orientation_3": {
+    "k2": [
+      -3,
+      2
+    ],
+    "q": [
+      6,
+      0
+    ],
+    "kappa_q_squared": 29.18050088899328,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 1.0,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 6.364363609618755,
+    "pole_frequencies": [
+      6.512029583631341,
+      8.962029583631342
+    ],
+    "predicted_dc_radial": -0.21343390751450694,
+    "fitted_dc_radial": -0.21335604965509286,
+    "predicted_dc_edges": [
+      0.6981588733226993,
+      0.4391575887554248
+    ],
+    "fitted_dc_edges": [
+      0.6982802356955727,
+      0.43932933161741927
+    ],
+    "max_probe_stencil_identity_error": 6.886491377144921e-12,
+    "maximum_radial_trace_error": 0.0001822746082038862,
+    "maximum_relative_energy_drift": 1.318686937423763e-09
+  },
+  "orientation_4": {
+    "k2": [
+      -3,
+      -2
+    ],
+    "q": [
+      6,
+      4
+    ],
+    "kappa_q_squared": 43.77075133348991,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 1.0,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 6.364363609618755,
+    "pole_frequencies": [
+      8.2112136297871,
+      10.661213629787099
+    ],
+    "predicted_dc_radial": -0.14228927167633798,
+    "fitted_dc_radial": -0.14222610386237958,
+    "predicted_dc_edges": [
+      0.7987725822151329,
+      0.7535477520846114
+    ],
+    "fitted_dc_edges": [
+      0.7988870501014516,
+      0.7536797206457486
+    ],
+    "max_probe_stencil_identity_error": 6.9038108563290734e-12,
+    "maximum_radial_trace_error": 0.0001538472437131455,
+    "maximum_relative_energy_drift": 2.0220047858288126e-09
+  },
+  "null_radius_0": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.5885202488334138,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 5.499474010853335,
+    "pole_frequencies": [
+      3.3732928835197176,
+      5.823292883519718
+    ],
+    "predicted_dc_radial": -0.37318560199398515,
+    "fitted_dc_radial": -0.3729591804533595,
+    "predicted_dc_edges": [
+      0.26785221449345264,
+      0.6195943865154538
+    ],
+    "fitted_dc_edges": [
+      0.26802910668766405,
+      0.6196705345385156
+    ],
+    "max_probe_stencil_identity_error": 9.119371924271036e-13,
+    "maximum_radial_trace_error": 0.0005352756393635083,
+    "maximum_relative_energy_drift": 4.0805362422347e-09
+  },
+  "null_radius_1": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.8407432126191626,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 5.995902200421364,
+    "pole_frequencies": [
+      3.9134804721952805,
+      6.363480472195281
+    ],
+    "predicted_dc_radial": -0.4205248229026446,
+    "fitted_dc_radial": -0.42034713890667674,
+    "predicted_dc_edges": [
+      -1.1102230246251565e-16,
+      0.3876275643042053
+    ],
+    "fitted_dc_edges": [
+      0.0003314025839905266,
+      0.3878328211646327
+    ],
+    "max_probe_stencil_identity_error": 1.1357581541915351e-12,
+    "maximum_radial_trace_error": 0.0008135883564271973,
+    "maximum_relative_energy_drift": 2.921747177531131e-09
+  },
+  "null_radius_2": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 1.0929661764049114,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 6.594983933823173,
+    "pole_frequencies": [
+      4.5646480709099055,
+      7.014648070909907
+    ],
+    "predicted_dc_radial": -0.42518671750031006,
+    "fitted_dc_radial": -0.4250809279173421,
+    "predicted_dc_edges": [
+      -0.22232262058239083,
+      0.19509052704392593
+    ],
+    "fitted_dc_edges": [
+      -0.22191790934001282,
+      0.19537166194992328
+    ],
+    "max_probe_stencil_identity_error": 7.743139462945692e-12,
+    "maximum_radial_trace_error": 0.0009607879681573506,
+    "maximum_relative_energy_drift": 2.389969555594007e-09
+  },
+  "amplitude_0.06": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.8407432126191626,
+    "epsilon": 0.06,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 5.995902200421364,
+    "pole_frequencies": [
+      3.9134804721952805,
+      6.363480472195281
+    ],
+    "predicted_dc_radial": -0.4205248229026446,
+    "fitted_dc_radial": -0.41753911179315817,
+    "predicted_dc_edges": [
+      -1.1102230246251565e-16,
+      0.3876275643042053
+    ],
+    "fitted_dc_edges": [
+      0.005335896833720853,
+      0.39099283400544405
+    ],
+    "max_probe_stencil_identity_error": 2.5301982731207318e-12,
+    "maximum_radial_trace_error": 0.013010515416239987,
+    "maximum_relative_energy_drift": 2.977419422123262e-10
+  },
+  "amplitude_0.03": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.8407432126191626,
+    "epsilon": 0.03,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 5.995902200421364,
+    "pole_frequencies": [
+      3.9134804721952805,
+      6.363480472195281
+    ],
+    "predicted_dc_radial": -0.4205248229026446,
+    "fitted_dc_radial": -0.41980673481061814,
+    "predicted_dc_edges": [
+      -1.1102230246251565e-16,
+      0.3876275643042053
+    ],
+    "fitted_dc_edges": [
+      0.0013274929392521108,
+      0.3884529278765937
+    ],
+    "max_probe_stencil_identity_error": 1.4233059175694507e-12,
+    "maximum_radial_trace_error": 0.0032544579849123068,
+    "maximum_relative_energy_drift": 6.11689143781291e-10
+  },
+  "amplitude_0.0075": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.8407432126191626,
+    "epsilon": 0.0075,
+    "rtol": 1e-09,
+    "one_wave": false,
+    "pump_frequency": 5.995902200421364,
+    "pole_frequencies": [
+      3.9134804721952805,
+      6.363480472195281
+    ],
+    "predicted_dc_radial": -0.4205248229026446,
+    "fitted_dc_radial": -0.4204805174793021,
+    "predicted_dc_edges": [
+      -1.1102230246251565e-16,
+      0.3876275643042053
+    ],
+    "fitted_dc_edges": [
+      8.282030783630678e-05,
+      0.38767880930604975
+    ],
+    "max_probe_stencil_identity_error": 1.0080825063596421e-12,
+    "maximum_radial_trace_error": 0.000203392373098632,
+    "maximum_relative_energy_drift": 5.090967203358332e-09
+  },
+  "tolerance": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.8407432126191626,
+    "epsilon": 0.015,
+    "rtol": 2e-11,
+    "one_wave": false,
+    "pump_frequency": 5.995902200421364,
+    "pole_frequencies": [
+      3.9134804721952805,
+      6.363480472195281
+    ],
+    "predicted_dc_radial": -0.4205248229026446,
+    "fitted_dc_radial": -0.4203471390838275,
+    "predicted_dc_edges": [
+      -1.1102230246251565e-16,
+      0.3876275643042053
+    ],
+    "fitted_dc_edges": [
+      0.0003314024288519622,
+      0.3878328210963317
+    ],
+    "max_probe_stencil_identity_error": 1.191491350027718e-12,
+    "maximum_radial_trace_error": 0.0008135876297512556,
+    "maximum_relative_energy_drift": 5.5419668854028714e-11
+  },
+  "single_wave": {
+    "k2": [
+      3,
+      -2
+    ],
+    "q": [
+      0,
+      4
+    ],
+    "kappa_q_squared": 14.59025044449664,
+    "kappa_p_squared": 12.456216655936759,
+    "radius": 0.8407432126191626,
+    "epsilon": 0.015,
+    "rtol": 1e-09,
+    "one_wave": true,
+    "pump_frequency": 5.995902200421364,
+    "pole_frequencies": [
+      3.9134804721952805,
+      6.363480472195281
+    ],
+    "predicted_dc_radial": 0.0,
+    "fitted_dc_radial": 5.810945952735705e-15,
+    "predicted_dc_edges": [
+      0.0,
+      0.0
+    ],
+    "fitted_dc_edges": [
+      3.719134735472378e-13,
+      -1.4631977186816962e-13
+    ],
+    "max_probe_stencil_identity_error": 1.1362022434013852e-12,
+    "maximum_radial_trace_error": 3.9834390929837793e-14,
+    "maximum_relative_energy_drift": 3.289625682967312e-09
+  }
+}

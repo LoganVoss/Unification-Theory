@@ -1,6 +1,25 @@
 # Evidence by claim
 
-The [paper](Unification-Theory.pdf) develops three settings. The ordered oscillator array produces a propagation metric, the all-pairs model produces a changing neighbor relation, and the Einstein–scalar solution embeds the oscillator in an exact spacetime. Their common scale is the carrier frequency. Each construction has its own evolution equations.
+## Second edition · Gravity from counter-rotating matter waves
+
+The [paper](Unification-Theory.pdf) derives scalar gravitational dynamics for the effective metric of a two-dimensional oscillator lattice. New quantities in this edition come from the microscopic action, specified quantum states and deterministic simulations. The physical laboratory implementation remains an open test.
+
+| Result | Derivation or independent check | Numerical record |
+| --- | --- | --- |
+| Local metric acceleration follows from the edge force | [Pointwise identity, continuum Ricci and time-only estimator](research/dynamics/notes/feedback_derivation.md) | [Three preparations, four spatial refinements](research/dynamics/data/feedback_summary.json) |
+| Equal rotating-frame site energies can produce opposite curvature | [Matched-launch Cartesian integration](research/dynamics/code/feedback_response.py) | [Spatial fields](research/dynamics/data/feedback_fields.npz) · [Time trace](research/dynamics/data/feedback_trace.csv) |
+| Signals in the two reconstructed geometries bend in opposite directions | [Hamilton rays](research/dynamics/code/feedback_rays.py) | [Spatial and temporal controls](research/dynamics/data/feedback_rays.json) |
+| A wave intensity fringe sources a lattice Poisson response | [Force expansion and two-pole response in Sections 4–5](Unification-Theory.pdf#page=5) · [Full nonlinear integrator](research/dynamics/code/interference.py) | [Five fringe orientations and one-wave control](research/dynamics/data/interference.json) |
+| A horizontal differential probe has a leading stationary null | [Independent displacement and acceleration readout](research/dynamics/code/interference.py) | [Raw fitted-input traces](research/dynamics/data/interference.csv) · [Offline interactive](research/dynamics/visualizations/bond-probe.html) |
+| One finite-amplitude calibration predicts 89–564× suppression of the fitted offset over 1.75 slow periods | [Held-out experiments](research/dynamics/code/null_shift.py) | [Calibration and all held-out traces](research/dynamics/data/null_shift.json) |
+| Finite stripe intensities evolve through carrier zeros; cyclic carriers violate averaged null convergence | [Regular system, first integral and optical proof](research/dynamics/notes/radial_derivation.md) | [Cartesian and intensity trajectories, optical transfer results](research/dynamics/data/radial_summary.json) |
+| Matched quantum energies and occupations yield different exact initial forces | [Two-band construction and commutator sum rule](research/dynamics/notes/induced_derivation.md) | [Energy, quadrature and six independent probe displacements](research/dynamics/data/induced_exact_pair.json) |
+| The homogeneous quantum fluctuation load modifies later evolution in a Gaussian approximation | [Mode-function integration](research/dynamics/code/induced_action.py) | [Raw eight-beat trajectories](research/dynamics/data/induced_trajectory.csv) |
+| A pure constant-coefficient Einstein–Hilbert correction fails the two-coefficient test | [Microscopic Hessians and Euclidean response](research/dynamics/notes/induced_derivation.md) | [Coefficient sweep](research/dynamics/data/induced_coefficients.csv) · [Independent spectral and temporal checks](research/dynamics/data/induced_summary.json) |
+
+## First edition · Archived paper and evidence
+
+The [first-edition paper](research/archive/Unification-Theory-v1.pdf) develops three settings. The ordered oscillator array produces a propagation metric, the all-pairs model produces a changing neighbor relation, and the Einstein–scalar solution embeds the oscillator in an exact spacetime. Their common scale is the carrier frequency. Each construction has its own evolution equations.
 
 | Claim in the paper | Supporting evidence | What the check measures |
 | --- | --- | --- |

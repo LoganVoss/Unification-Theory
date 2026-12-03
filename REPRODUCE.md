@@ -1,4 +1,30 @@
-# Reproduce the results
+# Reproduce the research
+
+## Second edition
+
+Run from the repository root. The pinned environment uses Python 3.12.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python research/dynamics/verify.py --rerun
+```
+
+The [verifier](research/dynamics/verify.py) checks the SHA-256 manifest, tests physical identities against the published data, runs eight analysis scripts from an empty temporary data directory and compares all 21 numerical files. It also decodes ten regenerated scientific figures. The additional source-orbit illustration in the manuscript is reproduced by the archived first-edition calculation. Omit `--rerun` for the checksum and scientific acceptance checks only.
+
+Floating-point arrays and table entries use a cross-platform comparison tolerance of `2e-8 + 2e-6 * abs(reference)`. The verifier also applies claim-specific tests, including refitting nonlinear traces, checking energy and geometric identities, and recomputing quantum response moments. Curves and figures show deterministic calculations in normalized model units.
+
+To typeset the paper with Tectonic, run the following commands. Its first run may download standard TeX packages.
+
+```sh
+cd research/dynamics
+tectonic manuscript.tex
+```
+
+This writes `manuscript.pdf`. The distributed copy is the [root PDF](Unification-Theory.pdf). Figure data, derivations and implementations are linked from the [evidence index](EVIDENCE.md). Download and open the [interactive measurement figure](https://github.com/LoganVoss/Unification-Theory/raw/refs/heads/main/research/dynamics/visualizations/bond-probe.html) in a browser to compare finite-amplitude traces and theoretical offsets offline.
+
+## First edition
 
 From the repository root, install the numerical environment once and run the verification command. The tested interpreter was Python 3.12.14. The pinned dependencies are in [requirements.txt](requirements.txt).
 
@@ -47,4 +73,4 @@ cd paper
 tectonic Unification-Theory.tex
 ```
 
-The output is `paper/Unification-Theory.pdf`. The release copy is [Unification-Theory.pdf](Unification-Theory.pdf) at the repository root. The [model derivation](paper/model_derivation.md) gives the coupling law, continuum limit, instability argument and precise numerical protocol for the oscillator array.
+The output is `paper/Unification-Theory.pdf`. The archived release copy is [the first-edition PDF](research/archive/Unification-Theory-v1.pdf). The [model derivation](paper/model_derivation.md) gives the coupling law, continuum limit, instability argument and precise numerical protocol for the oscillator array.

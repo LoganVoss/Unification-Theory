@@ -1,0 +1,217 @@
+{
+  "onsite_frequency": 1.225,
+  "area_units": "per physical lattice area",
+  "polarizations": 2,
+  "microscopic_spacing_reference": 1.0,
+  "one_loop_hbar_for_coefficients": 1.0,
+  "stiffness_cases": {
+    "1.25": {
+      "Z_tau": 0.00414507250973447,
+      "Z_x": 0.023007519173815865,
+      "EH_ratio": 2.220228391159286,
+      "C_squared_Z_tau": 0.00647667579646011
+    },
+    "2.0": {
+      "Z_tau": 0.0016472744051330994,
+      "Z_x": 0.004700067636048226,
+      "EH_ratio": 0.7133097590483811,
+      "C_squared_Z_tau": 0.0065890976205323975
+    },
+    "4.0": {
+      "Z_tau": 0.0003778042627411661,
+      "Z_x": 0.001072024843558262,
+      "EH_ratio": 0.35468923635885063,
+      "C_squared_Z_tau": 0.0060448682038586575
+    },
+    "8.0": {
+      "Z_tau": 7.905194815009784e-05,
+      "Z_x": 0.0003046056235074815,
+      "EH_ratio": 0.2408271005930172,
+      "C_squared_Z_tau": 0.0050593246816062615
+    }
+  },
+  "accidental_ratio_crossing": 1.6414109477272274,
+  "ratio_change_doubled_grid_and_smaller_q_step": 8.991404074065734e-08,
+  "direct_static_check": {
+    "nx": 16,
+    "ny": 12,
+    "amplitudes": [
+      0.08,
+      0.04
+    ],
+    "kernel": 0.1469450516781807,
+    "spectral_estimates": [
+      0.14703910827473798,
+      0.14696856027396343
+    ],
+    "extrapolated": 0.14694504427370525,
+    "relative_error": 5.0389416750284965e-08
+  },
+  "direct_temporal_check": {
+    "nx": 16,
+    "ny": 12,
+    "Euclidean_frequency": 2.45,
+    "steps": [
+      128,
+      256
+    ],
+    "kernel": -0.02377672770985748,
+    "transfer_estimates": [
+      -0.02377195658376241,
+      -0.023775534295222833
+    ],
+    "extrapolated": -0.02377672686570964,
+    "relative_error": 3.550311244993054e-08
+  },
+  "real_time_initial_state": "Instantaneous co-rotating oscillator vacuum and original classical mean launch.",
+  "real_time_duration_in_radial_beats": 8,
+  "real_time_tests": [
+    {
+      "nx": 16,
+      "hbar": 0.0,
+      "load_initial": 0.0,
+      "curvature_acceleration_shift_initial": -0.0,
+      "max_stiffness_departure": 1.3766765505351941e-14,
+      "final_stiffness_departure": -7.549516567451064e-15,
+      "squeezed_mode_count": 0,
+      "squeeze": 0.0,
+      "energy_initial": 5.090556250000001,
+      "fluctuation_energy_initial": 0.0,
+      "max_C_excursion_from_launch": 1.004581424406493,
+      "relative_energy_drift": 4.6629367034256575e-15,
+      "max_wronskian_error": 5.921868551084231e-10,
+      "max_angular_momentum_drift": 1.865174681370263e-14,
+      "approximate_C_second_derivative_first_step": 3.0139406357791074
+    },
+    {
+      "nx": 16,
+      "hbar": 0.001,
+      "load_initial": 0.0009216549897396337,
+      "curvature_acceleration_shift_initial": -0.005327165840695082,
+      "max_stiffness_departure": 0.006954379352285045,
+      "final_stiffness_departure": 3.5827191434467665e-05,
+      "squeezed_mode_count": 0,
+      "squeeze": 0.0,
+      "energy_initial": 5.0945547767801544,
+      "fluctuation_energy_initial": 0.003998526780153716,
+      "max_C_excursion_from_launch": 1.002314700138558,
+      "relative_energy_drift": 1.0735856648125264e-13,
+      "max_wronskian_error": 5.658622459492335e-10,
+      "max_angular_momentum_drift": 3.4638958368304884e-14,
+      "approximate_C_second_derivative_first_step": 3.008614692415831
+    },
+    {
+      "nx": 16,
+      "hbar": 0.002,
+      "load_initial": 0.0018433099794792674,
+      "curvature_acceleration_shift_initial": -0.010654331681390164,
+      "max_stiffness_departure": 0.01389345043553547,
+      "final_stiffness_departure": 0.0001411217546407606,
+      "squeezed_mode_count": 0,
+      "squeeze": 0.0,
+      "energy_initial": 5.098553303560308,
+      "fluctuation_energy_initial": 0.007997053560307431,
+      "max_C_excursion_from_launch": 1.000049834719671,
+      "relative_energy_drift": 2.099431739566171e-13,
+      "max_wronskian_error": 5.937801361710626e-10,
+      "max_angular_momentum_drift": 5.950795411990839e-14,
+      "approximate_C_second_derivative_first_step": 3.003288751340329
+    },
+    {
+      "nx": 16,
+      "hbar": 0.01,
+      "load_initial": 0.009216549897396337,
+      "curvature_acceleration_shift_initial": -0.05327165840695082,
+      "max_stiffness_departure": 0.06882704335325229,
+      "final_stiffness_departure": 0.0034243386739123416,
+      "squeezed_mode_count": 0,
+      "squeeze": 0.0,
+      "energy_initial": 5.130541517801538,
+      "fluctuation_energy_initial": 0.03998526780153716,
+      "max_C_excursion_from_launch": 0.9820075703029234,
+      "relative_energy_drift": 1.1115552922547067e-12,
+      "max_wronskian_error": 5.905477218348665e-10,
+      "max_angular_momentum_drift": 2.5224267119483557e-13,
+      "approximate_C_second_derivative_first_step": 2.9606813055431114
+    },
+    {
+      "nx": 24,
+      "hbar": 0.01,
+      "load_initial": 0.009216554852514283,
+      "curvature_acceleration_shift_initial": -0.05327168704753255,
+      "max_stiffness_departure": 0.06883728865517291,
+      "final_stiffness_departure": 0.003434531293965204,
+      "squeezed_mode_count": 0,
+      "squeeze": 0.0,
+      "energy_initial": 5.130541519832704,
+      "fluctuation_energy_initial": 0.03998526983270361,
+      "max_C_excursion_from_launch": 0.9820075382309215,
+      "relative_energy_drift": 1.0619283230539622e-12,
+      "max_wronskian_error": 5.715095063862918e-10,
+      "max_angular_momentum_drift": 2.5224267119483557e-13,
+      "approximate_C_second_derivative_first_step": 2.9606812769038977
+    }
+  ],
+  "instantaneous_controls": {
+    "max_abs_exact_minus_static_matched_load": 0.017755495463413595,
+    "max_abs_exact_minus_adiabatic_zero_point": 0.0011607993536797423,
+    "circular_carrier": {
+      "nx": 16,
+      "hbar": 0.01,
+      "load_initial": 0.009216549897396337,
+      "curvature_acceleration_shift_initial": -0.05327165840695082,
+      "max_stiffness_departure": 0.01774982370890843,
+      "final_stiffness_departure": 4.560796185160143e-13,
+      "squeezed_mode_count": 0,
+      "squeeze": 0.0,
+      "energy_initial": 4.390109432403275,
+      "fluctuation_energy_initial": 0.03998526780153716,
+      "max_C_excursion_from_launch": 9.521272659185342e-13,
+      "relative_energy_drift": 1.2195799925507345e-12,
+      "max_wronskian_error": 6.272949937269345e-10,
+      "max_angular_momentum_drift": 1.7319479184152442e-13,
+      "approximate_C_second_derivative_first_step": -4.425094847197271e-12
+    }
+  },
+  "paired_squeezes": {
+    "-0.5": {
+      "nx": 16,
+      "hbar": 0.01,
+      "load_initial": 0.008820466566035697,
+      "curvature_acceleration_shift_initial": -0.05098229675168632,
+      "max_stiffness_departure": 0.024251355384793172,
+      "final_stiffness_departure": 0.00028117017598017213,
+      "squeezed_mode_count": 24,
+      "squeeze": -0.5,
+      "energy_initial": 5.1321132470035415,
+      "fluctuation_energy_initial": 0.04155699700354112,
+      "max_C_excursion_from_launch": 0.980992243462528,
+      "relative_energy_drift": 8.281153540679043e-13,
+      "max_wronskian_error": 4.778452078468831e-10,
+      "max_angular_momentum_drift": 2.398081733190338e-13,
+      "approximate_C_second_derivative_first_step": 2.962960566001958
+    },
+    "0.5": {
+      "nx": 16,
+      "hbar": 0.01,
+      "load_initial": 0.01029321601958949,
+      "curvature_acceleration_shift_initial": -0.05949478859322725,
+      "max_stiffness_departure": 0.02403322714866185,
+      "final_stiffness_departure": -0.00014200082226967226,
+      "squeezed_mode_count": 24,
+      "squeeze": 0.5,
+      "energy_initial": 5.1321132470035415,
+      "fluctuation_energy_initial": 0.04155699700354112,
+      "max_C_excursion_from_launch": 0.9813371131330557,
+      "relative_energy_drift": 7.964739978660873e-13,
+      "max_wronskian_error": 4.427274102880574e-10,
+      "max_angular_momentum_drift": 2.5224267119483557e-13,
+      "approximate_C_second_derivative_first_step": 2.9544691971196806
+    }
+  },
+  "equal_energy_pair": {
+    "C_ddot_difference": -0.008512491841540931,
+    "ricci_difference": -0.00028922637897080576,
+    "finite_difference_C_ddot_difference": -0.00851240283385528
+  }
+}
