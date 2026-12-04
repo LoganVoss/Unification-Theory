@@ -1,0 +1,77 @@
+{
+  "type": "synthetic Hamiltonian integration and discrete incidence checks",
+  "parameters": {
+    "nu": 1.225,
+    "q_bare": -0.4462871026284195,
+    "bare_stiffness": 0.75,
+    "I_q": 0.35,
+    "g": 1.4,
+    "I_rotor": 1.7,
+    "J": 1.36,
+    "dimensionless_duration": 12.0,
+    "cells": 256,
+    "mode": [
+      11,
+      7,
+      -4
+    ],
+    "wave": [
+      1.0799224746714913,
+      0.6872233929727672,
+      -0.39269908169872414
+    ],
+    "a": 0.25,
+    "kappa": 1.3358031608697083,
+    "samples": 7201
+  },
+  "reference": {
+    "lock": 64,
+    "energy": 2.6541995408630172,
+    "energy_available": 2.110199540863017,
+    "sampled_max_speed_error": 0.045108300676979796,
+    "speed_error_bound": 0.13700494274864475,
+    "final_tau_rotor": 18.161232465902458,
+    "final_tau_gauge": 18.079684449908655,
+    "final_relative_clock_error": -0.004490224776700025,
+    "max_rotor_quadrature_abs_error": 4.079201856299619e-07,
+    "max_rel_energy_drift": 1.634151702845088e-10
+  },
+  "alternate_lapse": "1 + 0.55 cos(label)",
+  "max_equal_rotor_reading_state_difference": [
+    2.7450708373066846e-11,
+    2.6186008916795345e-10,
+    8.309464227806984e-11,
+    2.5643531742503e-10,
+    1.109508318553054e-12,
+    3.0090790970049852e-12,
+    4.092129413102441e-12,
+    2.5693891458899998e-12,
+    6.075140390748857e-13,
+    1.2587264563990175e-11
+  ],
+  "doubled_samples_final_clock_difference": 5.834197800425045e-07,
+  "control": {
+    "lock": 0,
+    "energy": 2.6541995408630172,
+    "energy_available": 2.110199540863017,
+    "sampled_max_speed_error": 0.7583065464555585,
+    "speed_error_bound": null,
+    "final_tau_rotor": 17.68378264043056,
+    "final_tau_gauge": 11.631550365607461,
+    "final_relative_clock_error": -0.34224760606284743,
+    "max_rotor_quadrature_abs_error": 3.368231231704044e-07,
+    "max_rel_energy_drift": 1.8549495273134653e-11
+  },
+  "strongest_lock": {
+    "lock": 4096,
+    "energy": 2.6541995408630172,
+    "energy_available": 2.110199540863017,
+    "sampled_max_speed_error": 0.0032290283057437863,
+    "speed_error_bound": 0.01617918342269598,
+    "final_tau_rotor": 18.148988826830934,
+    "final_tau_gauge": 18.147631931689418,
+    "final_relative_clock_error": -7.476422815966277e-05,
+    "max_rotor_quadrature_abs_error": 4.071572892172526e-07,
+    "max_rel_energy_drift": 2.5065161057824525e-10
+  }
+}

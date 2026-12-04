@@ -1,15 +1,28 @@
 # Evidence by claim
 
+## Third edition
+
+| Question | Evidence and scope | Code and records |
+| --- | --- | --- |
+| What metric follows from carrier and link weights? | Prepared cubic graph, four-dimensional kinetic density, explicit fourth-derivative truncation term and a finite-time linear wave convergence theorem. | [Derivation](research/v3/geometry/chapter.tex) · [refinement tables](research/v3/geometry/data) |
+| Can the reference beat satisfy the requested Einstein closure? | The null residual has a strictly positive floor for positive Newton constant and null-energy-respecting sources. The original square and extended cubic arrays have different floors. | [Launch-event proof](research/v3/geometry/original_event.tex) · [source-checked finite-anchor calculation](research/v3/geometry/code/check_original_event.py) |
+| Can a different link law generate nonlinear Einstein dynamics? | The determinant of affine curvature yields Einstein–scalar equations on uniformly regular Lorentzian branches. The paper gives the leading finite-spacing correction, an exact semidiscrete anisotropic family and the limitations of the general convergence result. | [Link action and bounds](research/v3/affine/chapter.tex) · [action and sheared-coordinate refinement tests](research/v3/affine/results.json) · [propagating tensor packet and perturbation controls](research/v3/spin/results.json) |
+| Can a carrier beat source curvature in the affine model itself? | Two massive scalar quadratures drive expansion at matched initial energy. Conjugation preserves the metric and reverses charge. The emitted photon redshift and normalized null Ricci give discriminators. | [Matched trajectories and conjugated control](research/v3/covariant/results.json) · [integration](research/v3/covariant/check.py) |
+| Can distinct fields share the metric and read proper time? | A scalar and an independent gauge field have a bounded speed mismatch under a locking interaction. A rotor and a transverse phase provide two relational readings. The affine construction separately gives an amplitude-error bound for a covariant massive phase clock. | [Scalar/gauge proof](research/v3/matter/chapter.tex) · [clock traces and unlocked control](research/v3/matter/data) |
+| Does a fitted beat predict an unobserved wavelength and signed exchange? | Public protocol and frozen forecasts precede digital observations. All 11 tests pass for the programmed system and specified faults. | [Registration](research/v3/emulator/registration.json) · [samples and scores](research/v3/emulator/data) |
+| Is the proposed coupling visible in real measurements? | Published plate/beam curves show cross-stiffening in both directions. Four cold-atom scans show an early shift across separation bands. Neither data source measures a closed beat-carrier energy budget. | [Digitized mechanical measurements](research/v3/hardware/README.md) · [cold-atom shot analysis](research/v3/experiment/results.json) |
+
+
 ## Second edition · Gravity from counter-rotating matter waves
 
-The [paper](Unification-Theory.pdf) derives scalar gravitational dynamics for the effective metric of a two-dimensional oscillator lattice. New quantities in this edition come from the microscopic action, specified quantum states and deterministic simulations. The physical laboratory implementation remains an open test.
+The [second edition](research/archive/Unification-Theory-v2.pdf) derives scalar gravitational dynamics for the effective metric of a two-dimensional oscillator lattice. New quantities in this edition come from the microscopic action, specified quantum states and deterministic simulations. The physical laboratory implementation remains an open test.
 
 | Result | Derivation or independent check | Numerical record |
 | --- | --- | --- |
 | Local metric acceleration follows from the edge force | [Pointwise identity, continuum Ricci and time-only estimator](research/dynamics/notes/feedback_derivation.md) | [Three preparations, four spatial refinements](research/dynamics/data/feedback_summary.json) |
 | Equal rotating-frame site energies can produce opposite curvature | [Matched-launch Cartesian integration](research/dynamics/code/feedback_response.py) | [Spatial fields](research/dynamics/data/feedback_fields.npz) · [Time trace](research/dynamics/data/feedback_trace.csv) |
 | Signals in the two reconstructed geometries bend in opposite directions | [Hamilton rays](research/dynamics/code/feedback_rays.py) | [Spatial and temporal controls](research/dynamics/data/feedback_rays.json) |
-| A wave intensity fringe sources a lattice Poisson response | [Force expansion and two-pole response in Sections 4–5](Unification-Theory.pdf#page=5) · [Full nonlinear integrator](research/dynamics/code/interference.py) | [Five fringe orientations and one-wave control](research/dynamics/data/interference.json) |
+| A wave intensity fringe sources a lattice Poisson response | [Force expansion and two-pole response in Sections 4–5](research/archive/Unification-Theory-v2.pdf#page=5) · [Full nonlinear integrator](research/dynamics/code/interference.py) | [Five fringe orientations and one-wave control](research/dynamics/data/interference.json) |
 | A horizontal differential probe has a leading stationary null | [Independent displacement and acceleration readout](research/dynamics/code/interference.py) | [Raw fitted-input traces](research/dynamics/data/interference.csv) · [Offline interactive](research/dynamics/visualizations/bond-probe.html) |
 | One finite-amplitude calibration predicts 89–564× suppression of the fitted offset over 1.75 slow periods | [Held-out experiments](research/dynamics/code/null_shift.py) | [Calibration and all held-out traces](research/dynamics/data/null_shift.json) |
 | Finite stripe intensities evolve through carrier zeros; cyclic carriers violate averaged null convergence | [Regular system, first integral and optical proof](research/dynamics/notes/radial_derivation.md) | [Cartesian and intensity trajectories, optical transfer results](research/dynamics/data/radial_summary.json) |

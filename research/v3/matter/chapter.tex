@@ -1,0 +1,97 @@
+\section{Two independent matter sectors and two relational clocks}
+\label{sec:v3-matter}
+
+A vertex displacement and an electromagnetic flux can exchange energy with the same carrier while obeying different microscopic equations. Does that suffice to give them a common light cone? The answer depends on a measurable constitutive coefficient. We derive a uniform bound for a conservative extension of the carrier model, then construct two independent ways of reading proper time in its homogeneous geometry.
+
+\subsection{A vertex scalar, an edge gauge field and a locking interaction}
+
+Use a periodic cubic array of spacing $a$, and dimensionless units with reference speed one. Let $d_0$ be the oriented forward difference from vertices to edges, $d_1$ the oriented sum around a plaquette divided by the spacing on edge field components, and $d_j^*$ their adjoints. Thus $d_1d_0=0$. Norms below are sums over the relevant cells divided by the number of vertices. The canonical symplectic pairing uses the same volume normalization. A neutral, real vertex field $U$ has momentum $P$. A separate real edge potential $A$ has electric momentum $\Pi$, Gauss constraint $d_0^*\Pi=0$ and gauge freedom $A\mapsto A+d_0\alpha$. This is the linear, source-free lattice Maxwell system. Its degrees of freedom include gauge-invariant flux $d_1A$ around a loop. For each nonzero wavevector the scalar has one physical configuration component and the gauge field has two transverse components after reduction. Gauge transformations cannot change $U$ or identify the two phase spaces. The edge and plaquette construction follows the discrete form of Maxwell theory. \href{https://arxiv.org/abs/0707.4470}{Stern, Tong, Desbrun and Marsden}.
+
+Take a homogeneous carrier coordinate $X$ with $C=1+X^2$ and an independent homogeneous gauge constitutive coordinate $q$ with $b=e^q$. Their conjugate momenta are $p_X,p_q$. The scalar reproduces the quadratic propagation law of the cubic version of the carrier model. The gauge sector has an independent bare equilibrium coefficient $e^{q_b}$ and a constant impedance parameter $g>0$. The positive Hamiltonian per unit volume is
+\begin{align}
+ H_A &=\tfrac12\big(\|P\|^2+\nu^2\|U\|^2+C\|d_0U\|^2\big),\nonumber\\
+ H_B &=\tfrac{\sqrt b}{2}\big(g^2\|\Pi\|^2+g^{-2}\|d_1A\|^2\big),\nonumber\\
+ H &= H_A+H_B+\tfrac12(p_X^2+\nu^2 X^2)
+ +\frac{p_q^2}{2I_q}+\frac{k_b}{2}(q-q_b)^2
+ +\frac{K}{2}(q-\log C)^2+\frac{J^2}{2I}.
+ \label{eq:y-ham}
+\end{align}
+The last term describes an independent free rotor of inertia $I$ and angular momentum $J>0$. Its angle will provide a second clock reading. The term of stiffness $K$ is new physics specified for this example. It exerts equal and opposite forces in the two log-stiffness variables. For example, in unit Hamiltonian lapse the gauge field exerts the force $-H_B/2$ on $q$ and the lock exerts $K(q-\log C)C'(X)/C$ on $X$. Both are included in the calculations. A homogeneous collective coordinate couples to the spatially averaged energy. A cone for propagating test fields in this model does not bound the signal speed of that collective feedback channel.
+
+\paragraph{Cone theorem.}
+Let $K>0$, $H=E$ and $E_*=E-J^2/(2I)$ on a trajectory. Positivity gives, for the entire trajectory,
+\begin{equation}
+ |q-\log C|\le\sqrt{2E_*/K},\qquad
+ \left|\frac{v_B}{v_A}-1\right|
+ \le e^{\sqrt{E_*/(2K)}}-1 \equiv \delta_K .
+ \label{eq:y-lock}
+\end{equation}
+To identify the speeds, freeze the coefficients in the wave principal part. For $k$ in the first Brillouin zone let $D_j=(e^{iak_j}-1)/a$ and $\kappa^2=\sum_j |D_j|^2$. The scalar has $\omega_A^2=\nu^2+C\kappa^2$. On edges the curl-curl symbol is $\kappa^2\mathbf{1}-DD^\dagger$. Gauss reduction leaves its two eigenvalues $\kappa^2$, hence $\omega_B^2=b\kappa^2$. The first term $\nu^2$ is of lower differential order. The continuum characteristic speeds are $v_A=\sqrt C$ and $v_B=\sqrt b$, and $v_B/v_A=e^{(q-\log C)/2}$ proves the second inequality. The scalar and the massless gauge waves can have different group velocities at finite frequency even at exact alignment. The lattice contribution to each squared spatial symbol separately satisfies
+\begin{equation}
+ 0\le 1-\frac{\kappa^2}{|k|^2}
+ \le \frac{a^2\sum_j k_j^4}{12|k|^2}\quad (k\ne 0),
+ \label{eq:y-lattice}
+\end{equation}
+by the cosine remainder. This is a long-wavelength characteristic limit of a spatially discrete, continuous-label model. Time-varying backgrounds admit frozen symbols locally. Interpreting them as measured packet frequencies requires slow variation over a cycle.
+
+For trajectories with bounded $E_*$ independent of $K$, the fractional cone error goes uniformly to zero. Arbitrary initial differences of order unity have locking energy of order $K$ and fall outside that statement. Turning off $K$ leaves the bare coefficient free. At $X=0$, $q=q_b$, vanishing matter and zero geometry momenta, the unconstrained split is exact even as $a\to0$, with ratio $e^{q_b/2}$ at every wavelength after removing the scalar's gap. The previous carrier dynamics alone therefore permits different cones for a distinct species.
+
+\paragraph{Local constitutive variables.}
+For independent cell values $d_i=q_i-\log C_i$ in a cube of side $L$, the energy term $Ka^3\sum_i d_i^2/2\le E_{\rm loc}$ gives an integrated bound. A defect on a single cell can be of order $(Ka^3)^{-1/2}$ at fixed total energy. There is also a pointwise result if the periodic trilinear interpolant $d$ has a Lipschitz bound $M$ independent of refinement. Jensen's inequality gives $\int d^2\le a^3\sum_i d_i^2$. Around a maximizer of $D=\|d\|_\infty$, the ball of radius $r=\min(L/2,D/(2M))$ has $|d|\ge D/2$. Using its volume gives
+\[
+ D\le\max\left\{
+ \left(\frac{48 M^3 E_{\rm loc}}{\pi K}\right)^{1/5},
+ \left(\frac{48 E_{\rm loc}}{\pi K L^3}\right)^{1/2}\right\}.
+\]
+The second term covers a constant interpolant. This lemma controls the local scalar and gauge constitutive speeds evaluated at the same position. Extending the dynamical homogeneous example to a local medium requires a microscopic mechanism for regularity or an independent local energy bound.
+
+\subsection{Reading proper time without a laboratory time parameter}
+
+Impose a global fixed-energy constraint and the Gauss constraints. With arbitrary parameter $\lambda$, coordinates $Q$, momenta $p$, lapse $N>0$ and Gauss multiplier $\alpha$, the action is
+\[
+ S=\int \left[p\cdot Q'-N(H-E)-\langle\alpha,d_0^*\Pi\rangle\right]d\lambda.
+\]
+Under an orientation-preserving relabeling, $N\,d\lambda$ and $\alpha\,d\lambda$ are invariant. Denote the first one-form by $ds$. It is convenient in derivations and cancels from both operational readings below. A physical rotor satisfies $d\theta=(J/I)ds$; an unwrapped positive-$J$ branch or a revolution counter fixes cycle ambiguity. Relational observables such as $X(\theta)$ are independent of $\lambda$. This is a global reparameterization symmetry with a spatial foliation. \href{https://doi.org/10.1103/PhysRevD.65.124013}{Rovelli, Partial observables}.
+
+The unit inertia of the scalar fixes its normalized inverse metric density to $\mathrm{diag}(-1,C,C,C)$ in $(s,\mathbf{x})$. Taking the determinant gives the comoving lapse $C^{3/4}$ and physical length per unit coordinate length $C^{1/4}$. The resulting line element and the scalar mass are
+\[
+ d\ell_g^2=-C^{3/2}ds^2+C^{1/2}|d\mathbf{x}|^2,
+ \qquad m_{\mathrm{eff}}^2=\nu^2/C^{3/2}.
+\]
+A null cone alone cannot fix that length or a proper-time unit. At $b=C$, $H_B$ is precisely the Maxwell Hamiltonian on this representative, with fixed $g$. A constant proper rest mass for the scalar would require the additional onsite coefficient $m^2C^{3/2}$ in place of $\nu^2$.
+
+For a comoving observer, the rotor and carrier give $\Delta\tau_R=(I/J)\int C^{3/4}\,d\theta$. On a moving timelike path their readings and the observed trajectory instead give
+\[
+ \Delta\tau_R=\int\sqrt{C^{3/2}(I/J)^2-C^{1/2}|d\mathbf{x}/d\theta|^2}\;d\theta .
+\]
+An independent electromagnetic clock uses any nonzero real transverse cavity mode of known lattice wavenumber $\kappa$. Let $A_\kappa,\Pi_\kappa$ be its physical canonical quadratures. A flux measurement determines $\kappa A_\kappa$ up to a fixed convention. The complex mode $V=\kappa A_\kappa-i g^2\Pi_\kappa$ satisfies $dV=i\kappa\sqrt{b}\,V\,ds$ directly from $H_B$. Thus its unwrapped phase $\phi$ is strictly increasing for nonzero amplitude, including during backreaction. Multiplying each phase increment by the independently normalized spatial scale yields the comoving reading
+\begin{equation}
+ \Delta\tau_B=\frac{1}{\kappa}\int C^{1/4}\,d\phi,\qquad
+ \frac{d\tau_B}{d\tau_R}=\sqrt{b/C},\qquad
+ \left|\frac{\Delta\tau_B}{\Delta\tau_R}-1\right|\le \delta_K .
+ \label{eq:y-clock}
+\end{equation}
+A comparison needs the calibrated rotor $J/I$, the carrier amplitude and the gauge quadratures at the same events. Neither reading uses the parameter spacing between observations. A uniformly bounded error $\sigma_\phi$ in the unwrapped phase history contributes at most $\sigma_\phi\,[2\max C^{1/4}+\operatorname{Var}(C^{1/4})]/\kappa$ by integration by parts, provided winding is recovered. The clock test checks a second dynamical phase law. Both readings share the scalar-based length calibration and the homogeneous geometry. The constraint and rotor were added to the carrier dynamics.
+
+\clearpage
+\subsection{Numerical checks and the unlocked control}
+
+A closed Hamiltonian integration excites one scalar mode and one transverse gauge mode. The other transverse polarization and all modes at other wavevectors stay zero because $X$ and $q$ are homogeneous. We used $\nu=49/40$, $q_b=\log 0.64$, $k_b=0.75$, $I_q=0.35$, $g=1.4$, $I=1.7$, $J=1.36$, and $a=0.25$. All stiffnesses share the same initial state and available energy $E_*=2.1101995$. The retained mode has indices $(11,7,-4)$ on a $256^3$ periodic array, giving $\kappa=1.3358032$. Over 7,201 readings on $0\le s\le12$, we obtained
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$K$ & Largest sampled $|v_B/v_A-1|$ & Uniform bound & $(\tau_B/\tau_R)-1$ at exit\\
+\midrule
+0    & 0.75831 & ---     & $-0.34225$\\
+64   & 0.04511 & 0.13700 & $-0.004490$\\
+4096 & 0.00323 & 0.01618 & $-0.000075$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{figure}[htbp]\centering
+\includegraphics[width=.90\linewidth]{research/v3/matter/figures/matter_clocks.png}
+\caption{Cone matching and clock agreement in the constructed model. The left panel compares a uniform energy bound with sampled extrema. The right panel shows the accumulated difference of two clock readings, in model time units, at the same rotor angle. Both panels show synthetic integrations.}
+\end{figure}
+
+At $K=64$ we separately integrated $N=1$ and $N=1+0.55\cos\lambda$. The largest absolute difference across all canonical components and the integrated comoving interval at matched rotor angles was $2.62\times10^{-10}$. Doubling the phase-quadrature sampling changed the final clock readings by at most $5.84\times10^{-7}$. On periodic arrays of $8^3$ through $32^3$ cells we also applied the vertex gradient, plaquette curl and their adjoints directly in position space. The scalar and transverse gauge eigenvalues differed by at most $5.1\times10^{-13}$ for $k=(1,2,1)$ on a $2\pi$ cube. The phase-speed deficit relative to the continuum fell from $7.43\%$ to $0.481\%$. The tests verify the stipulated constitutive and clock laws. In a physical array, calibrate $K$ from static constitutive-force measurements, bound $E_*$ independently, measure $\nu$ on an isolated vertex and compare the gap-subtracted scalar propagation with transverse magnetic propagation. A measured lower bound on $|v_B/v_A-1|$ above $\delta_K$, after accounting for calibration uncertainty and finite-wavelength error, falsifies the proposed locking mechanism in that regime.
+\href{https://github.com/LoganVoss/Unification-Theory/tree/main/research/v3/matter}{Reproduction script, numerical tables and clock traces}.

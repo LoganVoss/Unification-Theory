@@ -1,0 +1,84 @@
+{
+  "archived_commit": "b6a52811e73cb010f94cf8279a7af2cbd8f25a93",
+  "source_sha256": {
+    "sources/source_parameters.json": "1c64ac390079c8ee4482d21f8170954a5cf2333dd703de15eccd6224ac6656e6",
+    "data/source_results.json": "be0bb64ee4bfd3eb856aab1cac607a255c27c1bd8a3ab50f4ac4568bc1bfadcf",
+    "code/source_return.py": "73a704491fa03d27e58293836d5a2789ef481208cff0fe1f195131a13a4d934e"
+  },
+  "units": "dimensionless",
+  "dimension_2_metric": "lapse C, scale sqrt(C), observer-normalized null vector",
+  "dimension_3_metric": "lapse C^(3/4), scale C^(1/4), observer-normalized null vector",
+  "C_at_launch": "389/100",
+  "C_prime_at_launch": 0,
+  "harmonic": {
+    "C_second_exact": "603/200",
+    "2plus1_NEC_residual_floor_exact": "1507500/58863869",
+    "2plus1_NEC_residual_floor": 0.02560993739640186,
+    "3plus1_NEC_residual_floor": 0.05051069189301658
+  },
+  "finite_anchor": {
+    "anchor_count": 49,
+    "radius": 20,
+    "x_component_of_restoring_force_enclosure": [
+      -1.5313855391640834,
+      -1.531385539164083
+    ],
+    "cases": {
+      "archived_fixed": {
+        "omega_enclosure": [
+          1.5499999999999996,
+          1.55
+        ],
+        "C_second_enclosure": [
+          3.010289166842116,
+          3.010289166842117
+        ],
+        "2plus1_NEC_residual_floor_enclosure": [
+          0.025569922755520166,
+          0.025569922755520173
+        ],
+        "3plus1_NEC_residual_floor_enclosure": [
+          0.05043177068499095,
+          0.05043177068499096
+        ]
+      },
+      "archived_tuned_value": {
+        "omega_enclosure": [
+          1.5505910899654107,
+          1.5505910899654112
+        ],
+        "C_second_enclosure": [
+          3.012499843312753,
+          3.012499843312754
+        ],
+        "2plus1_NEC_residual_floor_enclosure": [
+          0.025588700628162524,
+          0.02558870062816253
+        ],
+        "3plus1_NEC_residual_floor_enclosure": [
+          0.05046880643891582,
+          0.05046880643891583
+        ]
+      },
+      "any_omega_in_archived_shooting_bracket": {
+        "omega_enclosure": [
+          1.5505810899654107,
+          1.550601089965411
+        ],
+        "C_second_enclosure": [
+          3.0124624433127525,
+          3.012537243312754
+        ],
+        "2plus1_NEC_residual_floor_enclosure": [
+          0.025588382946020356,
+          0.025589018310304697
+        ],
+        "3plus1_NEC_residual_floor_enclosure": [
+          0.050468179871792494,
+          0.05046943300603915
+        ]
+      }
+    }
+  },
+  "finite_anchor_assumption": "Use the archived finite-ring onsite potential at every site with the same midpoint edge law. Only the launch event is evaluated."
+}

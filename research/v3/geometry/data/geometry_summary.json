@@ -1,0 +1,30 @@
+{
+  "units": "dimensionless model units",
+  "graph_counts": {
+    "1": 7,
+    "2": 25,
+    "3": 63,
+    "4": 129,
+    "5": 231,
+    "6": 377,
+    "7": 575,
+    "8": 833
+  },
+  "curvature_symbolic": "-(4*C(t)*Derivative(C(t), (t, 2)) - 7*Derivative(C(t), t)**2)/(8*C(t)**(7/2))",
+  "affine_null_integral_per_beat": {
+    "P": 1,
+    "quadrature": -0.0029217195536064573,
+    "closed_form": -0.0029217195536064586
+  },
+  "two_beat_propagation": {
+    "finest_order": 1.9999987067321254,
+    "finest_max_field_error": 0.006418632496258722
+  },
+  "C_at_minimum": 3.8899999999999997,
+  "C_second_at_minimum": 3.0150000000000006,
+  "positive_null_residual_lower_bound": 0.0505106918930166,
+  "rates_finest_rms": {
+    "rms": 1.9951686025930055,
+    "corrected_rms": 3.996519539909914
+  }
+}

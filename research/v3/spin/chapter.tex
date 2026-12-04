@@ -1,0 +1,21 @@
+\subsection{Propagating tensor waves on the affine lattice}
+\label{sec:affinespin}
+On the continuous-time, spatially discrete affine branch, set $\phi=0$, $a(t)=e^{Ht}$ and $3H^2=\Lambda$. The homogeneous metric $g^{(0)}=\mathrm{diag}(-1,a^2,a^2,a^2)$ solves the site and link equations exactly. Write $\delta g_{ij}=a^2\gamma_{ij}$, $\delta g_{0\mu}=0$. On a spatial Fourier component, $D_j$ acts by $i\tilde k_j$, with $\tilde k_j=\sin(hk_j)/h$. For $\tilde k\ne0$, impose $\tilde k_i\gamma_{ij}=0$ and $\gamma_{ii}=0$. The transverse plane admits two independent trace-free tensors. Its trace and longitudinal gradients have zero transverse trace-free projection, so a linearized coordinate change cannot generate either polarization.
+
+At linear order all spatially differentiated products have a homogeneous background factor. Compatibility therefore gives
+\[
+ \delta\Gamma^0{}_{ij}=a^2(H\gamma_{ij}+\dot\gamma_{ij}/2),\quad
+ \delta\Gamma^i{}_{0j}=\dot\gamma_{ij}/2,\quad
+ \delta\Gamma^i{}_{jl}=(D_j\gamma_{il}+D_l\gamma_{ij}-D_i\gamma_{jl})/2 .
+\]
+Substitution in the affine Ricci tensor makes its time and mixed residuals vanish. The spatial residual $\delta(R^h_{ij}-\Lambda g_{ij})$ equals $a^2/2$ times the following operator on each polarization amplitude $u$:
+\[
+ \ddot u+3H\dot u+a^{-2}|\tilde k|^2u=0,\qquad
+ 0\le |k|^2-|\tilde k|^2\le\frac{h^2}{3}\sum_j k_j^4 .
+\]
+The first correction to $|k|^2$ is $-h^2\sum_j k_j^4/3$, with remainder bounded by $2h^4\sum_j |k_j|^6/45$. For equal initial amplitudes and velocities, $|u_h(T)-u(T)|\le (T^2/2)(|k|^2-|\tilde k|^2)\sup_{[0,T]}|u|$ for $T\ge0$ and $H>0$. Indeed the error oscillator has forcing $(|k|^2-|\tilde k|^2)u/a^2$ and its homogeneous energy decreases. The energy estimate bounds $|\dot u_h-\dot u|$ by the time integral of the forcing magnitude. These tensor modes belong to the engineered affine branch and its long-wave sector.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.87\linewidth]{research/v3/spin/tensor_packet.png}
+\caption{Tensor packet on an expanding background. A position-space integration propagates nine modes ($k=3,\ldots,11$) on a periodic interval of length $2\pi$, with $H=0.25$ and final time $1.1$. The continuum reference uses the real and imaginary parts of $(1+i k\eta)e^{-i k\eta}$, $\eta=-1/(Ha)$, matched to the same launch. Relative RMS strain error is $0.03994$ at 256 sites and $0.009994$ at 512, an order of $1.999$. For an oblique wave, $k=(1,2,3)$, both polarization tensors satisfy every linearized metricity and Ricci component to $1.4\times10^{-15}$. An imposed unit acceleration error gives spatial residuals of magnitude $0.666$ and $0.572$, respectively. \href{https://github.com/LoganVoss/Unification-Theory/tree/main/research/v3/spin}{Tensor equations, packet and numerical controls}.}
+\end{figure}

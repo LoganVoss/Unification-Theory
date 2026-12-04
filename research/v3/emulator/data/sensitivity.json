@@ -1,0 +1,18 @@
+{
+  "scope": "Exploratory post-score sensitivity; frozen gates unaffected.",
+  "constant_search_interval": [
+    0,
+    8
+  ],
+  "constant_grid_spacing": 0.001,
+  "best_grid_stiffness": 3.0140000000000002,
+  "best_grid_NRMSE": 0.1969247001937515,
+  "NRMSE_Lipschitz_bound": 10.037464831216086,
+  "entire_interval_NRMSE_lower_bound": 0.19190596777814345,
+  "two_sided_95pct_binomial_upper_0_of_200": 0.018275340355136227,
+  "two_sided_95pct_binomial_lower_200_of_200": 0.9817246596448638,
+  "fitted_normalized_long_wave_speed_range": [
+    1.2775671726860949,
+    2.1491928116418912
+  ]
+}

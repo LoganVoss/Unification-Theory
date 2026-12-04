@@ -1,0 +1,24 @@
+\subsection{The same launch in the second edition's square array}
+\label{sec:original-null-event}
+
+The original array has two spatial dimensions. Its lapse is $C$ and its spatial scale is $b=\sqrt C$, so $d\tau=C\,dt$ and $H=b^{-1}db/d\tau=\dot C/(2C^2)$. For $\ell=\partial_\tau+b^{-1}\partial_x$, the null Ricci contraction of the spatially flat metric is
+\[
+ R_{\ell\ell}=-\frac{dH}{d\tau}
+ =-\frac{\ddot C}{2C^3}+\frac{\dot C^2}{C^4}.
+\]
+At the archived harmonic launch $C=389/100$, $\dot C=0$ and $\ddot C=603/200$. For positive Newton constant and any $T_{\ell\ell}\ge 0$, the absolute null Einstein residual is therefore at least $1507500/58863869=0.02560994\ldots$ in the original model's units. The cosmological term drops out. The different value for the cubic preparation follows from its different lapse, scale factor and number of transverse dimensions. \href{https://github.com/LoganVoss/Unification-Theory/blob/b6a52811e73cb010f94cf8279a7af2cbd8f25a93/research/dynamics/notes/radial_derivation.md}{Archived square-array focusing derivation}.
+
+A separate check substitutes the finite-ring onsite force while retaining the midpoint bonds. The onsite force and gyroscopic term contain no spatial derivatives, so the wave principal part retains the same metric for each spatial preparation. At $(x,y)=(1.7,0)$ and $(v_x,v_y)=(0,1.1)$, the sum over 49 anchors at radius 20 gives a restoring component $F_x=-1.53138553916\ldots$, and $\ddot C=2[v_y^2+x(F_x+\Omega v_y)]$. Both constitutive metrics use $C=1+|Z|^2$. The launch-event lower bounds are
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Onsite dynamics & Square array ($2+1$) & Cubic array ($3+1$) \\
+\midrule
+Harmonic reference, $\Omega=1.55$ & 0.02560994 & 0.05051069 \\
+49 anchors, $\Omega=1.55$ & 0.02556992 & 0.05043177 \\
+49 anchors, $\Omega=1.550591089965411$ & 0.02558870 & 0.05046881 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The final row uses the archived numerical return calibration. Throughout its recorded shooting bracket the square-array bound exceeds $0.02558838$. These calculations use the force at one event and require no orbit-closure assumption. Each entry pertains to the corresponding continuous wave metric reconstructed from the array. \href{https://github.com/LoganVoss/Unification-Theory/blob/b6a52811e73cb010f94cf8279a7af2cbd8f25a93/code/source_return.py}{Finite-ring force law};
+\href{https://github.com/LoganVoss/Unification-Theory/blob/b6a52811e73cb010f94cf8279a7af2cbd8f25a93/data/source_results.json}{archived launch calibration}.

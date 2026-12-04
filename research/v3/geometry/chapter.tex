@@ -1,0 +1,99 @@
+\section{Four-dimensional wave geometry from carrier and link variables}
+\label{sec:geometry-x}
+
+\subsection{A graph whose active links can be prepared and read back}
+
+Let every unordered pair of sites carry a real coordinate $q_{ij}=q_{ji}$ with inertia $I>0$. At each site let $U_i$ be the complex displacement in the co-rotating frame of the original oscillator. With $h$ the microscopic length used to calibrate a bond, consider
+\begin{align}
+ L_h={}&\frac{h^3}{2}\sum_i (|\dot U_i|^2-\nu^2|U_i|^2)
+ +\frac{h^3 I}{2}\sum_{i<j}\dot q_{ij}^2
+ -\frac{h^3}{2h^2}\sum_{i<j}q_{ij}^2|U_j-U_i|^2
+ \left(c_0^2+\lambda\left|\frac{U_i+U_j}{2}\right|^2\right).
+ \label{eq:xaction}
+\end{align}
+The link inertia and the extension to unordered pairs are new. The action is invariant under every simultaneous relabeling of sites and links. On a uniform carrier $U_i=U(t)$ with $\ddot U+\nu^2U=0$, any set of motionless $q_{ij}$ is an exact solution. On a finite load the link equation is $I\ddot q_{ij}=-q_{ij}(c_0^2+\lambda |(U_i+U_j)/2|^2)|U_j-U_i|^2/h^2$. An inactive link with zero initial velocity stays inactive. The continuum proof concerns linear fluctuations about the uniform solution. The link reaction starts at quadratic order in their amplitude.
+
+Prepare a sequence of periodic graphs isomorphic to $M^3$ sites on a cubic torus of side $L=Mh$. All three axial nearest-neighbor directions are present. A finite set $\mathcal D$ of positive representatives of bond directions $r\in\mathbb Z^3$ may include diagonals. Assign the squared amplitude on bond $(x,x+hr)$ the midpoint value $s_r(x+hr/2)\geq0$. Other pairs have zero amplitude. The map from graph labels to $x$ specifies the preparation and defines the sampling chart; the microscopic action contains no such site coordinates.
+
+Spatial dimension can be checked on the active graph. For axial links, the radius-$R$ graph ball before torus wraparound has
+\[
+ |B(R)|=\sum_{j=0}^3 2^j {3\choose j}{R\choose j}
+       =\tfrac43 R^3+2R^2+\tfrac83 R+1.
+\]
+Choose the $j$ nonzero coordinates, their signs and their positive lengths with sum at most $R$. Additional bounded-range diagonals place the new ball between axial balls with radii $R$ and $R\max_{r\in\mathcal D}\|r\|_1$ on the covering lattice, preserving the cubic growth exponent. Breadth-first search on a randomly relabeled $19^3$ axial graph returns 7, 25, 63 and 833 sites at radii 1, 2, 3 and 8. The same dynamical law admits square, chain and disconnected preparations. Three spatial dimensions characterize the prepared sequence. A dynamical selection law for that sequence remains open.
+
+\clearpage
+\subsection{The constitutive tensor and the leading lattice correction}
+
+Write $W_r(t,x)=s_r(x)C(t)$, where $C=c_0^2+\lambda |U|^2$. For either real component $u$ of a perturbation, the exact linear lattice equation is $\ddot u_h+\nu^2u_h-L_h^{\rm w}u_h=0$. Its spatial term is the difference of the two midpoint fluxes along each $r$, divided by $h^2$. Define
+\[
+ K^{ij}(t,x)=\sum_{r\in\mathcal D} W_r(t,x)r^ir^j,\qquad
+ F^{\mu\nu}=\begin{pmatrix}-1&0\\ 0&K\end{pmatrix}.
+\]
+Assume the axial weights have a positive uniform lower bound. Then $K$ is positive definite. A diagonal link such as $(1,1,0)$ gives $K^{12}=W_{(1,1,0)}$ when the remaining links are axial. Arbitrary smooth variations of its weight change the spatial principal axes. In four dimensions the kinetic density fixes the scale as well as the cone:
+\begin{equation}
+ \sqrt{-g}=\sqrt{\det K},\qquad
+ g_{\mu\nu}=\sqrt{\det K}\,(F^{-1})_{\mu\nu},\qquad
+ (\Box_g-\nu^2/\sqrt{\det K})u=0 .
+ \label{eq:xmetric}
+\end{equation}
+Indeed $\det g=-\det K$, and multiplying the wave equation by $-\sqrt{-g}$ gives $\ddot u+\nu^2u-\partial_i(K^{ij}\partial_j u)=0$. One negative and three positive eigenvalues follow from the inertia and the link moments. The rest frame of these reciprocal bonds has $F^{0i}=0$. Its spatial cross terms measure directional stiffness. It supplies no independent shift or spin-two equation of motion. Kinetic-density reconstructions have a precedent in the acoustic metric of Visser. \href{https://arxiv.org/abs/gr-qc/9712010}{Visser (1998)}.
+
+For a smooth sampled test field, put $D_r=r\cdot\nabla$ and
+$f_r(s)=W_r(t,x+sr/2)[u(t,x+sr)-u(t,x)]$. The exact bond contribution equals $[f_r(h)+f_r(-h)]/h^2$. Taylor expansion at $s=0$ gives
+\begin{align}
+ L_h^{\rm w}u &=\partial_i(K^{ij}\partial_j u)+\frac{h^2}{12}\sum_r f_r^{(4)}(0)+R_h,\qquad
+ |R_h|\leq \frac{h^4}{360}\sum_r \sup_{|s|\leq h}|f_r^{(6)}(s)|, \label{eq:xerror}\\
+ f_r^{(4)}(0)&=W_rD_r^4u+2(D_rW_r)D_r^3u
+      +\tfrac32(D_r^2W_r)D_r^2u+\tfrac12(D_r^3W_r)D_ru . \nonumber
+\end{align}
+Here $f_r''(0)=D_r(W_rD_ru)$. With just four bounded derivatives the leading absolute error is at most $(h^2/12)\sum_r\sup_{|s|\leq h}|f_r^{(4)}(s)|$. These estimates identify the first omitted operator and apply to fields with spatially variable couplings. For constant $W_r$, the Fourier symbol of $-L_h^{\rm w}$ is $4\sum_r W_r\sin^2(h r\cdot k/2)/h^2$. Its first correction is $-h^2\sum_r W_r(r\cdot k)^4/12$; short waves therefore retain bond-direction information absent from the metric.
+
+\clearpage
+\subsection{Convergence over a finite propagation interval}
+
+Use the discrete norm $\|v\|_h^2=h^3\sum_x |v_x|^2$. For a smooth continuum solution on the periodic torus, let $e$ be the lattice solution minus its point samples, launched from the sampled displacement and velocity. With $D_r^+e=[e(x+hr)-e(x)]/h$, define
+\[
+ 2E_h=\|\dot e\|_h^2+\nu^2\|e\|_h^2+
+ h^3\sum_{x,r}W_r(t,x+hr/2)|D_r^+e|^2.
+\]
+Let $B=\sup_{[0,T]}|\dot C|/C$ and let $M_4$ bound $\sum_r\sup_{|s|\leq h}|f_r^{(4)}(s)|$ on the torus and time interval. Discrete summation by parts cancels the spatial terms in $\dot E_h$. The remaining terms are the inner product of $\dot e$ with the truncation residual and one half the weighted sum of $\dot W_r|D_r^+e|^2$. Since $|\dot W_r|\leq BW_r$, integration yields
+\begin{equation}
+ \sup_{0\le t\le T}\sqrt{2E_h(t)}
+ \le \frac{L^{3/2}M_4h^2}{12}\,T e^{BT/2}.
+ \label{eq:xconvergence}
+\end{equation}
+This proves convergence of solutions on fixed macroscopic time intervals for the linearized graph sector. It gives no uniform estimate at times diverging with $1/h$, at graph disconnection, or for finite-amplitude nonlinear lattice evolution.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.94\linewidth]{research/v3/geometry/figures/wave_and_null.png}
+\caption{Spatial refinement and null curvature. On the left, the direct midpoint operator acts on $\sin(x+2y-z)$ on spatially varying axial and diagonal bonds. The RMS error falls from $0.681$ at $12^3$ sites to $0.01140$ at $96^3$. Including the quartic term gives $1.33\times10^{-5}$ at $96^3$. The finest observed orders are $1.995$ and $3.997$. On the right, the isotropic carrier crosses below zero null curvature for part of each beat. Shading marks those intervals. Both panels use dimensionless model units.}
+\end{figure}
+
+An independent initial-value calculation follows a fixed physical mode $(1,2,-1)$ through two carrier beats with homogeneous anisotropic weights. The maximum displacement error drops from $0.10265$ at 48 sites per side to $0.02567$ at 96 and $0.00642$ at 192 for unit launch amplitude. The spatially varying test also checks the two pointwise bounds before recording the RMS errors. \href{https://github.com/LoganVoss/Unification-Theory/tree/main/research/v3/geometry}{Reproduction code, coefficients and complete refinement tables}.
+
+\clearpage
+\subsection{A residual that survives lattice refinement}
+
+On the cubic axial branch $K=C\,\mathbf 1_3$, Eq.~\eqref{eq:xmetric} gives $ds^2=-C^{3/2}dt^2+C^{1/2}d\mathbf x^2$. The spatial scale is $b=C^{1/4}$ and $d\tau=C^{3/4}dt$. Write $H=b^{-1}db/d\tau$ and normalize a null vector by the comoving observer, $\ell=\partial_\tau+b^{-1}\partial_{x^1}$. The spatially flat Friedmann Ricci components are $R_{\tau\tau}=-3b''/b$ and $R_{11}=bb''+2(b')^2$ with primes denoting $\tau$ derivatives. Hence
+\begin{equation}
+ (G+\Lambda g)_{\ell\ell}=R_{\ell\ell}=-2\frac{dH}{d\tau}
+ =-\frac{\ddot C}{2 C^{5/2}}+\frac{7\dot C^2}{8 C^{7/2}} .
+ \label{eq:xnull}
+\end{equation}
+With the archived launch $A=90/49$, $B_0=-67/490$, $\omega=49/20$ and $c_0^2=\lambda=1$,
+$C=1+A^2+B_0^2+2AB_0\cos\omega t$. At $t=0$, $C=3.89$, $\dot C=0$ and $\ddot C=3.015$. For $G_{\rm N}>0$ and every proposed stress with $T_{\ell\ell}\geq0$ at this event, the exact continuum residual obeys
+\begin{equation}
+ \left| (G_{\mu\nu}+\Lambda g_{\mu\nu}-8\pi G_{\rm N}T_{\mu\nu})\ell^\mu\ell^\nu \right|
+ \geq \frac{3.015}{2(3.89)^{5/2}}=0.050510691893\ldots .
+ \label{eq:xobstruct}
+\end{equation}
+A canonical scalar supplies $T_{\ell\ell}=(\ell^\mu\partial_\mu\phi)^2$ directly from variation of its minimally coupled matter action. A cosmological constant drops out of this test. The uniform carrier is an exact solution at every spacing, so refining the stencil leaves this residual floor intact. Positive mechanical energy of the carrier alone supplies no null energy condition. Eq.~\eqref{eq:xaction} also lacks an independently varied spacetime metric that would define its own Hilbert stress. A theory with a specific null-energy-violating source would require a separate constitutive derivation.
+
+The obstruction extends across a complete cycle. For an affine null tangent $k=(P/b)\ell$ with spatial momentum $P>0$ and affine label $s$, $ds=b\,d\tau/P$. An integration by parts over one period $T$ gives
+\[
+ \int_0^{s(T)}R_{kk}\,ds=-2P\oint\frac{H^2}{b}\,d\tau
+ =-\frac{P}{8}\int_0^T \frac{\dot C^2}{C^3}\,dt
+ =-\frac{\pi P\omega D^2}{8(\bar C^2-D^2)^{3/2}}
+\]
+for $C=\bar C+D\cos\omega t>0$, taking $s(0)=0$. The last equality follows by differentiating the periodic integral of $(\bar C+D\cos\theta)^{-1}$. At $P=1$ the result is $-0.002921719554$ per beat. Independent quadrature of the direct Ricci contraction reproduces it. A circular single-mode launch gives zero. This extends the second edition's two-spatial-dimensional focusing test to the three-spatial-dimensional wave metric with its different lapse and scale factor. \href{https://github.com/LoganVoss/Unification-Theory/blob/b6a52811e73cb010f94cf8279a7af2cbd8f25a93/research/dynamics/notes/radial_derivation.md}{Second-edition derivation}.

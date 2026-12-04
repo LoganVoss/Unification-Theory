@@ -1,0 +1,55 @@
+{
+  "plate": {
+    "train_count": 4,
+    "extrapolation_count": 2,
+    "slope_low": 0.03084511055639359,
+    "slope_all": 0.030512051304231083,
+    "heldout_nrmse_amplitude_squared": 0.01508305721413665,
+    "heldout_nrmse_amplitude": 0.28772084445604856,
+    "squared_model_residuals": [
+      0.11321690783193361,
+      0.23546652549209668
+    ],
+    "drawn_bar_halfheights": [
+      0.03324521857000446,
+      0.03528887124052628
+    ],
+    "residual_over_plotted_halfheight": [
+      3.4055095048791078,
+      6.6725434170782805
+    ],
+    "inferred_acceleration_coupling_per_m2s2": 4.5367793382877185e+22,
+    "min_bar_multiplier_any_affine_line": 2.4921103560298734,
+    "min_bar_multiplier_excluding_origin": 1.5957741036335094,
+    "squared_frequency_min_bar_multiplier": 2.4882576916876196,
+    "max_fractional_frequency_shift": 0.00012690134870589688,
+    "full_fit_R2": 0.999812359340738
+  },
+  "beam": {
+    "train_count": 4,
+    "extrapolation_count": 2,
+    "slope_low": 0.0017838805158867902,
+    "slope_all": 0.001773531754141005,
+    "heldout_nrmse_amplitude_squared": 0.007925531123772986,
+    "heldout_nrmse_amplitude": 0.29276306770150146,
+    "squared_model_residuals": [
+      0.05516913901255549,
+      0.09415977062344183
+    ],
+    "drawn_bar_halfheights": [
+      0.009109603931813403,
+      0.007473724352508883
+    ],
+    "residual_over_plotted_halfheight": [
+      6.056151225179913,
+      12.598774878796938
+    ],
+    "inferred_acceleration_coupling_per_m2s2": 5.165351891563183e+24,
+    "min_bar_multiplier_any_affine_line": 4.553648758446101,
+    "min_bar_multiplier_excluding_origin": 1.1644209025066665,
+    "squared_frequency_min_bar_multiplier": 4.540154297468351,
+    "max_fractional_frequency_shift": 0.0001951215109431264,
+    "full_fit_R2": 0.9999385592309904
+  },
+  "implied_effective_mass_ratio_plate_to_beam": 113.85503914573685
+}

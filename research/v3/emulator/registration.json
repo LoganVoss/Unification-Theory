@@ -1,0 +1,10 @@
+{
+  "registration_id": "UT3-Z-ring-1",
+  "target": "LoganVoss/Unification-Theory",
+  "protocol_commit": "1120ece24b4a75841ffb65d48027f6cd5593e39a",
+  "protocol_sha256": "9e481ac431339d224687875a0dadb190011eefc08bffcae7302f1d839020ab7f",
+  "forecast_and_code_commit": "2576375db4e1a162d52d1eb37853528a5457e51c",
+  "forecast_csv_sha256": "af29f4623ae27e832f8182055ebac96c7edc8a7bec9e9f8d3de23a3315c9f41a",
+  "sequence": ["publish protocol", "calibrate and train", "publish trained predictions and scoring code", "generate and score held-out mode, controls and energy exchange"],
+  "design": "Prospective deterministic numerical validation with seeded synthetic measurement errors. No blinded external operator or physical-device data."
+}

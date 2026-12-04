@@ -1,0 +1,89 @@
+{
+  "forecast": {
+    "protocol_sha256": "9e481ac431339d224687875a0dadb190011eefc08bffcae7302f1d839020ab7f",
+    "forecast_sha256": "af29f4623ae27e832f8182055ebac96c7edc8a7bec9e9f8d3de23a3315c9f41a",
+    "calibration": {
+      "k": 0.9000022901753778,
+      "omega": 1.5499975914230375,
+      "drag": -2.440911720814396e-06,
+      "c2": 0.9999655963258769,
+      "lam": 1.0000097743118288,
+      "lam_sum": 0.9999894081514215,
+      "nu": 1.225000172869246
+    },
+    "theta": [
+      3.12560381116916,
+      1.3881425504179776,
+      0.550800571388278
+    ],
+    "constant": 2.850455316119744,
+    "design_condition": 1.9011283246993627,
+    "train_kappa": 0.4840128850960198,
+    "holdout_kappa": 0.9776932788261781
+  },
+  "wavelength": {
+    "harmonic": 0.015241725610117106,
+    "constant": 0.35822079100800924,
+    "harmonic_clean": 0.001908401323195093,
+    "constant_clean": 0.3584504476641682,
+    "solver_refinement": 1.1312091108199482e-08
+  },
+  "controls": {
+    "circle_theta": [
+      3.1285589483422838,
+      0.0035529911624366146,
+      -0.0022930635013740635
+    ],
+    "mirror_theta": [
+      3.1241342276412634,
+      1.3799626273032835,
+      0.546599215111526
+    ],
+    "circular_fraction": 0.0013516440086388162,
+    "base_fraction": 0.47780397666119706,
+    "mirror_difference": 0.0034122444997480845
+  },
+  "exchange": {
+    "intact": {
+      "energy_gain_peak": 0.1491514510306767,
+      "at_beat": 16.875,
+      "carrier_change_at_peak": -0.1491514965835866,
+      "max_budget_residual": 8.709673742224311e-07,
+      "max_flux_integral_residual": 9.12375383008725e-06,
+      "classifications": 0,
+      "readout_draws": 200,
+      "drift_quantiles": [
+        0.003273844596014308,
+        0.004114287179038778,
+        0.005901611297811511
+      ]
+    },
+    "deleted": {
+      "energy_gain_peak": 0.3800915706108674,
+      "at_beat": 17.0,
+      "carrier_change_at_peak": -2.8084687626812697e-09,
+      "max_budget_residual": 0.38009156780239883,
+      "max_flux_integral_residual": 2.7375087756539694e-05,
+      "classifications": 200,
+      "readout_draws": 200,
+      "drift_quantiles": [
+        0.3786723203723184,
+        0.38176045538837,
+        0.3849677389407954
+      ]
+    }
+  },
+  "gates": {
+    "site_and_edge_calibration": true,
+    "heldout_absolute": true,
+    "heldout_relative": true,
+    "beat_detected": true,
+    "circle_null": true,
+    "mirror_null": true,
+    "gain": true,
+    "conservation": true,
+    "flux_integral": true,
+    "deletion_sensitivity": true,
+    "false_alarms": true
+  }
+}

@@ -1,0 +1,34 @@
+\section{What the cold-atom measurements resolve}
+\label{sec:experiment}
+In the experiment of Tajik and colleagues, a quench launches correlations in two one-dimensional Bose gases. The authors measure the relative phase along the gases and extract fronts under homogeneous and inhomogeneous density preparations. This is real spatially resolved field data, with an imposed density profile and no recorded Voss carrier or midpoint-force channel. It can test how reliably a propagation statistic is recovered from single shots. It also provides an empirical specificity check on proposed signatures. \href{https://doi.org/10.1073/pnas.2301287120}{Primary study}, \href{https://doi.org/10.5281/zenodo.7686404}{original CC BY 4.0 measurements}.
+
+\subsection{A shot-level reconstruction and sensitivity analysis}
+We read all four original MATLAB scan files and checked their digests against the deposited records before calculating any statistics. The 15,538 spatial phase profiles span 59 scan-time combinations. We used $v_j=(\hbar/m_{\rm Rb})(\phi_{j+1}-\phi_j)/\Delta z$, $\Delta z=1.9465\,\mu\mathrm m$, at the upper pixel endpoint. The primary statistic is the mean of $v_i v_j$ for pairs with positive separation in $[7,14)\,\mu\mathrm m$ minus its mean in $[22,34)\,\mu\mathrm m$. Each pair midpoint lies within $8\,\mu\mathrm m$ of the center. The statistic $D$ uses the uncentered second moment, as in the earlier benchmark. Define $\Delta D=D(t_1)-D(0)$, with $t_1=5$ ms, or 6 ms for the smooth-edge scan. These choices already appeared in the first edition. This reanalysis is retrospective.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Preparation (scan) & $\Delta D$ & Shot bootstrap 95\% & Centered $\Delta D$ & Window range\\
+\midrule
+Homogeneous (9185)&1.301&[0.999, 1.604]&1.295&[0.927, 1.491]\\
+Sharp edges (10419)&1.706&[1.352, 2.079]&1.706&[1.396, 1.974]\\
+Smooth edges (8935)&0.847&[0.597, 1.098]&0.859&[0.618, 0.964]\\
+Homogeneous II (10455)&1.126&[0.894, 1.362]&1.127&[0.837, 1.240]\\
+\bottomrule
+\end{tabular}
+\end{center}
+All entries are in $10^{-8}\,\mathrm m^2\mathrm s^{-2}$. Each shot contributes one band difference with its spatial correlations intact. For each scan, 10,000 bootstrap draws resample shots independently within the two time ensembles. Percentile intervals quantify sampling variation under independent acquisitions. Centering subtracts each pixel's sample mean across the ensemble and uses the unbiased covariance. The window check crosses midpoint radii 6, 8 and 10 $\mu\mathrm m$, a common shift of either zero or one pixel in either direction, and factors 0.95, 1 and 1.05 applied to the shifted separation boundaries. All 27 choices per scan have positive early change. They are correlated sensitivity checks on the same shots. Imaging systematics, time calibration and between-run drift are outside the bootstrap.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.99\linewidth]{research/v3/experiment/front_contrast.png}
+\caption{Reanalysis of experimental data by Tajik et al. The left panel reconstructs the full time series in each scan. On the right, capped lines are shot-bootstrap intervals for the original windows. Pale bars show the range under 27 alternative window definitions. Figure and statistics are adaptations of the authors' deposited measurements under CC BY 4.0.}\end{figure}
+
+At the same 5 ms delay, the sharp-edge minus primary-homogeneous difference of the changes is $0.405$ with a 95\% shot-bootstrap interval $[-0.060,0.881]$. That interval assumes independent scans and excludes systematic uncertainty. These four signs support a repeatable redistribution of correlation between separation bands. They cannot discriminate reciprocal beat modulation from ordinary propagation after a quench. Extracting front trajectories, as in the original study, uses spatial information that $D$ compresses.
+
+\subsection{What a device would have to record}
+At linear order a programmed spring $C(t)$ and a reciprocal carrier with the same $C(t)$ give identical probe trajectories at every wavelength and initial condition: both solve the same linear initial-value problem. Additional probe wavelengths alone therefore cannot identify the direction of energy flow. The carrier measurement supplies the missing observable. In a physical implementation, calibrate the isolated endpoint forces and mass matrix, use ringdown to estimate dissipation, record drive work and loss power throughout the launch, and measure both Cartesian velocity channels. The measurable budget is
+\[
+ B(t)=E_c(t)+E_w(t)-E_c(0)-E_w(0)
+       -\int_0^t[P_{\mathrm{drive}}(s)-P_{\mathrm{loss}}(s)]\,ds .
+\]
+All terms must use the same energy convention. For the co-rotating budget, derive applied work and loss by transforming the measured forces and contracting with co-rotating velocities. A separately measured laboratory energy requires its own laboratory work balance. Interactions are counted once. Propagate calibration and sensor uncertainty jointly through the maximum of $|B|$ over the prespecified window. The device test requires a resolved nonzero exchange and consistency with $B=0$ within its independently calibrated uncertainty; a resolved excess falsifies the closed reciprocal model for that run. A synchronized external pump is an alternative explanation for a beat-only signal. The numerical 3\% fault threshold applies to the specified synthetic noise calibration. The cold-atom dataset has no simultaneous $X,\dot X,W,\dot W$ or calibrated work channels with which to perform this measurement.

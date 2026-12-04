@@ -1,0 +1,82 @@
+\section{A prospective test of the coupled beat and recoil}
+\label{sec:v3-emulator}
+
+A time-dependent spring can carry the beat of a hidden oscillator even when an external source supplies all of its energy. Two measurements distinguish that mechanism from reciprocal coupling. A probe at a new wavelength must carry the beat inferred from other launches. A finite reservoir must lose the energy that its probe gains. We tested both predictions against a numerical emulator that evolves the displacement and velocity of every site. All quantities in this section are dimensionless.
+
+\subsection{From the pair force to a calibrated network}
+
+Let $d=z_j-z_i$, $m=(z_i+z_j)/2$ and $C_m=c_0^2+\lambda |m|^2$. Differentiating $V_{ij}=|d|^2 C_m/(2a^2)$ with respect to the two Cartesian components of each endpoint gives
+\begin{equation}
+ F_i= C_m d/a^2-\lambda |d|^2m/(2a^2),\qquad
+ F_j=-C_m d/a^2-\lambda |d|^2m/(2a^2).
+\end{equation}
+The force difference measures $C_m$. The sum measures the recoil on the midpoint. Dropping this common term leaves the differential spring intact and opens the energy budget.
+
+The emulator integrates $\ddot z_i=-k z_i-i\Omega\dot z_i+\sum_jF_i$ on a periodic ring of 32 sites. This is an exact transverse-uniform subspace of the edition-2 square lattice. Each site has two real position quadratures. The solver evaluates both ends of every bond in the laboratory frame even for launches that subsequently obey reduced equations. The programmed values are $a=1.5812944$, $k=0.9$, $\Omega=1.55$, $c_0^2=\lambda=1$ and zero drag.
+
+Forty isolated-site preparations identify $k$, $\Omega$ and the coefficient of $-\dot z_i$ by linear regression. Another 48 isolated pairs measure edge forces after subtraction of the onsite terms. Independent normal errors of standard deviation $10^{-4}$ were added to each Cartesian acceleration or force component. The recovered site coefficients were $0.9000023$, $1.5499976$ and $-0.0000024$. The recovered $c_0^2$ was $0.9999656$. The force difference and sum independently gave $\lambda=1.0000098$ and $0.9999894$. All six estimates met the registered absolute tolerance $0.005$. The fitted drag is a signed measurement residual around the programmed zero.
+
+The \href{https://github.com/LoganVoss/Unification-Theory/commit/1120ece24b4a75841ffb65d48027f6cd5593e39a}{public protocol (1120ece)} fixed the launches, seeds, cutoffs and comparison before calibration. The \href{https://github.com/LoganVoss/Unification-Theory/commit/2576375db4e1a162d52d1eb37853528a5457e51c}{forecast record (2576375)} fixed both numerical forecast traces and the scoring code before the held-out trajectory was generated. The simulator and the analyst shared the governing potential and the noise specification. The prospective record establishes the order of prediction and observation in a reproducible numerical test.
+
+\subsection{A withheld wavelength and two symmetry controls}
+
+Define $U=e^{i\Omega t/2}z$ and $\nu^2=k+\Omega^2/4$. Launch the uniform carrier $U=Ae^{i\nu t}+Be^{-i\nu t}$, with $A=1.35$ and $B=0.55e^{0.38i}$. To train, perturb it twice with a finite co-rotating cosine of mode $m=4$, using the displacement--velocity pairs $0.015(1,0)$ and $0.015(0,1)$. The observable is the real cosine projection divided by the launch scale $0.015$. Each readout receives independent additive normal noise of standard deviation $0.01$ in these normalized units. Training spans eight carrier beats with 160 samples per beat. A Fourier mode has $\kappa_m=2\sin(\pi m/32)/a$.
+
+For a window $w$ with $w=w'=0$ at both ends and a sample trace $y$, double integration by parts gives the linear fit
+\begin{equation}
+ \kappa_m^2\int wyC\,dt=-\int (w''+\nu^2 w)y\,dt,\qquad
+ C=\theta_0+\theta_c\cos(2\nu t)+\theta_s\sin(2\nu t).
+\end{equation}
+Using the calibrated $\nu$, the two training channels gave $(\theta_0,\theta_c,\theta_s)=(3.12560,1.38814,0.55080)$, with design condition number $1.90$. A separate constant fit on exactly these observations gave $C=2.85046$. The forecasts propagate a single reduced oscillator for six beats at $m=9$ with a new initial condition $(0.8,-0.35)$. This changes $\kappa$ from $0.48401$ to $0.97769$. The held-out generator again evolves all 32 nonlinear sites.
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Registered observation & Acceptance criterion & Measured\\
+\midrule
+Harmonic forecast NRMSE & $<6\%$ & $1.524\%$\\
+Harmonic / constant NRMSE & $<0.60$ & $0.04255$\\
+Two-mode harmonic / mean & $>15\%$ & $47.780\%$\\
+Circular harmonic / mean & $<2\%$ & $0.135\%$\\
+Mirror maximum difference / base mean & $<2\%$ & $0.341\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+NRMSE divides the RMS prediction error by the RMS noisy held-out readout. The constant forecast scored $35.822\%$. Comparing the same harmonic forecast with noiseless node output gives $0.1908\%$. Tightening the laboratory solver tolerances one hundredfold changed the noiseless readout by $1.14\times10^{-8}$ of its RMS or less. The fit implies $\sqrt C=1.278$ to $2.149$ for the continuum characteristic speed of this medium. The held-out probe itself has finite wavelength and mass.
+
+For the circular control, $B=0$ and $|A|^2$ equals the original mean $|U|^2$. For the mirror control, every complex launch is conjugated and $\Omega$ changes sign. The endpoint law respects this symmetry. Independent readout noise and a new fit give the finite discrepancies in the table.
+
+An exploratory stress test allowed a constant spring to use the held-out readout itself. For every $C\in[0,8]$ the solution is $y_C=q_0\cos(ft)+(p_0/f)\sin(ft)$ with $f^2=\nu^2+\kappa_9^2 C$. A grid of spacing $0.001$ gave a minimum NRMSE of $19.692\%$ at $C=3.014$. Over the entire interval, $|\partial_C y_C|$ is bounded by
+\[
+ {\kappa_9^2\over2\nu}
+ \left[|q_0|t+|p_0|(t/\nu+1/\nu^2)\right].
+\]
+The reverse triangle inequality and the measured RMS give a Lipschitz bound of $10.038$ for NRMSE as a function of $C$. Subtracting the half-grid allowance certifies a minimum error above $19.19\%$ throughout this interval to the displayed precision. The registered decisions use the two frozen forecasts.
+
+\subsection{Reciprocal energy flow and a fault the test can detect}
+
+For the balanced stripe let $U_j=X+(-1)^jW$, $Q=4/a^2$, and let $r$ denote the fraction of the common midpoint force retained. The two sides of an edge have the same midpoint $X$ and opposite deviations $\pm W$. Averaging the site forces once uniformly and once with $(-1)^j$ gives
+\begin{align}
+ \ddot X&=-\nu^2 X-r\lambda QW^2 X, &
+ \ddot W&=-[\nu^2+Q(c_0^2+\lambda X^2)]W .
+\end{align}
+Assign the interaction energy to the stripe. For the co-rotating conserved energy at $r=1$ the components obey
+\begin{align}
+ E_c&=\tfrac12(\dot X^2+\nu^2X^2),&
+ E_w&=\tfrac12\big[\dot W^2+(\nu^2+Q C_X)W^2\big],\\
+ C_X&=c_0^2+\lambda X^2,&
+ \dot E_w&=P,\quad \dot E_c=-rP,\quad P=\lambda QX\dot X W^2 .
+\end{align}
+Thus $\Delta(E_c+E_w)=(1-r)\Delta E_w$ exactly for this stripe. Even complete removal of the common force preserves the probe-side work identity. Measuring the carrier turns this degeneracy into a falsification test.
+
+Use the edition-2 near-resonant launch $(X,\dot X,W,\dot W)=(2,0,0.01,0.0316552)$ and integrate both laws for 17 beats. In the intact network the maximum stripe gain reached $14.915145\%$ of the initial budget at 16.875 beats. The carrier lost $14.915150\%$ at that instant. The largest relative total-budget residual was $8.71\times10^{-7}$, below $0.01$, and the cumulative probe-work residual was $9.13\times10^{-6}$ or less, below $0.002$. The registered minimum gain was $5\%$. Energies use independently calibrated coefficients and sampled quadrature.
+
+Removing the midpoint force gave a peak budget excess of $38.0092\%$. Under the registered noisy readout, maximum total-energy drift above $3\%$ classified a force law as violating conservation. Independent Gaussian noise of standard deviation $0.001$ was added to each of $X,\dot X,W,\dot W$ at every sampled time, with 200 independent draws per force law. The rule rejected 200 of 200 deleted-force readouts and 0 of 200 intact readouts. Conditional two-sided exact $95\%$ binomial intervals are $[98.17\%,100\%]$ for deletion sensitivity and $[0,1.83\%]$ for the false-alarm probability. The repetitions vary readout noise on two deterministic trajectories; they quantify performance for the specified injected fault and noise law.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.98\linewidth]{research/v3/emulator/emulator.png}
+\caption{Full-node numerical observations and committed reduced forecasts. The upper panels show the withheld probe and the fitted scalar stiffness under the two symmetry controls. The lower panels show the signed carrier and stripe energy changes and the empirical distribution of maximum budget drift under noisy observation. Both axes in the lower-left panel use the single launch's time and energy scales.}
+\label{fig:v3-emulator}
+\end{figure}
+
+The held-out beat and the signed energy budget distinguish reciprocal modulation from the tested pumped medium. These observations give a practical target for a device with independently measured force calibration, drive power, dissipation and velocity readout. They establish internal predictive consistency of the coupled lattice. Direct evidence that a physical medium implements its common midpoint force requires those measurements.

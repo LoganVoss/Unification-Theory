@@ -1,0 +1,76 @@
+{
+  "source_doi": "10.5281/zenodo.7686404",
+  "bootstrap_replications": 10000,
+  "seed": 384350,
+  "profiles": 15538,
+  "frames": 59,
+  "scans": {
+    "9185": {
+      "condition": "Homogeneous",
+      "early_ms": 5,
+      "n0": 229,
+      "n1": 229,
+      "delta": 1.3009589349866275,
+      "bootstrap95": [
+        0.9988966619256241,
+        1.604199782253373
+      ],
+      "centered_delta": 1.2953789841543664,
+      "min_variant": 0.9270822256829725,
+      "max_variant": 1.4910009022877215,
+      "positive_variants": 27
+    },
+    "10419": {
+      "condition": "Inhomogeneous, sharp edges",
+      "early_ms": 5,
+      "n0": 306,
+      "n1": 306,
+      "delta": 1.7062510716991262,
+      "bootstrap95": [
+        1.351875855321185,
+        2.0790648243635257
+      ],
+      "centered_delta": 1.706327019404915,
+      "min_variant": 1.3964380720230765,
+      "max_variant": 1.9742424407073655,
+      "positive_variants": 27
+    },
+    "8935": {
+      "condition": "Inhomogeneous, smooth edges",
+      "early_ms": 6,
+      "n0": 184,
+      "n1": 184,
+      "delta": 0.8472726139674911,
+      "bootstrap95": [
+        0.5969557013344168,
+        1.0981439985304475
+      ],
+      "centered_delta": 0.8592373362840777,
+      "min_variant": 0.6177721062719189,
+      "max_variant": 0.9637581330246201,
+      "positive_variants": 27
+    },
+    "10455": {
+      "condition": "Homogeneous, supplementary",
+      "early_ms": 5,
+      "n0": 321,
+      "n1": 321,
+      "delta": 1.125891466042456,
+      "bootstrap95": [
+        0.8937713806734037,
+        1.361921706865957
+      ],
+      "centered_delta": 1.1273083661408536,
+      "min_variant": 0.8369252859827021,
+      "max_variant": 1.2402428166040693,
+      "positive_variants": 27
+    }
+  },
+  "sharp_minus_primary_homogeneous": {
+    "delta": 0.40529213671249864,
+    "bootstrap95": [
+      -0.05987466223469493,
+      0.8808937490590186
+    ]
+  }
+}

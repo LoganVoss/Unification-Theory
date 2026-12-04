@@ -1,0 +1,75 @@
+{
+  "H": 0.25,
+  "Lambda": 0.1875,
+  "packet_final_time": 1.1,
+  "domain_length": 6.283185307179586,
+  "packet_wavenumbers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "component_checks": {
+    "plus": {
+      "max_metricity": 4.440892098500626e-16,
+      "max_ricci_residual": 1.3165625507162628e-15,
+      "max_difference_from_predicted_residual": 1.3165625507162628e-15
+    },
+    "plus_acceleration_offset": {
+      "max_metricity": 4.440892098500626e-16,
+      "max_ricci_residual": 0.6657471517416058,
+      "max_difference_from_predicted_residual": 1.2490009027033011e-15
+    },
+    "cross": {
+      "max_metricity": 3.554447978966673e-16,
+      "max_ricci_residual": 1.2225062931717347e-15,
+      "max_difference_from_predicted_residual": 1.2225062931717347e-15
+    },
+    "cross_acceleration_offset": {
+      "max_metricity": 3.554447978966673e-16,
+      "max_ricci_residual": 0.571795440901854,
+      "max_difference_from_predicted_residual": 8.95090418262362e-16
+    }
+  },
+  "refinement": [
+    {
+      "n": 32,
+      "h": 0.19634954084936207,
+      "relative_rms_continuum_error": 1.993661625243915,
+      "max_error_against_exact_lattice_modes": 4.440892098500626e-13
+    },
+    {
+      "n": 64,
+      "h": 0.09817477042468103,
+      "relative_rms_continuum_error": 0.6074201877901286,
+      "max_error_against_exact_lattice_modes": 9.519052213136092e-13,
+      "order": 1.7146538058966854
+    },
+    {
+      "n": 128,
+      "h": 0.04908738521234052,
+      "relative_rms_continuum_error": 0.1589741633419162,
+      "max_error_against_exact_lattice_modes": 1.04549702228951e-12,
+      "order": 1.9339025415440776
+    },
+    {
+      "n": 256,
+      "h": 0.02454369260617026,
+      "relative_rms_continuum_error": 0.039944788285478,
+      "max_error_against_exact_lattice_modes": 1.042277375518097e-12,
+      "order": 1.9927131282949093
+    },
+    {
+      "n": 512,
+      "h": 0.01227184630308513,
+      "relative_rms_continuum_error": 0.009994401149134519,
+      "max_error_against_exact_lattice_modes": 1.0332845690186332e-12,
+      "order": 1.9988152523922256
+    }
+  ]
+}

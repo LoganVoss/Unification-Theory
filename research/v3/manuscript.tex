@@ -1,0 +1,67 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.85in,right=.85in,top=.80in,bottom=.82in,headheight=15pt,headsep=15pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\definecolor{ink}{HTML}{172D38}\definecolor{ocean}{HTML}{005E70}\definecolor{muted}{HTML}{45626C}
+\hypersetup{colorlinks=true,urlcolor=ocean,linkcolor=ocean,pdftitle={Unification Theory III: From carrier beats to four-dimensional geometry},pdfauthor={Logan Voss}}
+\pagestyle{fancy}\fancyhf{}\lhead{\sffamily\footnotesize\color{muted}Unification Theory III}\rhead{\sffamily\footnotesize\color{muted}Logan Voss}
+\lfoot{\sffamily\footnotesize\color{muted}THEORETICAL AND COMPUTATIONAL PHYSICS}\rfoot{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt plus .6pt}\setlength{\emergencystretch}{2em}\raggedbottom
+\setlength{\abovedisplayskip}{8pt plus 2pt}\setlength{\belowdisplayskip}{8pt plus 2pt}
+\color{ink}\numberwithin{equation}{section}\setcounter{tocdepth}{1}
+\newcommand{\repo}[2]{\href{https://github.com/LoganVoss/Unification-Theory/blob/main/#1}{#2}}
+\begin{document}\thispagestyle{empty}\pdfbookmark[0]{Unification Theory III}{cover}
+{\sffamily\small\bfseries\color{ocean}THEORETICAL AND COMPUTATIONAL PHYSICS\hfill THIRD EDITION}\par
+\vspace{5pt}{\color{ocean}\hrule}\vspace{15pt}
+{\fontsize{38}{41}\selectfont\bfseries Unification Theory III\par}\vspace{5pt}
+{\LARGE From carrier beats to four-dimensional geometry\par}\vspace{9pt}
+{\large\sffamily Logan Voss}\hfill{\small\sffamily 3 December 2026}\par
+\vspace{12pt}
+\includegraphics[width=\linewidth,height=1.85in,keepaspectratio,trim=0 310 0 310,clip]{figures/header.jpg}\par
+{\scriptsize\sffamily\color{muted}Cover artwork by Logan Voss.}\par
+\vspace{5pt}{\large\bfseries Abstract}\par
+Can two counter-rotating oscillations produce the geometry through which other matter moves? A prepared cubic branch of a dynamical link network yields a four-dimensional Lorentzian wave metric with a second-order finite-time convergence bound. Its beat has negative null curvature of known magnitude. That observation excludes a positive-coupling Einstein interpretation with null-energy-respecting matter for this branch. A separately specified affine link action yields nonlinear Einstein--scalar equations on smooth Lorentzian branches, with an explicit leading correction, an exact anisotropically expanding semidiscrete family and two propagating tensor polarizations. In that action a massive two-quadrature carrier produces provable curvature oscillations and provides a phase clock. Coupling a vertex scalar to an independent gauge sector gives a quantitative criterion for matching their cones. Two internal clocks test the resulting comoving proper time.
+\par A public forecast, fixed before generating held-out observations, predicts a new wavelength of a 32-site emulator with 1.52\% normalized error. The constant-stiffness prediction gives 35.82\%. The carrier supplies the energy gained by the probe. Removing its recoil produces a 38.01\% budget excess. Published plate--beam measurements resolve stiffness modulation in both directions. Reanalysis of 15,538 cold-atom phase profiles finds a robust correlation shift in both homogeneous and inhomogeneous preparations. The direct test of the coupled beat and energy transfer remains a numerical result.
+\vfill
+{\small\sffamily\href{https://github.com/LoganVoss/Unification-Theory}{Research repository}
+\hfill\repo{research/archive/Unification-Theory-v1.pdf}{First edition}\enspace /\enspace\repo{research/archive/Unification-Theory-v2.pdf}{Second edition}}\par
+\clearpage
+\section*{Which equations belong to which network}
+\pdfbookmark[1]{Which equations belong to which network}{scope}
+The first edition starts with a counter-rotating orbit and a spring whose stiffness samples the midpoint amplitude. The second varies that spring energy with respect to both endpoints. The variation gives reciprocal forces and a scalar propagation metric. It also gives a window-dependent suppression of an interference signal at three held-out amplitudes. A plane-wave solution of the four-dimensional Einstein--scalar equations in the first edition used an independently chosen spacetime ansatz. The present derivation starts from different microscopic variables for each question. Their relationship matters when a result is interpreted as evidence for gravity.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}>{\raggedright\arraybackslash}p{.34\linewidth}>{\raggedright\arraybackslash}p{.39\linewidth}@{}}
+\toprule
+System & Assumptions supplied & Result and scope\\\midrule
+Carrier and link weights & Active cubic graph family, positive bonds, external Hamiltonian time & Four-dimensional wave tensor and controlled wave convergence. The isotropic beat violates the null-convergence requirement of Einstein matter satisfying the null energy condition.\\
+Affine transport links & Four chart directions, torsion-free transport, determinant law, regular Lorentzian branch & Metric and nonlinear Einstein source recovered by variation. A finite-mesh correction bound holds on smooth branches.\\
+Independent scalar and gauge matter & Independent canonical fields, finite constitutive locking energy, fixed-energy clock construction & Uniform speed-splitting bound and two internal time readings. The bound can fail at zero locking.\\
+Physical observations & Four published gas scans and two mechanical response curves & Front contrast survives window changes. Both mechanical modes stiffen when the other is driven. Neither experiment closes the carrier energy budget.\\
+Registered ring emulator & Laboratory-frame endpoint equations, calibrated force readouts, frozen forecasts and noise specification & Prospectively withheld wavelength, mirror and circular controls, and an energy-transfer fault test.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\tableofcontents
+\clearpage\input{research/v3/geometry/chapter.tex}
+\clearpage\input{research/v3/geometry/original_event.tex}
+\clearpage\input{research/v3/affine/chapter.tex}
+\clearpage\input{research/v3/covariant/chapter.tex}
+\clearpage\input{research/v3/matter/chapter.tex}
+\clearpage\input{research/v3/emulator/chapter.tex}
+\clearpage\input{research/v3/hardware/chapter.tex}
+\input{research/v3/experiment/chapter.tex}
+\clearpage\section{Conclusions and experimental reach}
+The scalar beat explains how a probe's spring can change and how the carrier pays for that change. It also supplies a quantitative counterexample to extending that mechanism to Einstein gravity with positive null stress. The lower bound in Eq.~\eqref{eq:xobstruct} is independent of lattice refinement. Any proposal to recover Einstein gravity from this same beat must derive a different metric response, an explicit source with the required null contraction, or a regime that excludes the counterexample.
+
+The determinant action supplies a concrete existence result for a different network. Its metric and stress tensor have independent variational definitions, and its anisotropic expanding solution survives spatial discretization exactly. Two independent linearized tensor polarizations propagate on its de Sitter branch. A self-gravitating, two-quadrature massive carrier can source an oscillating scalar curvature even while its null curvature stays nonnegative. Moving from this construction to a microscopic theory of the original oscillator requires a derivation of the affine law and a common coefficient map. The oscillator data do not fix either. General inhomogeneous solutions of the affine lattice also require a stability and refinement argument beyond the smooth-branch estimate.
+
+The independent matter fields distinguish a speed shared by symmetry of one oscillator from a speed shared by a scalar and a gauge field. The locking energy explains when the latter equality is forced, and the unwrapped rotor and flux phases turn that statement into a comparison at the same events. A device could violate the predicted speed-split bound while passing a single probe's wave-equation test. The fully covariant phase-clock construction additionally specifies the timelike paths and amplitude-error budget on which a matter phase measures proper time.
+
+The strongest direct test in this edition is joint. The withheld probe tracks the changing spring, and the carrier loses the energy the probe gains. The registered deleted-recoil experiment shows how the second measurement can fail even when the probe's own work identity holds. A physical test needs the carrier trajectory, probe trajectory, isolated forces, and environmental work on the same launches. Until such data exist, all three levels of evidence retain distinct interpretations. Wave geometry follows from the prepared network. Einstein dynamics follows from the added affine law. The laboratory comparisons test selected observables.
+
+\subsection*{Sources, attribution and reproducibility}
+The \repo{research/archive/README.md}{edition archive} preserves the two earlier PDFs and links to their source snapshots. The \repo{EVIDENCE.md}{evidence index} maps each result to code and numerical records. The \repo{REPRODUCE.md}{reproduction instructions} include the PDF build and independent checks. The accessible Voss Research Verification Space and its linked-file index supplied the earlier oscillator provenance; the reviewed material contained no calibrated physical endpoint and carrier time series for this test. The \href{https://chatgpt.com/space/page_55398e42b3c48191b4e35c325fbb3e64}{source research page} may require account access. Original cold-atom data are credited to M. Tajik, P. Schüttelkopf, F. Cataldini, J. Sabino, F. Møller, S.-C. Ji and J. Schmiedmayer under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The new figure, summaries and uncertainty analysis adapt their data. OpenAI Codex assisted with mathematical development, implementation, numerical checks, figure preparation and drafting.
+\end{document}

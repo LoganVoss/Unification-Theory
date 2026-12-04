@@ -1,0 +1,107 @@
+\section{An affine link law with a nonlinear Einstein limit}
+\label{sec:affine}
+Can link variables carry the tensor degrees of freedom missing from a scalar stiffness? A constructive answer starts with a different microscopic action. Each site holds a real carrier $\phi$. Each of four coordinate directions carries a real matrix $\Gamma^\alpha{}_{\mu\beta}$, with the lower-index symmetry $\Gamma^\alpha{}_{\mu\beta}=\Gamma^\alpha{}_{\beta\mu}$. It specifies infinitesimal transport along that link. Coordinate labels and mesh connectivity are supplied. Link lengths, a metric, a tetrad, and a wave profile are absent from the action. The choice of a determinant of affine curvature is the gravitational input. Its continuum origin is the Eddington--Kijowski construction and its scalar extensions. \href{https://arxiv.org/abs/gr-qc/0406088}{Kijowski and Werpachowski}, \href{https://arxiv.org/abs/1705.05822}{Azri and Demir}.
+
+\subsection{Exact identities at finite spacing}
+On a Cartesian patch put $D_i f(x)=[f(x+h e_i)-f(x-h e_i)]/(2h)$. Use compactly supported variations away from the boundary, or periodic summation by parts. Parentheses symmetrize with weight one. Define
+\begin{align}
+ R^h_{\mu\nu}&=D_\rho\Gamma^\rho{}_{\mu\nu}
+ -D_{(\nu}\Gamma^\rho{}_{\mu)\rho}+Q_{\mu\nu}(\Gamma),\notag\\
+ Q_{\mu\nu}(\Gamma)&=\Gamma^\rho{}_{\rho\lambda}\Gamma^\lambda{}_{\mu\nu}
+ -\Gamma^\rho{}_{\lambda(\nu}\Gamma^\lambda{}_{\mu)\rho},\qquad
+ K=R^h-\kappa(D\phi)(D\phi)^T,\\
+ S_h&=\frac{h^4}{\kappa\Lambda}\sum_x\sqrt{|\det K|},
+ \qquad \kappa>0,\quad\Lambda>0. \label{eq:affact}
+\end{align}
+Restrict to a branch where $K$ has inertia $(-,+,+,+)$ and stays nondegenerate. This signature restriction is a condition on link configurations. Inertia cannot change continuously on that branch. Other signatures are possible in the unrestricted action. Multiplying the curvature derivative of the site Lagrangian density by $2\kappa$ gives the inverse metric density with its normalization,
+\[
+ P=\frac{\sqrt{|\det K|}}{\Lambda}K^{-1},\qquad
+ q=\sqrt{|\det P|},\qquad g=qP^{-1}=K/\Lambda,\qquad P=\sqrt{-g}\,g^{-1}.
+\]
+Here and below $\sqrt{-g}$ means $\sqrt{-\det g}$. Four dimensions enter the determinant identity. This recovers the full symmetric tensor from transport and carrier differences.
+
+Write $\nabla^h_iP^{mn}=D_iP^{mn}+\Gamma^m{}_{ir}P^{rn}+\Gamma^n{}_{ir}P^{mr}-\Gamma^r{}_{ir}P^{mn}$, the last term accounting for weight one. Summation by parts and free variation of the symmetric connection and the carrier give, exactly,
+\[
+ -\nabla^h_iP^{mn}+\delta_i^{(m}\nabla^h_rP^{n)r}=0,
+ \qquad D_m(P^{mn}D_n\phi)=0.
+\]
+Contract $i=m$. The factor $(4-1)/2$ forces $\nabla^h_r P^{nr}=0$, hence $\nabla^h_iP^{mn}=0$. These are algebraic equations for all forty connection components given the site density and its forty first differences. Their unique solution can be written $\Gamma=B(P)DP$. To evaluate $B(P)U$, convert each input matrix $U_i$ into a metric derivative
+\[
+ V_i=q\left[\tfrac12\operatorname{tr}(P^{-1}U_i)P^{-1}-P^{-1}U_iP^{-1}\right],
+ \quad (B(P)U)^r{}_{mn}=\tfrac12g^{rl}[(V_m)_{nl}+(V_n)_{ml}-(V_l)_{mn}].
+\]
+This is the inverse of the frozen-coefficient metricity system. It uses the differential of the algebraic map $P\mapsto g$, so it requires no product rule for finite differences. With ordinary derivatives it is the Levi-Civita connection. The continuum stress recovered by varying the scalar term is $T_{mn}=v_m v_n-\tfrac12g_{mn}g^{ab}v_av_b$, $v=d\phi$. Equivalently it follows from the algebraic density action in Section~\ref{sec:joint} at zero gauge field.
+
+\subsection{A smooth-branch theorem with a componentwise error bound}
+Suppose stationary lattices have interpolants $P,\phi$ agreeing with their site values on a stencil neighbourhood. Assume $P$ is uniformly invertible there, with bounded values and derivatives through order four, and $\phi$ through order three. Norms below are largest absolute chart components on the neighbourhood. Use induced max norms for linear maps. Set $M_j(f)=\max_{|\alpha|=j}\|\partial^\alpha f\|_\infty$, $\Gamma=B(P)\partial P$, and
+\begin{align*}
+ b&=\|B(P)\|,\quad b_1=\max_i\|\partial_i B(P)\|,\quad
+ e_0=b M_3(P)/6,\quad e_1=[b_1 M_3(P)+b M_4(P)]/6,\\
+ u&=M_1(\phi),\qquad s=M_3(\phi)/6.
+\end{align*}
+At every interior site the trace-reversed Einstein residual obeys
+\begin{align}
+ \|R[g]-\Lambda g-\kappa vv^T\|_\infty
+ &\le h^2\big\{8[e_1+M_3(\Gamma)/6]
+ +32[2\|\Gamma\|_\infty+h^2e_0]e_0
+ +\kappa(2u+h^2s)s\big\}.\label{eq:affbound}
+\end{align}
+For the ordinary residual $G+\Lambda g-\kappa T$, multiply the right hand side by at most $1+8\|g\|_\infty\|g^{-1}\|_\infty$. Uniform regularity gives a vanishing residual as $h\to0$. If a subsequence converges in $C^2$ for $g$ and $C^1$ for $\phi$, its limit satisfies the nonlinear Einstein equation. Uniform smoothness and nondegeneracy on compact patches allow such subsequences by compactness. The scalar difference equation gives the covariant wave equation in the same limit, by summation by parts against a smooth test function.
+
+\emph{Proof.} Extend $\widehat\Gamma=B(P)DP$ throughout the stencil neighbourhood. Taylor's theorem gives $\|\widehat\Gamma-\Gamma\|\le h^2 e_0$. Differentiating this extension bounds its first derivative error by $h^2e_1$. In the two contracted derivative terms of $R^h$, each component contains at most eight contributions, and $\|D_i\Gamma-\partial_i\Gamma\|\le h^2 M_3(\Gamma)/6$. The two quadratic contractions contain at most 32 products, each with difference bounded by $h^2(2\|\Gamma\|+h^2e_0)e_0$. The scalar gradient differs by at most $h^2s$. Substitution in the exact equality $R^h-\kappa D\phi(D\phi)^T=\Lambda g$ proves (\ref{eq:affbound}). Trace reversal gives the stated final factor. These bounds use fixed-chart component norms. At finite spacing the coordinate stencil breaks general covariance.
+
+The first correction is explicit. Put $A=B(P)(\partial_i^3P/6)_i$, $w_i=\partial_i^3\phi/6$, and define
+\begin{align*}
+ L_{mn}={}&\partial_r A^r{}_{mn}-\partial_{(n}A^r{}_{m)r}
+ +\tfrac16[\partial_r^3\Gamma^r{}_{mn}-\partial_{(n}^{\,3}\Gamma^r{}_{m)r}]
+ +(Q'(\Gamma)A)_{mn},\\
+ E^{\rm tr}_{mn}={}&R_{mn}[g]-\Lambda g_{mn}-\kappa v_m v_n
+ =h^2\left[\kappa(v_m w_n+w_m v_n)-L_{mn}\right]+O(h^4).
+\end{align*}
+Here $Q'(\Gamma)A$ replaces each of the two factors in each product of $Q$ in turn by $A$ and adds the results. Cubes denote repeated differentiation along a single lattice axis before summation. The displayed expansion holds, for example, for uniformly $C^6$ density and $C^5$ carrier with bounded inverse. Trace reversal yields the leading correction to $G+\Lambda g-\kappa T$. It contains fourth derivatives of the metric and depends on the mesh axes.
+
+\subsection{An exact nonempty branch and a refinement test}
+For continuous time and lattice space replace $D_0$ by $\partial_t$ and $h^4\sum$ by $\int dt\,h^3\sum$. Every spatially homogeneous solution of the continuum affine equations in that chart solves the full semidiscrete variations at every spacing: the spatial derivative of every homogeneous coefficient vanishes under both operators. In particular, with $s_0=\sqrt{3\Lambda}$,
+\begin{align*}
+ ds^2&=-dt^2+\sum_{i=1}^3 a_i(t)^2(dx^i)^2,\quad
+ a_i=\sinh(s_0t)^{1/3}\tanh(s_0t/2)^{p_i},\\
+ \phi&=d\log\tanh(s_0t/2),\qquad \sum_i p_i=0,\qquad
+ \sum_i p_i^2+\kappa d^2=2/3,\quad t>0 .
+\end{align*}
+Indeed $H_i=\dot a_i/a_i=s_0\coth(s_0t)/3+s_0p_i/\sinh(s_0t)$. Substitution in $R_{00}=-\sum_i(\dot H_i+H_i^2)$ and $R_{ii}/a_i^2=\dot H_i+H_i\sum_jH_j$ gives the sourced equations, while $(\prod a_i)\dot\phi$ is constant. The finite-spacing stationary configuration consists of these connection coefficients and site carriers; the determinant recovers the metric above. Direction-dependent expansion and nonzero scalar stress survive arbitrarily fine refinement.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.96\linewidth]{research/v3/affine/affine.png}
+\caption{An anisotropic Einstein--scalar solution and a check of the affine difference operator. The left panel uses proper time in the homogeneous chart. The right applies the four-direction stencil in a spatially varying sheared chart. Subtraction on two grids cancels the predicted quadratic term.}\end{figure}
+The independent test sets $(\Lambda,\kappa)=(0.42,1.3)$, $(p_1,p_2,p_3)=(0.21,-0.08,-0.13)$ and replaces $x^1$ by $\xi^1+0.27\sin(\xi^2+0.37t)$. This introduces time--space and space--space cross-terms. At nine fixed events the maximum manufactured equation residual falls from $1.576\times10^{-2}$ at $h=0.1$ to $5.994\times10^{-5}$ at $h=0.00625$. The last order is 2.0004. Richardson cancellation gives $2.47\times10^{-8}$ on the last pair. Direct variation of the actual determinant sum at a randomly perturbed Lorentzian configuration on $3^4$ sites agrees with the derived directional derivative to $2.7\times10^{-6}$ on a slope of magnitude 197. These checks test the equations and truncation order. Existence, stability, and convergence for general inhomogeneous initial data remain open. Centered stencils also admit short-wave alternating modes. The proof excludes such modes by its regularity hypothesis. No term in the second-edition oscillator action fixes the determinant action, $\kappa$, or $\Lambda$.
+
+\input{research/v3/spin/chapter.tex}
+
+\subsection{A common affine construction for matter and a clock}
+\label{sec:joint}
+A joint construction makes the status of universal coupling precise. Introduce a real Abelian gauge potential $a_\mu$ on coordinate links and site scalars $\phi_A$ with $u^A=D\phi_A$. Set $F_{mn}=D_m a_n-D_n a_m$ and use the algebraic site density
+\begin{align}
+ \mathcal H(P)={}&\frac{1}{2\kappa}P^{mn}\left(R^h_{mn}-\kappa\sum_Au^A_m u^A_n\right)
+ -(\Lambda/\kappa+V)q
+ -\frac{P^{mr}P^{ns}F_{mn}F_{rs}}{4e^2 q},\quad q=\sqrt{|\det P|}. \label{eq:joint}
+\end{align}
+Eliminate $P$ at each site by stationarity. At $F=0$ the inverse exists explicitly, $g=(R^h-\kappa\sum_Au^A(u^A)^T)/(\Lambda+\kappa V)$. At $V=0$ substitution returns (\ref{eq:affact}) for one scalar. The derivative of $qP^{-1}$ maps $U$ to $q[\operatorname{tr}(P^{-1}U)P^{-1}/2-P^{-1}UP^{-1}]$. Its kernel is zero, by taking the trace in four dimensions. Thus the implicit function theorem supplies a metric-free, locally defined link action for sufficiently small $F$ when $\Lambda+\kappa V\ne0$ and the zero-field branch is regular. Stationarity of the eliminated action has exactly the same field variations there. The engineered scalar and Maxwell actions share the same algebraic density, with Maxwell stress and scalar stress both appearing on variation. This common constitutive choice has physical content.
+
+For a frozen continuum metric, the scalar symbol is $g^{mn}k_m k_n$. Maxwell's equation on physical transverse amplitudes has the same quadratic characteristic after quotienting out gauge, $a\mapsto a+D\chi$. The Maxwell field has a Gauss constraint and two transverse polarizations, and can be independently initialized from the site matter. On the frozen lattice both derivative symbols replace $k_i$ by $\widetilde k_i=\sin(hk_i)/h$. The massless physical symbols coincide exactly on the long-wave branch, up to their nonzero scalar factors. Each quadratic form differs from the continuum one by at most $h^2\|g^{-1}\|_2 |k|_2^4/3$, since $\|\widetilde k-k\|_2\le h^2|k|_2^3/6$. This is a frozen-symbol result; mass-dependent packet speeds and spatial gradients of coefficients affect finite-wave measurements.
+
+A massive scalar provides a phase clock in this same continuum theory. Use two real scalars with $V=m^2(\phi_1^2+\phi_2^2)/2$, $m>0$, and write $\phi_1+i\phi_2=A e^{i\theta}$. In units $c=\hbar=1$, the real Klein--Gordon equation gives
+\[
+ -g^{ab}\partial_a\theta\partial_b\theta=m^2-\Box_g A/A.
+\]
+Follow a future-directed phase-gradient worldline where $A>0$, with $u^a=\nabla^a\theta/\sqrt{m^2-\Box_g A/A}$, choosing phase orientation accordingly. The clock reading is $-\Delta\theta/m$, with cycles counted continuously. If $|\Box_g A|/(m^2 A)\le\eta<1$ along the segment, then
+\[
+ \left|\frac{-\Delta\theta}{m\,\Delta\tau_g}-1\right|
+ \le \frac{\eta}{1+\sqrt{1-\eta}} .
+\]
+This bound follows by integrating $-d\theta/(m\,d\tau_g)=\sqrt{1-\Box_g A/(m^2A)}$. It requires no laboratory-time calibration beyond the rest-frequency unit $m$. It applies along the stated congruence, away from nodes, and includes the effect of amplitude variation. The shared metric in (\ref{eq:joint}) enters by action design. Section~\ref{sec:v3-matter} asks how a finite coupling can force two initially different speeds toward one another.
+
+An exact test field makes the size of this clock error tangible. Take the isotropic vacuum de Sitter branch $a=e^{Ht}$, $H^2=\Lambda/3$, and a homogeneous test clock of negligible stress. For $m>3H/2$,
+\[
+ \phi_1+i\phi_2=e^{-3Ht/2}\exp[-it\sqrt{m^2-9H^2/4}] .
+\]
+Substitution into $\ddot\phi+3H\dot\phi+m^2\phi=0$ gives $\Box A/A=9H^2/4$. Comoving proper time is $t$, and the phase clock saturates the bound above with $\eta=9H^2/(4m^2)$. Its reading lags proper time by $13.40\%$ at $m=3H$ and by $0.1251\%$ at $m=30H$. This analytic example distinguishes a clock calibration error caused by expansion from a split between the scalar and electromagnetic light cones.

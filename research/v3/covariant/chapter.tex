@@ -1,0 +1,53 @@
+\subsection{A self-gravitating beat with a relational clock}
+\label{sec:covariantbeat}
+The joint action in Eq.~\eqref{eq:joint} also has an exact spatially homogeneous branch with a massive complex carrier $\Phi=X+iY$, potential $m^2|\Phi|^2/2$ and a quiet Maxwell field. Use a spatially flat expanding chart, $a(0)=1$, and denote comoving proper-time derivatives by dots. The continuous-time, spatially discrete field equations hold at every spacing because their background spatial differences vanish:
+\begin{align*}
+ \ddot\Phi+3H\dot\Phi+m^2\Phi&=0, &
+ 3H^2&=\Lambda+\kappa\rho, &
+ \dot H&=-\kappa|\dot\Phi|^2/2,\\
+ \rho&=(|\dot\Phi|^2+m^2|\Phi|^2)/2, &
+ R&=4\Lambda+\kappa(2m^2|\Phi|^2-|\dot\Phi|^2),&
+ R_{\ell\ell}&=\kappa|\dot\Phi|^2 .
+\end{align*}
+Here $H=\dot a/a$ and $\ell$ is normalized by the comoving observer. The initial value of $H$ is the positive Friedmann root. The scalar obeys $\dot\rho=-3H|\dot\Phi|^2$. Its energy gravitates and the expansion feeds back on its motion.
+
+Writing $\Phi=r e^{i\theta}$ gives the conserved comoving charge $J=a^3r^2\dot\theta$. For $J\ne0$, the phase is monotone, and proper time can be reconstructed from a counted phase and a relative-volume readout:
+\begin{equation}
+ \tau_2-\tau_1=\int_{\theta_1}^{\theta_2}\frac{a^3r^2}{J}\,d\theta .
+ \label{eq:covariantclock}
+\end{equation}
+A cell of initial physical volume $V_*$ has charge $Q=V_*J$ and later volume $V=V_*a^3$, so the observable integrand is $Vr^2/Q$. This requires a charge calibration in that same cell. An independent, weak transverse Maxwell wave evolves with conformal time $d\eta=d\tau/a$ and frequency $|\tilde k|$ in that coordinate. Comoving emitters and receivers measure $1+z=a_r/a_e$. The probe limit keeps homogeneous isotropy. The charge, phase, volume and redshift relations are internal to the covariant model.
+
+\textbf{Matched launches.} Let $H_0=\sqrt{\Lambda/3}$, $d=3H_0/2$, $\omega=\sqrt{m^2-d^2}>0$, $A=90/49$, $b=-67/490$, and $B=b(\omega+i d)/m$. Set the exact initial field and velocity to those of the reference signal
+\[
+ \Phi_0(\tau)=\epsilon e^{-d\tau}
+       [A e^{i\omega\tau}+B e^{-i\omega\tau}].
+\]
+The circular seed uses $A_c=\sqrt{S}$, $B_c=0$, with $S=A^2+b^2$. Both have the same cycle mean of $|e^{d\tau}\Phi_0|^2$ and the same actual launch energy $\rho_*=m^2\epsilon^2S$. The small phase offset in $B$ enforces the energy match. Their launch intensity difference is $\Delta r^2=2\epsilon^2 A b\omega/m$ (pair minus circular). The field equations give exactly
+\[
+ \Delta H(0)=0,\qquad \Delta R(0)=3\kappa m^2\Delta r^2,\qquad
+ \Delta R_{\ell\ell}(0)=-\kappa m^2\Delta r^2 .
+\]
+A third launch conjugates both $\Phi$ and $\dot\Phi$. Uniqueness of the initial-value problem gives identical $a,R,R_{\ell\ell}$ at all later times and opposite $J$. The phase labels describe preparation relative to the de Sitter linear modes. Finite carrier energy then changes the evolving mode mixture.
+
+\clearpage
+\subsection{Curvature oscillations and the redshift discriminator}
+
+The weak-carrier curvature $R_0$ is obtained by inserting $\Phi_0$ into the exact algebraic expression for $R$. For the pair it is
+\[
+ R_0-4\Lambda=\kappa\epsilon^2 e^{-2d\tau}
+ \big[m^2 S+2Abm\{3\omega\cos(2\omega\tau)+d\sin(2\omega\tau)\}\big].
+\]
+The circular seed has only the first term. For both preparations there is a finite-time bound
+\begin{equation}
+ |R(\tau)-R_0(\tau)|\le 4\kappa^2\rho_*^2\tau/H_0 .
+ \label{eq:covariantbound}
+\end{equation}
+Indeed $H-H_0=\kappa\rho/[3(H+H_0)]\le\kappa\rho_*/(6H_0)$. The difference $\Phi-\Phi_0$ is a damped oscillator forced by $-3(H-H_0)\dot\Phi$, with zero initial displacement and velocity. Its energy norm $\|(m\delta\Phi,\delta\dot\Phi)\|_2$ is bounded by $\kappa\rho_*\sqrt{2\rho_*}\,\tau/(2H_0)$. Both underlying energy norms are at most $\sqrt{2\rho_*}$. Applying the quadratic curvature formula proves (\ref{eq:covariantbound}). This controls the leading curvature beat to fourth order in launch amplitude on fixed time intervals.
+
+For $H_0=0.1$, $\kappa=1$, $\omega=49/40$ and $\epsilon=0.005$, the bound proves alternating increases and decreases at seven successive half-beat events, $\tau_j=j\pi/(2\omega)$ for $j=0,\ldots,6$. Outward-rounded interval evaluation leaves at least $3.98\times10^{-6}$ between each pair of adjacent uncertainty intervals. Thus even the exact nonlinear solution must have interior curvature turning points. The expansion remains monotone and $R_{\ell\ell}\ge0$ throughout. The original link metric's negative null contraction at a beat minimum rules out identifying its cyclic scale factor with this metric.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.9\linewidth]{research/v3/covariant/carrier_curvature.png}
+\caption{Einstein--scalar evolution and Maxwell readout. At the larger amplitude $\epsilon=0.04$, the numerical launch contrasts are $\Delta R=-0.00364502$ and $\Delta R_{\ell\ell}=+0.00121501$, in agreement with the exact formulas. The integrated Ricci traces have six and zero sampled turns, respectively, over three seed beats. Redshifts for emission at launch and reception after one beat are $0.32206015$ and $0.32213507$. Conjugation preserves both histories. The Friedmann constraint residual is below $4.4\times10^{-15}$. Trapezoidal phase and volume readout reconstructs comoving proper time to $3.93\times10^{-6}$ over the pair run, with quadratic sampling convergence. These predictions describe the engineered Einstein branch. The emulator and condensate datasets in this edition supply no direct measurements of these redshifts. \href{https://github.com/LoganVoss/Unification-Theory/tree/main/research/v3/covariant}{Full trajectories, interval bounds and controls}.}
+\end{figure}

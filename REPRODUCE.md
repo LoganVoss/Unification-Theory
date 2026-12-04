@@ -1,5 +1,31 @@
 # Reproduce the research
 
+## Third edition
+
+Use Python 3.12 and the pinned [requirements](requirements.txt). From the repository root:
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python research/v3/verify.py
+```
+
+The verifier rebuilds the carrier graph, square-array event, affine grid, tensor packet, self-gravitating massive carrier, two matter sectors, clocks, calibrated emulator, and both physical-data comparisons in a temporary directory. It checks the protected earlier PDFs and forecast hashes, every published numerical record, and the regenerated figure inventory. Cross-platform numerical comparisons use the earlier release's tolerance of `3e-8 + 2e-6 * abs(reference)`. The forecast used by each regenerated scoring record must match its own hash and agree numerically with the registered predictions. The original distributed forecast must pass its exact SHA-256 check.
+
+The release check regenerated **33 numerical files, 13,907 tabular rows and eight figures**. It repeated the marker extraction from the publisher PDF and reconstructed the cold-atom results from the checksum-verified MATLAB files. The earlier release checks also regenerated 20 numerical records and nine figures for edition 1, and 21 numerical files and ten figures for edition 2.
+
+The default run downloads four public phase-profile files from Zenodo and uses the bundled mechanical marker coordinates. Pass `--raw-dir PATH` to reuse or retain the Zenodo files. To repeat the plotted-marker extraction as well, install PyMuPDF and supply `--resonator-pdf PATH` for the [checksum-pinned publisher PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC5013651.1/PMC5013651.1.pdf). The [mechanical study notes](research/v3/hardware/README.md) give extraction details and attribution. The [prospective emulator record](research/v3/emulator/registration.json) identifies the two public commits preceding the held-out observation. Running the individual simulation scripts overwrites their outputs in the working copy. The top-level third-edition verifier uses disposable directories.
+
+Build the PDF with Tectonic from the repository root:
+
+```sh
+mkdir -p build
+SOURCE_DATE_EPOCH=1796342400 tectonic -X compile -Z search-path=. research/v3/manuscript.tex --outdir build
+```
+
+The output is `build/manuscript.pdf`. The [distributed paper](Unification-Theory.pdf) and the [edition archive](research/archive/README.md) identify the publication copies.
+
 ## Second edition
 
 Run from the repository root. The pinned environment uses Python 3.12.
@@ -22,7 +48,7 @@ cd research/dynamics
 tectonic manuscript.tex
 ```
 
-This writes `manuscript.pdf`. The distributed copy is the [root PDF](Unification-Theory.pdf). Figure data, derivations and implementations are linked from the [evidence index](EVIDENCE.md). Download and open the [interactive measurement figure](https://github.com/LoganVoss/Unification-Theory/raw/refs/heads/main/research/dynamics/visualizations/bond-probe.html) in a browser to compare finite-amplitude traces and theoretical offsets offline.
+This writes `manuscript.pdf`. The distributed copy is the [archived second edition](research/archive/Unification-Theory-v2.pdf). Figure data, derivations and implementations are linked from the [evidence index](EVIDENCE.md). Download and open the [interactive measurement figure](https://github.com/LoganVoss/Unification-Theory/raw/refs/heads/main/research/dynamics/visualizations/bond-probe.html) in a browser to compare finite-amplitude traces and theoretical offsets offline.
 
 ## First edition
 
