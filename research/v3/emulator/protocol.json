@@ -1,0 +1,40 @@
+{
+  "id": "UT3-Z-ring-1",
+  "scope": "Prospective numerical benchmark of a specified conservative edge law. No new physical measurements. A 32-site periodic row is the transversely uniform sector of the square array.",
+  "simulation": {
+    "sites": 32, "spacing": 1.5812944, "onsite_k": 0.9, "signed_omega": 1.55,
+    "baseline_c2": 1.0, "lambda": 1.0, "lab_drag": 0.0,
+    "unit_system": "Dimensionless unit mass; beat period pi/sqrt(k+omega^2/4). Lab ODE with gyroscopic term and pair forces. Use RK4 or high accuracy adaptive integration; numerical tolerance is not a fit parameter.",
+    "readout_samples_per_beat": 160,
+    "pair_law": "V=|d|^2(c2+lambda*|m|^2)/(2a^2), m=(zi+zj)/2, d=zj-zi; recoil-deletion removes only the common force -lambda*|d|^2*m/(2a^2) on both ends."
+  },
+  "calibration": {
+    "site": "Use at least 16 isolated-site (position,velocity) independent launches; regress two acceleration quadratures on -z, -i*v, -v for k, omega, gamma.",
+    "edge": "Use at least 24 independent pair midpoints and differences. With onsite term subtracted in the isolated pair, estimate c2, lambda from force difference and independently estimate lambda from the endpoint sum.",
+    "noise": "PCG64 seed 3174701, independent normal acceleration or subtracted force errors with standard deviation 0.0001 per Cartesian component; the ideal digital generator has no dissipation.",
+    "gate": "absolute errors of the three site parameters <0.005, c2 and both lambda estimates <0.005 against programmed values; joint report also gives discrepancy of the two lambda estimates."
+  },
+  "wavelength": {
+    "carrier_corotating": "A exp(i nu t)+B exp(-i nu t), A=1.35, B=0.55 exp(0.38 i).",
+    "probe": "Add epsilon cos(2 pi m j /N) in the co-rotating frame, with epsilon=0.015 times the listed dimensionless position and velocity amplitudes. Read the real co-rotating Fourier cosine projection normalized by epsilon.",
+    "train_mode": 4, "train_initial_q_p": [[1.0,0.0],[0.0,1.0]], "train_beats": 8,
+    "holdout_mode": 9, "holdout_initial_q_p": [0.8,-0.35], "holdout_beats": 6,
+    "training_model": "C=theta0+thetac*cos(2 nu t)+thetas*sin(2 nu t). Also fit a constant comparator. Use calibrated nu, exact lattice kappa, weak-form least squares, polynomial window (1-u^2)^3, radius 56 samples, stride 30 samples, Simpson quadrature. Initial probes are known from launch.",
+    "measurement_noise": "Independent additive normal noise sigma=0.01 on each normalized mode sample, equal across runs. Readout seeds: base training 3174702, held-out 3174703, circular 3174704, mirror 3174705 (PCG64).",
+    "workflow": "Freeze both forecast traces and their SHA-256 before generating or reading the held-out node trajectory. Retain both forecasts for all results.",
+    "metrics": "NRMSE against noisy held-out samples uses RMS(observations) denominator; report constant comparator and noiseless cross-check separately.",
+    "gates_all": ["harmonic NRMSE <0.06","harmonic NRMSE <0.60 * constant NRMSE","base fitted harmonic amplitude / fitted mean >0.15"]
+  },
+  "controls": {
+    "circular": "B=0 and A=sqrt(1.35^2+0.55^2). Refit both training launches. Gate harmonic amplitude / fitted mean <0.02.",
+    "mirror": "Conjugate all complex lab-frame initial data and reverse Omega, including both probe launches. Refit with the reversed co-rotation. Gate maximum absolute difference of the two fitted harmonic curves divided by base fitted mean <0.02 over the training record."
+  },
+  "exchange": {
+    "initial_corot_X_p_W_p": [2.0,0.0,0.01,0.0316552],
+    "beats": 17, "mode": 16, "Q": "4/a^2",
+    "signal": "Assign interaction energy to W; time-dependent Ec=(pX^2+nu^2 X^2)/2, Ew=(pW^2+(nu^2+Q(c2+lambda X^2))W^2)/2. Normalize by E0=Ec(0)+Ew(0) from the same record. Use calibrated nu,c2 and lambda from force difference.",
+    "positive_gates": ["max(Ew-Ew(0))/E0 >0.05","max absolute total-energy drift/E0 <0.01","maximum |Ew(t)-Ew(0)-integral(lambda Q X pX W^2 dt)|/E0 <0.002, trapezoid sampled at 160 points/beat"],
+    "sensitivity": "Delete only the endpoint midpoint recoil. With exactly the same launch, classify as violating conservation if maximum absolute total-energy drift / E0 >0.03. For each arm use 200 independent readout-error replicates, PCG64 3174706 (intact) and 3174707 (deleted); add independent Gaussian sigma=0.001 to each projected X,pX,W,pW at each sample. Gate: >=95% of deletion replicates classified as violating and <=5% of intact replicates classified as violating. This estimates operating characteristics only for this injected fault and noise distribution."
+  },
+  "reporting": "Attribute archived stripe launch/spacing to edition 2. Thresholds express numerical benchmark tolerances and are all conjunctive. Report all failures, with no post-score refitting, criterion changes or switch of seed. Calibration and model share the specified physics; this is a test across implementations and observables. Any hardware thresholds require independent metrology."
+}
