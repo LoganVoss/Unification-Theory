@@ -22,7 +22,7 @@ These are exact local solutions for arbitrary smooth profiles. Each source prepa
 The spatial operator in parentheses maps $z^2$ to $-2$ and $z^4$ to $4z^2$. The scalar curvature is $R=-12/L^2$. The verification constructs the connection, all sixteen Einstein components, Maxwell divergences and scalar equation directly from the fields.
 
 \paragraph{A regular affine branch.}
-The earlier scalar determinant construction used $\Lambda>0$. Here the auxiliary-metric formulation admits local elimination of the metric at negative $\Lambda$. At fixed scalar gradient and two-form $F$, its trace-reversed algebraic equation is
+The \repo{research/archive/Unification-Theory-v3.pdf}{archived scalar determinant construction} used $\Lambda>0$. Here the auxiliary-metric formulation admits local elimination of the metric at negative $\Lambda$. At fixed scalar gradient and two-form $F$, its trace-reversed algebraic equation is
 \[
  R_{ab}=\Lambda g_{ab}+\kappa\phi_a\phi_b+
  \frac{\kappa}{e^2}\left(F_{ac}g^{cd}F_{bd}-\tfrac14 F^2g_{ab}\right).
@@ -51,7 +51,13 @@ $|\delta S|\le(d_1+d_2)\epsilon/(d_2-d_1)$. Both bounds are attained by opposite
 At a third depth $d_3$ between the first two, put $v=(d_3-d_1)/(d_2-d_1)$. A valid run with bounded errors must satisfy $|y_3-(1-v)y_1-vy_2|\le2\epsilon$. Exceeding this threshold rejects the linear dependence on squared depth together with the declared calibration and error model.
 
 \paragraph{What a signed reference resolves.}
-Two passive readings omit the polarization and sign of $h$. At one fixed depth apply independently identified coherent Maxwell increments $\mathbf p\mapsto\mathbf p\pm r_j$. The difference of the two $y$ values is $4d\,r_j^T\mathbf p$. A spanning reference matrix $R$ recovers $\mathbf p$ with error at most $\|R^\dagger\|_2\|\delta y^+-\delta y^-\|_2/(4d)$. Every electromagnetic preparation gives identical data for $h$ and $-h$. A scalar derivative reference $h\mapsto h\pm s$, $s\ne0$, gives $y^+-y^-=4sh$, resolving the sign and amplitude even with a common offset. A baseline then estimates the offset. The additive constant in $\phi$ remains invisible. Several equally normalized hidden scalars retain an orthogonal-rotation ambiguity under passive and electromagnetic-only observations. The signed preparations are physically labeled, separate exact solutions.
+Two passive readings omit the polarization and sign of $h$. At fixed depth $d$, anchor the null tangent normalization, source frame, and reference gains. A known scalar increment $c$ and Maxwell increment $r$ define
+\[
+ \LV_a^{[c,r]}(s)(h,\mathbf p)=(h+sc,\mathbf p+sr),\qquad
+ y_d(\LV_a^{[c,r]}(1)z)-y_d(\LV_a^{[c,r]}(-1)z)
+    =4ch+4d\,r^T\mathbf p ,\quad z=(h,\mathbf p).
+\]
+Each setting specifies the exact metric through Eq.~\eqref{eq:unified-ads}. Setting $c=0$ and varying the Maxwell reference across $r_j$ isolates its two components. A spanning reference matrix $R$ recovers $\mathbf p$ with error at most $\|R^\dagger\|_2\|\delta y^+-\delta y^-\|_2/(4d)$. Every electromagnetic preparation gives identical data for $h$ and $-h$. A scalar derivative reference $h\mapsto h\pm s$, $s\ne0$, gives $y^+-y^-=4sh$, resolving the sign and amplitude even with a common offset. A baseline then estimates the offset. The additive constant in $\phi$ remains invisible. Several equally normalized hidden scalars retain an orthogonal-rotation ambiguity under passive and electromagnetic-only observations. The signed preparations are physically labeled, separate exact solutions.
 
 At $d_1=0.36,d_2=1.96,d_3=1$ and $\epsilon=0.002$, the largest errors in $S,P$ across 521 synthetic events were 0.002799 and 0.002408, within 0.0029 and 0.0025. The largest third-depth residual was 0.003560. Adding the distortion $0.04d^2$ to every readout gave a smallest absolute residual of 0.02109, exceeding 0.004 at every event. We prepared $h=0.6\,dC_{\rm harm}/du$ from the archived harmonic beat $C_{\rm harm}=1+|A e^{i(9/20)u}+B e^{-2iu}|^2$. This prescribes null-boundary data. A physical conversion of carrier motion into scalar flux would require a transducer model.
 

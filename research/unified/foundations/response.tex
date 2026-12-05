@@ -41,13 +41,18 @@ The odd term with constant coefficient is exact. Flat space consequently solves 
 A term $R_g^2$ also has vanishing first variation on flat space. The selection therefore has power only within the stated action class. It furnishes an independent check on the Einstein term obtained from cell currents. It uses a different set of physical inputs.
 
 \subsection{Reading polarization and retaining a wave phase}
-For a null Maxwell plane wave use $ds^2=-2du\,dv+d\mathbf x^2+\mathbf x^TK(u)\mathbf x\,du^2$ and $F=du\wedge \mathbf E\cdot d\mathbf x$. Einstein--Maxwell equations require $Q=R_{uu}=-\mathrm{tr}\,K=\kappa|\mathbf E|^2/e^2$. Traceless gravitational data are freely specifiable. Polarizations on an entire circle give the same $Q$. Repeat the preparation with phase-calibrated fields $\mathbf E\pm r_j$. The differences give
+For a null Maxwell plane wave use $ds^2=-2du\,dv+d\mathbf x^2+\mathbf x^TK(u)\mathbf x\,du^2$ and $F=du\wedge \mathbf E\cdot d\mathbf x$. Einstein--Maxwell equations require $Q=R_{uu}=-\mathrm{tr}\,K=\kappa|\mathbf E|^2/e^2$. Traceless gravitational data are freely specifiable. Polarizations on an entire circle give the same $Q$. Fix the transverse frame, coupling, and free traceless tidal data as anchor $a$. A calibrated reference $r_j$ generates a reversible family of source preparations $\LV_a^{[r_j]}(s)$: the field becomes $\mathbf E+s r_j$, with the metric trace adjusted by the field equation. Taking its two opposite settings gives
 \[
- Q_{+j}-Q_{-j}=4\kappa\,r_j^T\mathbf E/e^2 .
+ Q(\LV_a^{[r_j]}(1)\mathbf E)-Q(\LV_a^{[r_j]}(-1)\mathbf E)
+     =4\kappa\,r_j^T\mathbf E/e^2 .
 \]
 Two independent reference directions recover the signed field. The contrast is a comparison of different exact source geometries. Identifying the matter as electromagnetic still requires control over what the reference apparatus prepares. Two independent scalar gradients can have the same null stress.
 
-The transverse ray equation is $x''=Kx$. The symplectic transfer $S$ propagates $(x,x')$. When a point-source Jacobi matrix $B$ is invertible, $K=B''B^{-1}$. A full calibrated position--direction bundle instead gives $S'S^{-1}$ through conjugate points. The quadratic test-wave Hamiltonian lifts that ray flow continuously to the metaplectic group once the initial phase and its Weyl-ordered homogeneous quadratic Hamiltonian have been set. A scalar Hamiltonian offset adds an independent dynamical phase to an interferometer. The comparison below fixes that offset in both arms. For constant $K=-\Omega^2\operatorname{diag}(1,m^2)$, $m\in\{1,2\}$, the two oscillators return every ray to its initial state after $2\pi/\Omega$. The phase on $|n_1,n_2\rangle$ is $e^{-2\pi i[n_1+mn_2+(1+m)/2]}$. Thus the ray map is $\LV^{\rm ray}_a(T)=I$ in both cases, while the anchored wave operator is $\LV^{\rm wave}_a(T)=(-1)^{1+m}I$. An interferometer comparing a reference path reads that sign. Intensity on a single output arm loses it. \href{https://arxiv.org/abs/1502.03658}{Harte (2015)} and \href{https://doi.org/10.1103/PhysRevA.23.2533}{Bacry and Cadilhac (1981)}.
+The transverse ray equation is $x''=Kx$. The symplectic transfer $S$ propagates $(x,x')$. When a point-source Jacobi matrix $B$ is invertible, $K=B''B^{-1}$. A full calibrated position--direction bundle instead gives $S'S^{-1}$ through conjugate points. The quadratic test-wave Hamiltonian lifts that ray flow continuously to the metaplectic group once the initial phase and its Weyl-ordered homogeneous quadratic Hamiltonian have been set. A scalar Hamiltonian offset adds an independent dynamical phase to an interferometer. The comparison below fixes that offset in both arms. For constant $K=-\Omega^2\operatorname{diag}(1,m^2)$, $m\in\{1,2\}$, the two oscillators return every ray to its initial state after $2\pi/\Omega$. The phase on $|n_1,n_2\rangle$ is $e^{-2\pi i[n_1+mn_2+(1+m)/2]}$. Writing $T=2\pi/\Omega$ and fixing the input frame, phase and energy zero in $a$, the two operations give
+\[
+ \LV^{\rm ray}_a(T)(x,x')=(x,x'),\qquad
+ \LV^{\rm wave}_a(T)\psi=(-1)^{1+m}\psi .
+\] An interferometer comparing a reference path reads that sign. Intensity on a single output arm loses it. \href{https://arxiv.org/abs/1502.03658}{Harte (2015)} and \href{https://doi.org/10.1103/PhysRevA.23.2533}{Bacry and Cadilhac (1981)}.
 \begin{figure}[htbp]\centering\includegraphics[width=.97\linewidth]{research/unified/foundations/observations.png}
 \caption{Exact model predictions. A passive curvature trace is constant while a null electromagnetic field rotates. Two signed reference differences resolve its direction (left). In the quadratic test-wave problem two paths end at the same classical transfer matrix and have different ground-state interference signs (right).}\end{figure}
 
@@ -71,7 +76,13 @@ For the difference $f$ between two actions, the inverse gives $f_I=0$ and $f-Jf_
 This theorem uses an open family of calibrated preparations. A finite collection of samples leaves infinitely many possible smooth actions. Numerically, 400 synthetic product backgrounds in a polynomial model recover $L_I=-0.25+0.14I+0.025J$ to roundoff. Twenty-four independently integrated Gaussian overlaps and the two optical endpoints are recorded alongside the action checks.
 
 \subsection{A quantum-state analogue}
-On the two-boson code $\{|20\rangle,|02\rangle\}$ write the populations as $p,1-p$ and the lower off-diagonal element as $\zeta/2$. For a one-body readout $Z=d\Gamma(F)$ every mean omits $\zeta$. In $Z^2$ the intermediate state $|11\rangle$ contributes $\langle20|Z^2|02\rangle=2F_{ab}^2$. Four calibrated phase preparations give $V_\theta=V_{\rm base}+2B^2\Re(e^{i\theta}\zeta)$ for real $B=F_{ab}\ne0$ and a common baseline. Choose the two mean channels so that $(F_y-F_x)_{aa}=\alpha$, $(F_y-F_x)_{bb}=-\alpha$, $\alpha\ne0$, after subtracting known offsets. Their means give $\mu_y-\mu_x=2\alpha(2p-1)$. Thus
+On the two-boson code $\{|20\rangle,|02\rangle\}$ write the populations as $p,1-p$ and the lower off-diagonal element as $\zeta/2$. For a one-body readout $Z=d\Gamma(F)$ every mean omits $\zeta$. In $Z^2$ the intermediate state $|11\rangle$ contributes $\langle20|Z^2|02\rangle=2F_{ab}^2$. On this code let $U_\theta=\exp(i\theta|02\rangle\langle02|)$ and anchor the phase origin and detector calibration at $a$. Then
+\[
+ \LV^{\rm phase}_a(\theta)\rho=U_\theta\rho U_\theta^\dagger,\qquad
+ \operatorname{Var}_{\LV^{\rm phase}_a(\theta)\rho}(Z)
+ =V_{\rm base}+2B^2\Re(e^{i\theta}\zeta)\equiv V_\theta ,
+\]
+for real $B=F_{ab}\ne0$ and a common baseline. Four settings of this same reversible control separate the two quadratures. Choose the two mean channels so that $(F_y-F_x)_{aa}=\alpha$, $(F_y-F_x)_{bb}=-\alpha$, $\alpha\ne0$, after subtracting known offsets. Their means give $\mu_y-\mu_x=2\alpha(2p-1)$. Thus
 \[
  2p-1=\frac{\mu_y-\mu_x}{2\alpha},\quad
  \Re\zeta=\frac{V_0-V_\pi}{4B^2},\quad

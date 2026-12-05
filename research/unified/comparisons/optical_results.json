@@ -1,0 +1,513 @@
+{
+  "doi": "10.1038/s41566-018-0136-1",
+  "pdf_sha256": "d25e435242f5cee1876f953ec0dfc91b6a4f8e1d747375769e4986437de3fb08",
+  "kerr_per_W_km": 1.3,
+  "pump_W": 0.45,
+  "injected_side_pair_W": 0.1272,
+  "tests": {
+    "phase_0": {
+      "windows": 14,
+      "sign_agreement_counts": [
+        11,
+        12
+      ],
+      "predicted_current_NRMSE": [
+        0.6602490799936219,
+        0.7024664829566201
+      ],
+      "opposite_sign_NRMSE": [
+        1.469946388296,
+        1.3604247072499303
+      ],
+      "single_angle_NRMSE": [
+        0.7289611206751421,
+        0.7701741505301852
+      ],
+      "fitted_multiplier_diagnostic": [
+        1.4453634129221617,
+        1.9715846540635054
+      ],
+      "measured_pump_side_flux_correlation": 0.9032444236800639,
+      "nrmse_measured_pair_imbalance": 0.598837919713504,
+      "sensitivity": {
+        "chroma20_width0.4": {
+          "windows": 17,
+          "sign_agreement_counts": [
+            15,
+            15
+          ],
+          "predicted_current_NRMSE": [
+            0.6543932422708231,
+            0.6864968378251661
+          ],
+          "opposite_sign_NRMSE": [
+            1.4613570027835152,
+            1.363592264813557
+          ],
+          "single_angle_NRMSE": [
+            0.7284997391047642,
+            0.7617933833860385
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.5141446485207086,
+            2.098981602420492
+          ],
+          "measured_pump_side_flux_correlation": 0.9041065635804556,
+          "nrmse_measured_pair_imbalance": 0.5886684623537154
+        },
+        "chroma20_width0.5": {
+          "windows": 14,
+          "sign_agreement_counts": [
+            11,
+            12
+          ],
+          "predicted_current_NRMSE": [
+            0.6603013503414839,
+            0.7029572187138414
+          ],
+          "opposite_sign_NRMSE": [
+            1.4708073087472988,
+            1.3600665516488493
+          ],
+          "single_angle_NRMSE": [
+            0.7288490193962094,
+            0.7705166956841422
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.4411454477416115,
+            1.9707973444032396
+          ],
+          "measured_pump_side_flux_correlation": 0.9027918352994201,
+          "nrmse_measured_pair_imbalance": 0.6022633152565622
+        },
+        "chroma20_width0.7": {
+          "windows": 10,
+          "sign_agreement_counts": [
+            8,
+            9
+          ],
+          "predicted_current_NRMSE": [
+            0.6649630533746728,
+            0.6981082006476261
+          ],
+          "opposite_sign_NRMSE": [
+            1.4776792180873422,
+            1.367533674724307
+          ],
+          "single_angle_NRMSE": [
+            0.7295432943498126,
+            0.7723005945603898
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.3915033990994785,
+            1.9339581776319963
+          ],
+          "measured_pump_side_flux_correlation": 0.9162157329537197,
+          "nrmse_measured_pair_imbalance": 0.5744927076144614
+        },
+        "chroma30_width0.4": {
+          "windows": 17,
+          "sign_agreement_counts": [
+            15,
+            15
+          ],
+          "predicted_current_NRMSE": [
+            0.6529661745333184,
+            0.6868826144321183
+          ],
+          "opposite_sign_NRMSE": [
+            1.4620200339518024,
+            1.3634693705863645
+          ],
+          "single_angle_NRMSE": [
+            0.7276093703004909,
+            0.7619449657760036
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.5173228139660861,
+            2.096439401845605
+          ],
+          "measured_pump_side_flux_correlation": 0.9060820544993984,
+          "nrmse_measured_pair_imbalance": 0.5840976402001347
+        },
+        "chroma30_width0.5": {
+          "windows": 14,
+          "sign_agreement_counts": [
+            11,
+            12
+          ],
+          "predicted_current_NRMSE": [
+            0.6602490799936219,
+            0.7024664829566201
+          ],
+          "opposite_sign_NRMSE": [
+            1.469946388296,
+            1.3604247072499303
+          ],
+          "single_angle_NRMSE": [
+            0.7289611206751421,
+            0.7701741505301852
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.4453634129221617,
+            1.9715846540635054
+          ],
+          "measured_pump_side_flux_correlation": 0.9032444236800639,
+          "nrmse_measured_pair_imbalance": 0.598837919713504
+        },
+        "chroma30_width0.7": {
+          "windows": 10,
+          "sign_agreement_counts": [
+            8,
+            9
+          ],
+          "predicted_current_NRMSE": [
+            0.6642773840936615,
+            0.6973521633633556
+          ],
+          "opposite_sign_NRMSE": [
+            1.4775959133887906,
+            1.3680350842154712
+          ],
+          "single_angle_NRMSE": [
+            0.7290672823211699,
+            0.7717921341721445
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.3946151077541404,
+            1.935637793261778
+          ],
+          "measured_pump_side_flux_correlation": 0.9182883359878711,
+          "nrmse_measured_pair_imbalance": 0.5683441679176134
+        },
+        "chroma45_width0.4": {
+          "windows": 17,
+          "sign_agreement_counts": [
+            15,
+            15
+          ],
+          "predicted_current_NRMSE": [
+            0.6537602327625326,
+            0.6871735530276017
+          ],
+          "opposite_sign_NRMSE": [
+            1.4614162461503488,
+            1.3633283460260035
+          ],
+          "single_angle_NRMSE": [
+            0.7280397134982486,
+            0.7623220187621693
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.516794533351094,
+            2.095157742972752
+          ],
+          "measured_pump_side_flux_correlation": 0.9038569820941517,
+          "nrmse_measured_pair_imbalance": 0.5884892554075035
+        },
+        "chroma45_width0.5": {
+          "windows": 14,
+          "sign_agreement_counts": [
+            11,
+            12
+          ],
+          "predicted_current_NRMSE": [
+            0.6604680042454377,
+            0.7021963053783111
+          ],
+          "opposite_sign_NRMSE": [
+            1.4695976115254614,
+            1.3607333292129091
+          ],
+          "single_angle_NRMSE": [
+            0.7292287854396898,
+            0.7701027992338723
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.4460459574423963,
+            1.970720468220518
+          ],
+          "measured_pump_side_flux_correlation": 0.9027161753195204,
+          "nrmse_measured_pair_imbalance": 0.5989041591353348
+        },
+        "chroma45_width0.7": {
+          "windows": 10,
+          "sign_agreement_counts": [
+            8,
+            9
+          ],
+          "predicted_current_NRMSE": [
+            0.6657355906402129,
+            0.6978835005104279
+          ],
+          "opposite_sign_NRMSE": [
+            1.4757991238039159,
+            1.367199248923642
+          ],
+          "single_angle_NRMSE": [
+            0.7300761583648927,
+            0.772354365607454
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.3963423022079673,
+            1.9397821343934614
+          ],
+          "measured_pump_side_flux_correlation": 0.9164894523803165,
+          "nrmse_measured_pair_imbalance": 0.5720631454591034
+        }
+      }
+    },
+    "phase_pi2": {
+      "windows": 14,
+      "sign_agreement_counts": [
+        13,
+        13
+      ],
+      "predicted_current_NRMSE": [
+        0.6263721440137807,
+        0.7449827822721715
+      ],
+      "opposite_sign_NRMSE": [
+        1.4188643241414305,
+        1.269875002207548
+      ],
+      "single_angle_NRMSE": [
+        1.4550168228203164,
+        1.2747571997887224
+      ],
+      "fitted_multiplier_diagnostic": [
+        1.9984732800456007,
+        3.1554224617651716
+      ],
+      "measured_pump_side_flux_correlation": 0.9749757050459527,
+      "nrmse_measured_pair_imbalance": 0.6223179407138706,
+      "sensitivity": {
+        "chroma20_width0.4": {
+          "windows": 17,
+          "sign_agreement_counts": [
+            14,
+            15
+          ],
+          "predicted_current_NRMSE": [
+            0.6102267818541559,
+            0.7432005097624512
+          ],
+          "opposite_sign_NRMSE": [
+            1.4365660859384755,
+            1.2722583065098598
+          ],
+          "single_angle_NRMSE": [
+            1.4915118068528943,
+            1.2805840893495815
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.9391766512020792,
+            3.118034532510164
+          ],
+          "measured_pump_side_flux_correlation": 0.9695297150352082,
+          "nrmse_measured_pair_imbalance": 0.6700119422603582
+        },
+        "chroma20_width0.5": {
+          "windows": 14,
+          "sign_agreement_counts": [
+            13,
+            13
+          ],
+          "predicted_current_NRMSE": [
+            0.6253842161667196,
+            0.7440991081069347
+          ],
+          "opposite_sign_NRMSE": [
+            1.4199296136026238,
+            1.2707337909748524
+          ],
+          "single_angle_NRMSE": [
+            1.4556179269334868,
+            1.2752864438294782
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.994933272872764,
+            3.1495827447829488
+          ],
+          "measured_pump_side_flux_correlation": 0.9744188833258872,
+          "nrmse_measured_pair_imbalance": 0.6230883919985598
+        },
+        "chroma20_width0.7": {
+          "windows": 10,
+          "sign_agreement_counts": [
+            10,
+            10
+          ],
+          "predicted_current_NRMSE": [
+            0.6158180803943546,
+            0.7408250922098111
+          ],
+          "opposite_sign_NRMSE": [
+            1.4258193181290704,
+            1.2726758823029705
+          ],
+          "single_angle_NRMSE": [
+            1.4951235751545302,
+            1.2916156170096114
+          ],
+          "fitted_multiplier_diagnostic": [
+            2.006014512406079,
+            3.177206698090003
+          ],
+          "measured_pump_side_flux_correlation": 0.9762011081166017,
+          "nrmse_measured_pair_imbalance": 0.6271106145978219
+        },
+        "chroma30_width0.4": {
+          "windows": 17,
+          "sign_agreement_counts": [
+            14,
+            15
+          ],
+          "predicted_current_NRMSE": [
+            0.6110551963578178,
+            0.7440460654054376
+          ],
+          "opposite_sign_NRMSE": [
+            1.4355764508641602,
+            1.2713709999837757
+          ],
+          "single_angle_NRMSE": [
+            1.4909092688621244,
+            1.280202382894178
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.9429137294765852,
+            3.1260291213028193
+          ],
+          "measured_pump_side_flux_correlation": 0.9691769106551467,
+          "nrmse_measured_pair_imbalance": 0.6720653843540895
+        },
+        "chroma30_width0.5": {
+          "windows": 14,
+          "sign_agreement_counts": [
+            13,
+            13
+          ],
+          "predicted_current_NRMSE": [
+            0.6263721440137807,
+            0.7449827822721715
+          ],
+          "opposite_sign_NRMSE": [
+            1.4188643241414305,
+            1.269875002207548
+          ],
+          "single_angle_NRMSE": [
+            1.4550168228203164,
+            1.2747571997887224
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.9984732800456007,
+            3.1554224617651716
+          ],
+          "measured_pump_side_flux_correlation": 0.9749757050459527,
+          "nrmse_measured_pair_imbalance": 0.6223179407138706
+        },
+        "chroma30_width0.7": {
+          "windows": 10,
+          "sign_agreement_counts": [
+            10,
+            10
+          ],
+          "predicted_current_NRMSE": [
+            0.6163555778759123,
+            0.7419106677614502
+          ],
+          "opposite_sign_NRMSE": [
+            1.4250109802823496,
+            1.2715816160693834
+          ],
+          "single_angle_NRMSE": [
+            1.4945270958643018,
+            1.290897006168244
+          ],
+          "fitted_multiplier_diagnostic": [
+            2.0104251809350195,
+            3.186377148571059
+          ],
+          "measured_pump_side_flux_correlation": 0.9766612240237971,
+          "nrmse_measured_pair_imbalance": 0.6281965560651692
+        },
+        "chroma45_width0.4": {
+          "windows": 17,
+          "sign_agreement_counts": [
+            14,
+            15
+          ],
+          "predicted_current_NRMSE": [
+            0.614078846958653,
+            0.7450965698455714
+          ],
+          "opposite_sign_NRMSE": [
+            1.4322563090626714,
+            1.2702330207628165
+          ],
+          "single_angle_NRMSE": [
+            1.4910595846416383,
+            1.2814899025824968
+          ],
+          "fitted_multiplier_diagnostic": [
+            1.9538587152585187,
+            3.1374298860766676
+          ],
+          "measured_pump_side_flux_correlation": 0.9693216597275954,
+          "nrmse_measured_pair_imbalance": 0.6675955578855206
+        },
+        "chroma45_width0.5": {
+          "windows": 14,
+          "sign_agreement_counts": [
+            13,
+            13
+          ],
+          "predicted_current_NRMSE": [
+            0.6274111889790537,
+            0.7460485328125729
+          ],
+          "opposite_sign_NRMSE": [
+            1.417445982950774,
+            1.2686283618655683
+          ],
+          "single_angle_NRMSE": [
+            1.456977259696427,
+            1.2753547851440366
+          ],
+          "fitted_multiplier_diagnostic": [
+            2.005358339520523,
+            3.1710522208842127
+          ],
+          "measured_pump_side_flux_correlation": 0.9749711329125375,
+          "nrmse_measured_pair_imbalance": 0.6242521382980188
+        },
+        "chroma45_width0.7": {
+          "windows": 10,
+          "sign_agreement_counts": [
+            10,
+            10
+          ],
+          "predicted_current_NRMSE": [
+            0.6188163788577016,
+            0.7436119052530509
+          ],
+          "opposite_sign_NRMSE": [
+            1.4224423529436063,
+            1.2700477755594193
+          ],
+          "single_angle_NRMSE": [
+            1.4950843103334115,
+            1.2911106795688165
+          ],
+          "fitted_multiplier_diagnostic": [
+            2.0188353551760128,
+            3.19334429644172
+          ],
+          "measured_pump_side_flux_correlation": 0.9762450216759506,
+          "nrmse_measured_pair_imbalance": 0.6275571013400248
+        }
+      }
+    }
+  }
+}

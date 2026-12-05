@@ -2,6 +2,8 @@
 \label{sec:anchors}
 Consider a camera that records only the probe of a mechanical system. A spring whose stiffness is set by a second oscillator and a spring driven by a recording of that oscillator can produce exactly the same film. The distinction is physical. In the first system the carrier must supply the work delivered to the probe. In the second, an external drive can pay the bill. A similar ambiguity occurs in spacetime. The curvature of a null electromagnetic wave can register its intensity while leaving its polarization undetermined. Both are questions about the states that produce the same observation.
 
+Read $\LV_a(s)$ by asking three questions. Which states can change, what does the reference $a$ hold fixed, and what operation does $s$ specify? An energy anchor lets us advance an isolated oscillator; a calibrated phase reference lets us compare two preparations. Writing the detector separately makes it possible to ask whether the recorded values themselves obey an evolution law. Section~\ref{sec:return} uses the discrete version for successive measured crossings. To copy the manuscript mark, use the single private-use character U+E000 in \repo{research/unified/notation/LV.txt}{\texttt{LV.txt}} with the bundled LV Manuscript font. Its two-character fallback is \BeginAccSupp{method=hex,unicode,ActualText=2112D835DCB1}$\mathcal{L}\mathcal{V}$\EndAccSupp{} (U+2112 and U+1D4B1). % Fallback text: ℒ𝒱
+
 \begin{definition}[Anchored evolution]
 Let $A:\mathcal X\to\mathcal B$ specify a retained reference and let $\mathcal X_a=A^{-1}(a)$. The calligraphic operator $\LV_a(s)$ denotes a specified reversible evolution on $\mathcal X_a$, with identity at $s=0$ and $\LV_a(s+t)=\LV_a(s)\LV_a(t)$. Its inverse is $\LV_a(-s)$. For a single discrete step $U_a$, the compact chalkboard notation $\LV_a^{\,n}(x)=U_a^n(x)$ means $n$ iterates on the anchored state $x$. The declaration gives the state, anchor, generator and observations. For a driven system, use a two-time propagator $\LV_a(t_2,t_1)$ and retain the drive history needed for composition.
 \end{definition}
@@ -16,9 +18,25 @@ For a record $D:\mathcal X_a\to\mathcal Y$ and target $T$, there exists a functi
 \begin{proof}
 Necessity follows by evaluation on two states having the same record. For sufficiency define $f(y)$ using any preimage. A largest fiber needs a distinct label per member. Enumerating each fiber reuses the same labels and attains the bound. The conjugation identity follows by applying $D$ to both sides of $X_s=\LV_a(s)X_0$ and using its inverse on the image.
 \end{proof}
+For a detector that discards part of the state, apply the theorem to $T_s=D\circ\LV_a(s)$. At each specified $s$ there is an induced map $F_s$ on detector records exactly when
+\begin{equation}
+ D(x)=D(x')\ \Longrightarrow\ D(\LV_a(s)x)=D(\LV_a(s)x'),\qquad
+ F_s(Dx)=D(\LV_a(s)x).
+ \label{eq:detector-descends}
+\end{equation}
+If this holds for all real $s$, composition gives $F_{s+t}=F_sF_t$ and $F_s^{-1}=F_{-s}$ on the image. The full state may still be inaccessible.
+
+For example, use the ideal two-cart Hamiltonian with $M_X=0.32$, $M_W=0.20$ kg, $k_X=16$, $k_W=10$ N/m and $g=12000$ N/m$^3$ in $V=gX^2W^2/2$. Anchor the total energy at $E=0.012$ J. Both states with $W=0.010$ m and $\dot W=0$ have the same detector record $D=(W,\dot W)$ when one starts at $X=0$ and the other at $X=0.025$ m. Taking the positive carrier speeds $\dot X=\sqrt{2(E-k_X X^2/2-k_WW^2/2-V)/M_X}$ puts both on that energy shell. Nonetheless
+\[
+ \left.\frac{d}{ds}[D(\LV_E(s)x)]_2\right|_{s=0}
+   =-\frac{k_W+gX^2}{M_W}\,W
+   =-0.500\ \text{or}\ -0.875\ {\rm m/s^2}.
+\]
+Thus even the probe's position and velocity together fail Eq.~\eqref{eq:detector-descends}. Measuring the carrier and external force ports supplies the additional records used in the release test.
+
 If two states separated by target distance $d$ have identical data, the triangle inequality forces at least one estimation error of $d/2$ or greater for any deterministic estimate. Conversely, a calibrated linear difference record $y=H x+n$, with $H$ of full column rank, obeys $\|H^+y-x\|_2\le\|n\|_2/\sigma_{\min}(H)$. This quantitative form explains why two nearly parallel optical references or two nearly coincident sampling depths are poor choices even when an exact inverse exists.
 
 \subsection{Frame, time and phase}
 To compare values of a tensor at the same physical event, choose four scalar reference readings $Z^A$ with invertible local Jacobian, and fix their units and orientations. The dressed tensor in that patch is $(Z^{-1})^*T$. Under a coordinate diffeomorphism acting on the fields by pullback, $Z$ becomes $Z\circ f$ and $T$ becomes $f^*T$; their factors of $f$ cancel. For electromagnetism we use $F=dA$ or fix the gauge of $A$ separately. A singular reference Jacobian removes the guarantee of a smooth inverse. A label can still be injective there, as the coordinate map $x\mapsto x^3$ illustrates. A calibrated external frame in a resonator ringdown and such an internal coordinate construction are different experimental resources.
 
-The reversible notation also accommodates a specified unitary evolution $\LV_{a}^{[H]}(s)=e^{-iHs/\hbar}$ on rays. Reversibility alone permits classical permutations, Hamiltonian flows and other state spaces. A Hilbert space, its transition probabilities and a Hamiltonian supply extra premises for a quantum realization. A loss of subsystem coherence can coexist with reversible joint dynamics. These distinctions become measurable when two wave evolutions have the same endpoint map on rays.
+A self-adjoint Hamiltonian defines $\LV_{a}^{[H]}(s)\psi=e^{-iHs/\hbar}\psi$ on state vectors and hence a map on their projective rays. Reversibility alone permits classical permutations, Hamiltonian flows and other state spaces. A Hilbert space, its transition probabilities and a Hamiltonian supply extra premises for a quantum realization. A loss of subsystem coherence can coexist with reversible joint dynamics. These distinctions become measurable when two wave evolutions have the same classical ray transfer and different phases against a reference arm.

@@ -2,7 +2,7 @@
 
 ## The Unified Field of Reality by Logan Voss
 
-Use Python 3.12 and run from the repository root. The verifier builds outputs in a temporary directory. Its default checks reproduce the equations, synthetic measurements, weak-window estimator, amplitude controls, glyph and the autonomous MEMS forecast using the released phasors. Each input PDF in the historical archive is checked against its byte digest.
+Use Python 3.12 and run from the repository root. The verifier regenerates outputs in a temporary directory, including the static apparatus calculation, simulated five-channel acquisition, fault tests and displacement-area returns. Its default checks reproduce the equations, synthetic measurements, weak-window estimator, amplitude controls, glyph and the autonomous MEMS forecast using the released phasors. Each input PDF in the historical archive is checked against its byte digest.
 
 ```sh
 python3.12 -m venv .venv
@@ -10,6 +10,17 @@ python3.12 -m venv .venv
 python -m pip install -r research/unified/requirements.txt
 python research/unified/verify.py
 ```
+
+The additional published mechanical and optical analyses can retrieve their own source figures by digest. Run the following from the repository root. To run the combined verifier offline with the five original inputs, add `--gourdon /path/to/figures --mussot /path/to/optical-paper.pdf` to the three-input command below. The mechanical folder holds the two publisher JPEGs named `matter-gourdon-4.jpg` and `matter-gourdon-25.jpg`. The [comparison notes](research/unified/comparisons/README.md) identify what each published curve measures.
+
+```sh
+python research/unified/comparisons/mechanical.py
+python research/unified/comparisons/optical.py
+```
+
+Run `python research/unified/apparatus/make_bench_manual.py` to typeset the printable manual and its write-in run sheet from the assembly specification, using the same pinned environment.
+
+The [engineering release reader](research/unified/ledger/README.md) accepts synchronized pickup and port voltages with static, drag and calibration records. Its six distributed releases are simulated. The [work calculation](research/unified/area/README.md) reads independent position and speed data at successive upward crossings. It checks signs against an analytic trajectory and the earlier lattice deletion.
 
 For a raw-data replication, fetch the following three published inputs into a local directory. The source files remain with their publishers. All three analysis scripts reject mismatched SHA-256 digests.
 
@@ -31,9 +42,10 @@ Build the [current manuscript](research/unified/manuscript.tex) with Tectonic. T
 ```sh
 mkdir -p build
 SOURCE_DATE_EPOCH=1796428800 tectonic -X compile -Z search-path=. -Z search-path=research/unified/notation research/unified/manuscript.tex --outdir build
+python research/unified/notation/embed_unicode.py build/manuscript.pdf build/manuscript.pdf
 ```
 
-The typesetter writes `build/manuscript.pdf`. [Published paper](The-Unified-Field-of-Reality.pdf) · [LV operator and LaTeX package](research/unified/notation/README.md) · [Original manuscripts](research/archive/README.md). To verify every object in a release checkout or complete repository ZIP, run `shasum -a 256 -c SHA256SUMS` from its root.
+After typesetting a release, run `python research/unified/qa/publication.py` on the published repository to check file digests, links, copyable glyphs and the original image pixels. The final build command embeds the Unicode lookup and verifies the number of copied LV symbols on every page with two PDF readers. The resulting paper is `build/manuscript.pdf`. [Published paper](The-Unified-Field-of-Reality.pdf) · [LV operator and LaTeX package](research/unified/notation/README.md) · [Original manuscripts](research/archive/README.md). To verify every object in a release checkout or complete repository ZIP, run `shasum -a 256 -c SHA256SUMS` from its root.
 
 ## Third edition
 

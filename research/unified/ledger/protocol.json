@@ -1,0 +1,21 @@
+{
+  "classification": "Engineering design and synthetic fault-injection dry run. No hardware has been acquired.",
+  "sample_rate_Hz": 250,
+  "duration_s": 8.0,
+  "window_start_s": 0.25,
+  "window_end_s": 7.75,
+  "window_width_s": 0.25,
+  "savgol_points": 21,
+  "savgol_order": 4,
+  "timing_scenarios_ms": [0, 0.25, 0.5, 1, 5, 20],
+  "conditional_uncertainty_draws": 128,
+  "conditional_uncertainty_seed": 580311,
+  "recoil_slope_window": [0.80,1.20],
+  "max_relative_rms_each_channel": 0.20,
+  "min_rms_work_to_conditional_1sigma": 5.0,
+  "external_stray_force_N_per_channel": 0.00015,
+  "bath_velocity_model": "Linear viscous drag; separate constant-velocity zero-crossing runs at fixed partner coordinate.",
+  "gates": "All force-port samples valid and within range; both signed directions; both slopes within window; both relative RMS errors below ceiling; both signed RMS signals above min significance relative to nuisance ensemble plus stray-force allowance. No external force subtraction is permitted when a port is missing.",
+  "launches": ["reciprocal_rest", "reciprocal_phase_plus", "reciprocal_phase_minus", "one_way", "replay_metered", "replay_unmetered"],
+  "stress_only": "Global construction and readout changes are coherent per record. Synthetic calibration draws assume independent uniform errors within the declared conditional envelopes. The systematic sweeps and 128 surrogate draws do not constitute hardware confidence intervals."
+}

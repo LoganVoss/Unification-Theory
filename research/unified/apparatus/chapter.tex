@@ -1,0 +1,40 @@
+\subsection{A passive product spring with two independently measurable forces}
+\label{sec:passive-product-rig}
+A horizontal carriage moves through $X$ and a second carriage moves through $W$ on a perpendicular line a fixed distance $L$ from a pivot. A straight rail rotates about the pivot, supported from below. One captured rolling shoe joins it to the input pin $(L,W)$. A second shoe joins a transverse follower on the first carriage at $(X,y)$. Two opposed springs of combined stiffness $k_s$ connect this follower to anchors on that same carriage. Both inputs can move freely. The follower passes over the recessed pivot when $X$ changes sign. The slide multiplier was described by A.~Svoboda, \emph{Computing Mechanisms and Linkages} (1948), Sec.~1.5, Fig.~1.10. The present use loads its output with a spring, so both input pins experience a reciprocal force.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\linewidth]{research/unified/apparatus/passive_multiplier.png}
+\caption{Proposed construction. The pivot, rolling guide and spring yoke occupy separate height planes. Both spring anchors ride on the $X$ carriage. The drawing shows the constraints and is schematic in scale.}
+\label{fig:passive-product-rig}
+\end{figure}
+
+Collinearity and equal opposing preload give, up to an energy constant,
+\begin{align}
+y=\frac{XW}{L},\qquad &U=\frac{k_X X^2+k_W W^2}{2}+\frac{g}{2}X^2W^2,
+       \qquad g=\frac{k_s}{L^2},\label{eq:passive-product-energy}\\
+H_X=k_X X+gXW^2,\qquad &H_W=k_W W+gX^2W,\qquad
+\partial_W H_X=\partial_X H_W=2gXW.\label{eq:passive-product-hold}
+\end{align}
+Here $H$ denotes the external force needed to hold each slide. The mechanism supplies $-H$. These relations hold over both signs without an angle expansion. If $q_{1,2}=X\pm W$, then $X$ is their midpoint and $W$ their half-difference. A pair of carriages realizes this reduced two-coordinate sector. A wavelength-resolved propagation experiment requires further spatial degrees of freedom.
+
+\paragraph{Design numbers and independent calibration.}
+Take $L=100$~mm and $k_s=120$~N/m, giving $g=12000$~N/m$^3$. The ground springs have stiffnesses 16 and 10~N/m. The effective origin masses are 0.320 and 0.200~kg. Releasing the proposed rig from rest at $(30,18)$~mm stores $(7.200,1.620,1.7496)$~mJ in the $X$, $W$ and product springs respectively. The mixed holding forces at launch are $(0.11664,0.19440)$~N. The instrumented rectangle $|X|\le40$~mm, $|W|\le50$~mm allows $|y|\le20$~mm and a maximum net transverse force of 2.40~N. The release energy bounds $|X|\le36.35$~mm and $|W|\le45.98$~mm for passive operation.
+
+Measure $L$ and the detached output spring slope independently. Install separate calibrated bidirectional probes on the two carriage axes. Obtain each baseline force from its own axis sweep. At fixed $A,B>0$, take the odd-$X$, even-$W$ component of $H_X$ over the four $(\pm A,\pm B)$ settings, then subtract its odd-$X$ component at $W=0$. The result should equal $gAB^2$. The corresponding odd-$W$, even-$X$ contrast in $H_W$, with its $X=0$ baseline removed, should equal $gA^2B$. For $A=30$ and $B=18$~mm a 2~mN absolute bound on each installed static reading gives at most 4~mN in either contrast, respectively 3.43\% and 2.06\% of the predicted signals. Measured coordinate mismatches, baseline uncertainty and structural uncertainty in $k_s/L^2$ enter separately. Bidirectional loaded sweeps and a third optical measurement of $y$ resolve backlash, bending and anchor mismatch. Unequal preload $F_0$ adds a term $F_0XW/L$ and appears in different sign parities. The supplement specifies the static and dynamic acceptance tests.
+
+\paragraph{Auxiliary inertia and component work.}
+Let $m_y$ be the effective follower mass and $J$ the rotating rail inertia, including the angular inertia of centered shoes. In the origin calibration $M_W$ includes $J/L^2$. The leading kinetic energy in addition to the two origin-mass energies is
+\begin{equation}
+ T_{\rm aux}=\frac{m_y}{2}\dot y^2+
+ \frac{J}{2}\left[\left(\frac{L}{L^2+W^2}\right)^2-\frac1{L^2}\right]\dot W^2.
+ \label{eq:passive-product-kinetic}
+\end{equation}
+Only the sum with the two baseline kinetic terms is a physical positive kinetic energy. For consecutive $W=0$ crossings, the rail term vanishes at both ends and the follower carries $m_y(X\dot W/L)^2/2$. At the design value $m_y=0.012$~kg this is at most 0.96\% of the bare $W$ kinetic energy in the operating rectangle. The signed corrections to the \emph{individual} port energies are obtained throughout the interval:
+\begin{equation}
+ W_{{\rm follower},W}=-\frac{m_y}{L}\int X\ddot y\,dW,\qquad
+ W_{{\rm follower},X}=-\frac{m_y}{L}\int W\ddot y\,dX.
+ \label{eq:passive-product-follower-work}
+\end{equation}
+Their sum is $-\Delta(m_y\dot y^2/2)$. The rail's entire correction belongs to $W$ and integrates to zero between these endpoints. Determine $\ddot y$ from the independently calibrated follower trace or an accelerometer. An acceleration error bounded by $\epsilon_a$ contributes at most $(m_y/L)\sup|X|\,\mathrm{TV}(W)\epsilon_a$ to the $W$-work uncertainty, before accounting for mass, position and timing errors. Roller spin, base motion, cable drag and cross-axis dissipative work need independent bounds.
+
+A dimensioning integration with $J=1.60\times10^{-4}$~kg\,m$^2$ and $(b_X,b_W)=(0.015,0.010)$~N\,s/m gives, between the first two modeled crossings (0.16198 and 0.51270~s), $+1.34045$~mJ of quartic work on $W$, $-0.00798$~mJ of follower work, and $-0.06177$~mJ of viscous work. The bare $W$ energy increases by $1.27070$~mJ. Across 15 complete intervals in six seconds the largest absolute follower term is $0.01025$~mJ. These are predictions for a proposed mechanism. A physical test needs independently observed external-port forces or verified pad separation with a work bound, measured losses, and synchronized carriage and follower records.

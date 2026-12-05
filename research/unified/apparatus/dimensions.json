@@ -1,0 +1,44 @@
+{
+  "status": "conditional design calculation, no physical observations",
+  "constants_SI": {
+    "L": 0.1,
+    "k_s": 120.0,
+    "g": 11999.999999999998,
+    "M_X": 0.32,
+    "M_W": 0.2,
+    "m_y": 0.012,
+    "J": 0.00016,
+    "k_X": 16.0,
+    "k_W": 10.0,
+    "b_X": 0.015,
+    "b_W": 0.01,
+    "release_X": 0.03,
+    "release_W": 0.018
+  },
+  "launch": {
+    "X_spring_J": 0.0072,
+    "W_spring_J": 0.00162,
+    "mixed_J": 0.0017495999999999994,
+    "total_J": 0.010569599999999998,
+    "mixed_force_X_N": 0.11663999999999997,
+    "mixed_force_W_N": 0.19439999999999993,
+    "reach_bound_X_m": 0.0363483149540663,
+    "reach_bound_W_m": 0.045977385745603234
+  },
+  "full_rectangle": {
+    "y_max_m": 0.02,
+    "output_spring_force_N": 2.4,
+    "max_hold_X_N": 1.8400000000000003,
+    "max_hold_W_N": 1.46,
+    "max_aux_KE_fraction_of_W_at_crossing": 0.0096
+  },
+  "predicted_release": {
+    "max_abs_X_m": 0.03,
+    "max_abs_W_m": 0.036277648118686646,
+    "max_abs_y_m": 0.005571105829498491,
+    "max_energy_balance_J": 3.3775608178354677e-16,
+    "max_abs_follower_transfer_J": 1.0254208040300584e-05,
+    "max_abs_quartic_loop_work_J": 0.001782758041609087,
+    "full_crossing_intervals": 15
+  }
+}

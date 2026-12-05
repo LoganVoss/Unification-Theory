@@ -1,0 +1,13 @@
+{
+  "classification": "Synthetic latent truth; unused by analysis",
+  "open_loop_replay_max_coordinate_error_m": {
+    "replay_metered": [
+      1.235984772862686e-09,
+      7.222261164119281e-09
+    ],
+    "replay_unmetered": [
+      1.235984772862686e-09,
+      7.222261164119281e-09
+    ]
+  }
+}

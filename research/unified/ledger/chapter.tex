@@ -1,0 +1,52 @@
+\subsection{A signed release test for the proposed cart assembly}
+\label{sec:direct-release}
+A static spring law does not establish where the energy in a moving probe came from. The proposed measurement records five signals on the same clock: the two cart positions $X,W$, the follower height $y$, and the signed external generalized forces $f_X,f_W$. The dry run here generates voltages for all five channels. It exercises an analysis intended for the bench; the observations and uncertainty specifications in this section are synthetic.
+
+\paragraph{Energy accounts in SI units.}
+Let $V=gX^2W^2/2$, $y=XW/L$, $\theta=\arctan(W/L)$, and $a(W)=L/(L^2+W^2)$. Write $E_i=(M_i\dot q_i^2+k_iq_i^2)/2$, with $q=(X,W)$. The measured origin mass $M_W$ includes $J/L^2$. The additional kinetic energy of the ideal centered follower and rail is
+\begin{equation}
+ T_a=\tfrac12m_y\dot y^2+\tfrac12 J(a^2-L^{-2})\dot W^2 .
+\end{equation}
+Its generalized inertial forces on the two cart mass coordinates are
+\begin{align}
+ Q_X^a&=-m_y\ddot y\,W/L,\\
+ Q_W^a&=-m_y\ddot y\,X/L-J[(a^2-L^{-2})\ddot W+aa'\dot W^2].
+\end{align}
+These expressions follow by differentiating $T_a$ in Lagrange's equations. They give $Q_X^a\dot X+Q_W^a\dot W=-\dot T_a$ on the linkage constraint. Define $A_i=\int Q_i^a\,dq_i$, $P_i=\int f_i\,dq_i$ and the positive bath loss $D_i=\int b_i\dot q_i^2\,dt$. For each interval the two independently read work balances obey
+\begin{align}
+ B_X&=\Delta E_X-P_X+D_X-A_X=S,\qquad S=-g\int XW^2\,dX,\\
+ B_W&=\Delta(E_W+V)-P_W+D_W-A_W=-S,\\
+ R&=\Delta(E_X+E_W+V+T_a)-P_X-P_W+D_X+D_W=0 .
+\end{align}
+Assigning the spring energy to the probe makes the signed predictions equal and opposite. The two bare cart interaction works add to $-\Delta V$. The external-work subtraction is essential when a lab drive supplies the missing recoil.
+
+\paragraph{Independent calibration and acceptance.}
+The passive design uses $M_X=0.32$ kg, $M_W=0.20$ kg, $m_y=0.012$ kg, $J=1.60\times10^{-4}$ kg\,m$^2$ and $L=0.100$ m. Seven simulated pickups and force sensors each receive nine reference levels. On 49 static preparations, separate fits to the two holding forces recover $g_X=11992.4$ and $g_W=12005.6$ N/m$^3$. The prototype target is $12000$ N/m$^3$. The recovered linear stiffnesses are 15.9965 and 9.9946 N/m. Separate axial tow records give viscous coefficients 0.01482 and 0.00984 N\,s/m. These coefficients are fixed before reading the synthetic release. The baseline tows reach 0.12 m/s while the nominal release reaches 0.220 and 0.273 m/s. The physical acceptance procedure must extend drag calibration throughout that range; linear extrapolation is an assumption of this dry run.
+
+The primary launch starts at $(30,18)$ mm at rest. Two phase controls start at $(22,12)$ mm with $\dot W=\pm0.11$ m/s and $\dot X=0$. Each acquisition contains 2,001 simultaneous samples at 250 Hz. There are 30 nonoverlapping quarter-second intervals from 0.25 through 7.75 s. Fourth-degree local polynomials over 21 samples estimate derivatives. The two unsigned RMS residuals $\|B_X-S\|/\|S\|$ and $\|B_W+S\|/\|S\|$ must each be below 0.20. Both zero-intercept slopes must lie in $[0.80,1.20]$, with matching work in both directions. Invalid ports give an inconclusive outcome. Each channel's RMS signal must exceed five times its effective conditional uncertainty. The latter is the quadrature mean of the per-bin ensemble standard deviations plus the RMS bound $F_{\rm stray}\!\int |dq_i|$, evaluated per bin with $F_{\rm stray}=0.15$ mN. These thresholds were fixed in the local design protocol before numerical scoring.
+
+\begin{table}[htbp]\centering\small
+\caption{Retrospective numerical scores on synthetic voltage records generated under the proposed prospective physical gates. Each row uses the same calibrated instrument law.}\label{tab:direct-audit}
+\begin{tabular}{lrrrr}
+\toprule
+Release & Carrier slope & Probe slope & Carrier error & Probe error\\\midrule
+At rest & 1.0005 & 0.9989 & 0.49\% & 0.47\%\\
+Positive velocity seed & 0.9988 & 1.0020 & 1.24\% & 0.98\%\\
+Negative velocity seed & 0.9990 & 1.0010 & 1.24\% & 0.81\%\\
+Recoil removed & $-0.0019$ & 1.0002 & 100.19\% & 0.31\%\\
+Metered external replay & 0.0015 & 0.9984 & 99.86\% & 0.64\%\\
+Replay with missing force port & \multicolumn{4}{c}{Inconclusive}\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Detectable signal and false attributions.}
+At rest the predicted quarter-second work has RMS 0.8765 mJ, with 16 positive and 14 negative intervals. RMS effective uncertainties are 0.0186 and 0.0201 mJ, yielding thresholds of 0.0929 and 0.1005 mJ. All 26 carrier bins and 27 probe bins individually resolved by the sign rule ($|S|>5\sigma_j+F_{\rm stray}\!\int |dq_i|$) have the predicted sign. Total closure has RMS 0.00633 mJ. The auxiliary inertial works have RMS 0.00932 and 0.01290 mJ, larger than the total closure error.
+
+The conditional sensitivity ensemble perturbs masses, geometry, stiffness, coupling, drag, calibration, white noise and channel times together. Its 128 draws preserve the slope and residual cuts for each reciprocal launch and fail those cuts for each of the two metered faults. The draws represent assumed tolerances around these specific records. In a separate stress test, shifting only the $W$ pickup by 5 ms raises the nominal errors to 3.86\% and 3.92\%; at 20 ms they reach 15.98\% and 15.46\%. Adding ten times the nominal white pickup and port noise gives median errors 5.68\% and 4.73\% over 24 draws.
+
+The open-loop control first records the required carrier force from the reciprocal simulation, then integrates a one-way plant with the same initial preparation under a time-programmed external force. The two position histories agree to 1.24 nm and 7.23 nm before sensor noise. The missing internal recoil is revealed by 20.89 mJ summed absolute external carrier work across the 30 bins. The signed carrier slope falls to 0.0015 although the probe slope remains 0.9984. If the force is unobserved, the two paths alone allow both explanations. A real acceptance test requires force-chain calibration across the occupied band, a bounded residual force at any disconnected interface, independently measured losses over the operating range and a measured covariance budget. Bearing spin, guide friction, moving supports and compliant attachments can violate the illustrative 0.15 mN allowance. None has yet been measured on this design.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{research/unified/ledger/figures/signed_release.png}
+\caption{Proposed cart instrument, synthetic dry run. Both optical positions are sampled during a single launch. In the work panel the orange sign is reversed so both measured balances compare with the same predicted carrier work. Error bars are twice the per-bin conditional nuisance standard deviations. The metered replay recovers the probe law while losing the internal carrier recoil. The raw records, calibration, model-independent port integrals and sensitivity tables accompany the manuscript.}
+\label{fig:direct-release}\end{figure}

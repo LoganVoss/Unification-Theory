@@ -1,0 +1,33 @@
+{
+  "intact": {
+    "polygon_vs_spline_rms": 0.00027971128253396625,
+    "intervals": 16,
+    "min_prediction": 0.0007573309401073089,
+    "max_prediction": 0.09017508301638816,
+    "probe_relative_rms": 0.00027001878716473684,
+    "carrier_relative_rms": 0.0002701497240635649,
+    "probe_slope": 1.0002699142451197,
+    "carrier_slope": 1.000270045888443
+  },
+  "deleted": {
+    "polygon_vs_spline_rms": 0.0002620714055235955,
+    "intervals": 16,
+    "min_prediction": 0.0007574165021584587,
+    "max_prediction": 0.3860338144816129,
+    "probe_relative_rms": 0.0002523336093737094,
+    "carrier_relative_rms": 0.9999999964134374,
+    "probe_slope": 1.0002523336093718,
+    "carrier_slope": 3.5865627030438804e-09
+  },
+  "apparatus_synthetic": {
+    "polygon_vs_spline_rms": 0.000768094662348036,
+    "intervals": 9,
+    "min_prediction": -0.0027967429492488146,
+    "max_prediction": 0.0032068333439613742,
+    "probe_relative_rms": 0.003988743318464623,
+    "carrier_relative_rms": 0.003011865920277985,
+    "probe_slope": 1.0016261436673264,
+    "carrier_slope": 1.001639346370318
+  },
+  "analytic_orientation_relative_error": 2.6318737264774406e-05
+}

@@ -6,7 +6,7 @@
     513
   ],
   "grayscale_pixel_sha256": "5ffac576d0c09205950d13fb6a2efffc09ec95ba201dca18d04e1a4a1b5036ee",
-  "glyph": "U+E000 or standard LV ligature",
+  "glyph": "U+E000, LV or the script-letter pair \u2112\ud835\udcb1",
   "normalized_cap_baseline_source_y": 493,
   "units_per_em": 1000,
   "glyph_width_em": 1.184,
@@ -35,5 +35,6 @@
     ]
   ],
   "vector_pdf_to_native_silhouette_iou": 0.9948623853211009,
-  "typed_LV_to_single_glyph_iou": 1.0
+  "typed_LV_to_single_glyph_iou": 1.0,
+  "unicode_pair_to_single_glyph_iou": 1.0
 }

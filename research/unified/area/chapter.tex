@@ -1,0 +1,40 @@
+\section{A displacement loop measures the energy of a return}
+\label{sec:return}
+The midpoint interaction admits a measurement in joules using signed displacements, an independently calibrated spring coefficient, and two probe zero crossings. Each sufficiently resolved loop tests the sign as well as the amount of transfer. Let $E_i^0=(M_i\dot q_i^2+k_iq_i^2)/2$ denote the bare oscillator energy, $q_X=X$, $q_W=W$, and $U_\times=gX^2W^2/2$, with $g>0$. At $W=0$, all of $E_W^0$ is kinetic and the interaction energy vanishes.
+
+\begin{theorem}[Signed area of a reciprocal release]\label{th:area}
+Set $u=X^2$, $v=W^2$. Between two zeros of $W$, close the measured curve $(u,v)$ along $v=0$ and take its algebraic area $\mathcal A$ positive counterclockwise. On the ideal conservative system the net energy received by the probe is
+\begin{equation}
+ \Delta E_W^0=-\Delta E_X^0=-\tfrac{g}{2}\mathcal A,
+ \qquad \mathcal A=\oint u\,dv.\label{eq:loop}
+\end{equation}
+On the recurrent, transverse part of $\Sigma=\{W=0,\dot W>0\}$ at fixed total energy $E$, write $\LV_E^{\Sigma}$ for the next upward crossing. For $z\in\Sigma$ with $n$ consecutive returns,
+\begin{equation}
+ E_W^0\!\left((\LV_E^{\Sigma})^n z\right)-E_W^0(z)
+ =-\frac{g}{2}\sum_{j=0}^{n-1}\mathcal A\!\left((\LV_E^{\Sigma})^j z\right).
+ \label{eq:return-sum}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The spring forces give work $F_W\,dW=-g u\,dv/2$ and $F_X\,dX=-g v\,du/2$. Their sum is $-dU_\times$. Both endpoints and the closing segment have $v=0$. Thus $\oint u\,dv=-\oint v\,du$ even for a loop that crosses itself. Any fixed division of $U_\times$ between the channels gives the same endpoint changes. Uniqueness of the flow and of the preceding transverse hit makes the return invertible on its two-sided domain. Time reversal followed by $W\mapsto-W$ preserves the upward section and conjugates the return to its inverse. Adding the successive work identities proves the iteration formula.
+\end{proof}
+
+The arrow of energy exchange can reverse within one release. For the prescribed comparison $X=A\cos\omega t$, $W=B\cos(\omega t+\phi)$, direct integration over $2\pi/\omega$ gives $\pi g A^2B^2\sin(2\phi)/4$ into the probe. Changing $\phi$ to $-\phi$ reverses that sign. Coupled free trajectories need neither a sinusoidal shape nor an assigned phase to use Eq.~\eqref{eq:loop}.
+
+\paragraph{Finite sampling.}
+For observed vertices $r_j=(u_j,v_j)$ estimate the oriented area by the signed polygon sum. At exactly identified endpoints, if the true path obeys $|\dot r|\le V$, $|\ddot r|\le M$, the time discretization contributes at most $VM\sum_j h_j^3/12$ in absolute area for sample intervals $h_j$. On an interval the difference from its chord is half the integral over $s<t$ of $\dot r(s)\wedge\dot r(t)$; its integrand is bounded by $VM(t-s)$. If each vertex offset obeys $|\delta u|\le e_u$, $|\delta v|\le e_v$, add $e_u\operatorname{TV}(v)+e_v\operatorname{TV}(u)+N e_u e_v$ for the closed polygon of $N$ edges. This follows by expanding the shoelace sum and collecting each linear vertex perturbation. In particular $e_u\le 2\max|X|e_X+e_X^2$. Propagate crossing-time and spring-calibration errors separately. Grazing or unresolved crossings are excluded.
+
+\paragraph{Independent witnesses.}
+The archived 32-site numerical release supplies 16 complete upward returns. Displacement-loop work agrees with the independent probe and carrier endpoint calculations to 0.027\% relative RMS in each channel. Repeating the same test on 16 returns with the recoil force deleted leaves 0.025\% probe error and 100\% carrier error. This test reads the archived positions and momenta and skips its energy and power columns. The two comparisons come from one simulated trajectory per condition. Six-point Gaussian quadrature on each fitted cubic segment gives a sampling check. The polygon work differs from that integral by 0.028\% RMS on the intact stripe. The quadrature is exact for the fitted polynomial integrand of degree at most eleven.
+
+For the proposed passive assembly the sliding follower also accelerates. With $y=XW/L$, the corrected probe work on a return is
+\[
+ J_W=\Delta E_W^0+\int b_W\dot W^2\,dt-\int F_W^{\rm port}\,dW
+       +m_y\int (X/L)\ddot y\,dW .
+\]
+The pivot's residual rotational kinetic energy is zero at both crossings with the mass convention in the apparatus section. The carrier formula uses $b_X$, $F_X^{\rm port}$ and the factor $W/L$ in place of $X/L$. Additional roller and bearing work requires calibration. Compare $J_W$ and $-J_X$ separately against Eq.~\eqref{eq:loop}. In the noisy nominal design simulation, nine upward returns span $-2.80$ to $+3.21$ mJ. Their relative RMS discrepancies are 0.40\% in the probe and 0.30\% in the carrier. The shared displacement measurements correlate these comparisons. The independently recorded force ports are essential to identifying outside work.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{research/unified/area/return-work.pdf}
+\caption{Synthetic design release. Arrows show opposite energy-transfer directions in the squared-displacement plane. At right each crossing interval gives two estimates from the channel energies, drag, follower inertia and measured ports. The diagonal is the independently calibrated spring law.}\end{figure}
+\repo{research/unified/area/returns.csv}{All returns and separate channel energies}; \repo{research/unified/area/check.py}{analysis and analytic orientation check}.

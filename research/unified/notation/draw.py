@@ -177,21 +177,21 @@ def write_font(paths,out,width):
     split=135
     glyphs["L"]=make(paths[0])
     glyphs["V"]=make([p-np.array([split,0]) for p in paths[1]])
-    glyphs["LV"]=make(paths[0]+paths[1])
+    glyphs["uniE000"]=make(paths[0]+paths[1])
     font=FontBuilder(UPM,isTTF=True)
     font.setupGlyphOrder(list(glyphs))
-    font.setupCharacterMap({32:"space",76:"L",86:"V",CODEPOINT:"LV"})
+    font.setupCharacterMap({32:"space",76:"L",86:"V",0x2112:"L",0x1D4B1:"V",CODEPOINT:"uniE000"})
     font.setupGlyf(glyphs)
-    advances={".notdef":500,"space":240,"L":split*UNITS,"V":(width-split)*UNITS,"LV":width*UNITS}
+    advances={".notdef":500,"space":240,"L":split*UNITS,"V":(width-split)*UNITS,"uniE000":width*UNITS}
     font.setupHorizontalMetrics({name:(adv,getattr(glyphs[name],"xMin",0)) for name,adv in advances.items()})
     font.setupHorizontalHeader(ascent=815,descent=-185)
     font.setupNameTable({"familyName":"LV Manuscript","styleName":"Regular","fullName":"LV Manuscript Regular",
-                         "psName":"LV-Manuscript","uniqueFontIdentifier":"LV-Manuscript-Chalk-1.0"})
+                         "psName":"LV-Manuscript","uniqueFontIdentifier":"LV-Manuscript-Chalk-1.1"})
     font.setupOS2(sTypoAscender=815,sTypoDescender=-185,sTypoLineGap=0,usWinAscent=815,usWinDescent=185,
                   sCapHeight=750,sxHeight=480)
     font.setupPost();font.setupMaxp()
     font.font["head"].created=font.font["head"].modified=2082844800+1700000000
-    addOpenTypeFeaturesFromString(font.font,"feature liga { sub L V by LV; } liga;")
+    addOpenTypeFeaturesFromString(font.font,"feature liga { sub L V by uniE000; } liga;")
     font.save(out/"LV-Manuscript.ttf")
 
 
@@ -228,7 +228,7 @@ def main(source,out):
     evidence=(contrast>.27)&support
     meaningful=evidence & (ndimage.distance_transform_edt(~base)<=3.2)
     result={"source_crop_native_coordinates":list(BOX),"grayscale_pixel_sha256":CROP_DIGEST,
-            "glyph":"U+E000 or standard LV ligature","normalized_cap_baseline_source_y":BASELINE,
+            "glyph":"U+E000, LV or the script-letter pair ℒ𝒱","normalized_cap_baseline_source_y":BASELINE,
             "units_per_em":UPM,"glyph_width_em":crop.width*UNITS/UPM,
             "contours_per_letter":list(map(len,paths)),"native_silhouette_iou":int((gm&base).sum())/int((gm|base).sum()),
             "native_boundary_distance_px_median":float(np.median(distances)),
@@ -242,11 +242,17 @@ def main(source,out):
     pdf_image=doc[0].render(scale=4).to_pil().convert("L").resize(crop.size,Image.Resampling.LANCZOS)
     pdf_mask=np.asarray(pdf_image)<128
     result["vector_pdf_to_native_silhouette_iou"]=float((pdf_mask&base).sum()/(pdf_mask|base).sum())
-    ordinary=Image.new("L",(crop.width*4,crop.height*4))
     typedfont=ImageFont.truetype(str(out/"LV-Manuscript.ttf"),UPM)
+    ordinary=Image.new("L",(crop.width*4,crop.height*4))
     ImageDraw.Draw(ordinary).text((0,4*(BASELINE-BOX[1])),"LV",anchor="ls",font=typedfont,fill=255)
     ordinary=np.asarray(ordinary.resize(crop.size,Image.Resampling.LANCZOS))>127
     result["typed_LV_to_single_glyph_iou"]=float((ordinary&gm).sum()/(ordinary|gm).sum())
+    portable=Image.new("L",(crop.width*4,crop.height*4))
+    ImageDraw.Draw(portable).text((0,4*(BASELINE-BOX[1])),"ℒ𝒱",anchor="ls",font=typedfont,fill=255)
+    portable=np.asarray(portable.resize(crop.size,Image.Resampling.LANCZOS))>127
+    result["unicode_pair_to_single_glyph_iou"]=float((portable&gm).sum()/(portable|gm).sum())
+    assert result["unicode_pair_to_single_glyph_iou"]>.985
+    (out/"LV.txt").write_bytes(chr(CODEPOINT).encode("utf-8"))
     assert result["native_silhouette_iou"]>.985
     assert result["vector_pdf_to_native_silhouette_iou"]>.985
     assert result["typed_LV_to_single_glyph_iou"]>.985

@@ -1,8 +1,16 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{lv-notation}[2026/12/04 Chalkboard LV anchored evolution operator]
+\ProvidesPackage{lv-notation}[2026/12/04 LV anchored evolution in Unicode]
+\RequirePackage{iftex}
 \RequirePackage{graphicx}
 \RequirePackage{accsupp}
+\providecommand{\LVfontfile}{LV-Manuscript.ttf}
 \providecommand{\LVgraphic}{lv.pdf}
-\newcommand{\lvmarksize}[2]{\raisebox{-#2}{\includegraphics[height=#1]{\LVgraphic}}}
-\DeclareRobustCommand{\LV}{\mathord{\BeginAccSupp{method=escape,ActualText={LV}}\mathchoice{\lvmarksize{.848em}{.080em}}{\lvmarksize{.848em}{.080em}}{\lvmarksize{.635em}{.060em}}{\lvmarksize{.50em}{.047em}}\EndAccSupp{}}}
+% The Unicode build embeds a genuine text glyph. Setting its size inside a box
+% preserves the ambient text and math fonts and scales limits normally.
+\ifXeTeX
+  \newcommand{\lvmarksize}[1]{\hbox{\BeginAccSupp{method=hex,unicode,ActualText=E000}\font\LVtype="[\LVfontfile]" at #1em\relax\LVtype\char"E000\EndAccSupp{}}}
+\else
+  \newcommand{\lvmarksize}[1]{\hbox{\BeginAccSupp{method=escape,ActualText=LV}\scalebox{#1}{\raisebox{-.08em}{\includegraphics[height=.848em]{\LVgraphic}}}\EndAccSupp{}}}
+\fi
+\DeclareRobustCommand{\LV}{\mathord{\mathchoice{\lvmarksize{1.13}}{\lvmarksize{1.05}}{\lvmarksize{.78}}{\lvmarksize{.60}}}}
 \endinput

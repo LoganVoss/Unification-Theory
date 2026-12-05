@@ -1,0 +1,288 @@
+{
+  "classification": "Synthetic dry run. SI target values and conditional model errors only.",
+  "calibration": {
+    "channels": {
+      "W": [
+        0.009899747258117268,
+        0.00014796509678111544
+      ],
+      "X": [
+        0.010100594424278195,
+        -0.00020283992587622382
+      ],
+      "port_W": [
+        0.1979846349038131,
+        0.00435553389486824
+      ],
+      "port_X": [
+        0.19998204323412674,
+        -0.003015205818078237
+      ],
+      "static_W": [
+        0.994003499419373,
+        0.0059437669012340315
+      ],
+      "static_X": [
+        1.0099792242184735,
+        -0.0039732848448092994
+      ],
+      "y": [
+        0.0020398773904519445,
+        -5.089045266628082e-05
+      ]
+    },
+    "static_stiffness_N_m": [
+      15.996491131910888,
+      9.994628774469554
+    ],
+    "force_coefficients_N_m3": [
+      11992.411733450916,
+      12005.571520992595
+    ],
+    "static_force_rms_N": [
+      0.00029797813193453547,
+      0.00040825146850619005
+    ],
+    "fitted_drag_Ns_m": [
+      0.014820124802489584,
+      0.009839547427963826
+    ],
+    "metrology": {
+      "M_X": 0.32,
+      "M_W": 0.2,
+      "m_y": 0.012,
+      "J": 0.00016,
+      "L": 0.1
+    }
+  },
+  "runs": {
+    "reciprocal_rest": {
+      "verdict": "passes_reciprocal_gates",
+      "signal_rms_J": 0.0008764775486897745,
+      "n_positive": 16,
+      "n_negative": 14,
+      "slopes": [
+        1.0004645220177795,
+        0.9988964060665639
+      ],
+      "relative_rms": [
+        0.004895757765141046,
+        0.004668929837138845
+      ],
+      "conditional_rms_uncertainty_J": [
+        1.8575447959733195e-05,
+        2.0090422562399397e-05
+      ],
+      "five_times_effective_uncertainty_J": [
+        9.287723979866598e-05,
+        0.00010045211281199699
+      ],
+      "signal_to_uncertainty": [
+        47.184732803739266,
+        43.62663582448297
+      ],
+      "nuisance_draws_passing_slope_and_residual_cuts": 128,
+      "resolvable_sign_bins": [
+        26,
+        27
+      ],
+      "matching_resolved_signs": [
+        26,
+        27
+      ],
+      "total_rms_defect_J": 6.3253239359403535e-06,
+      "external_work_abs_sum_J": [
+        1.7912233861439305e-05,
+        1.9082676409469066e-05
+      ],
+      "aux_work_rms_J": [
+        9.315788391355153e-06,
+        1.2903980915515877e-05
+      ],
+      "y_constraint_rms_m": 1.3672974583294485e-06
+    },
+    "reciprocal_phase_plus": {
+      "verdict": "passes_reciprocal_gates",
+      "signal_rms_J": 0.0003192990209679754,
+      "n_positive": 18,
+      "n_negative": 12,
+      "slopes": [
+        0.9988068386842676,
+        1.0019990613705316
+      ],
+      "relative_rms": [
+        0.012408920540538625,
+        0.009826812380084206
+      ],
+      "conditional_rms_uncertainty_J": [
+        1.106965607449565e-05,
+        1.2063749488124432e-05
+      ],
+      "five_times_effective_uncertainty_J": [
+        5.5348280372478244e-05,
+        6.031874744062216e-05
+      ],
+      "signal_to_uncertainty": [
+        28.844529479433096,
+        26.4676435201422
+      ],
+      "nuisance_draws_passing_slope_and_residual_cuts": 128,
+      "resolvable_sign_bins": [
+        28,
+        27
+      ],
+      "matching_resolved_signs": [
+        28,
+        27
+      ],
+      "total_rms_defect_J": 5.446350251588255e-06,
+      "external_work_abs_sum_J": [
+        1.615757175847596e-05,
+        1.4039331033344805e-05
+      ],
+      "aux_work_rms_J": [
+        3.680991352879266e-06,
+        4.556930832875998e-06
+      ],
+      "y_constraint_rms_m": 1.333491690525892e-06
+    },
+    "reciprocal_phase_minus": {
+      "verdict": "passes_reciprocal_gates",
+      "signal_rms_J": 0.00034822212504920474,
+      "n_positive": 16,
+      "n_negative": 14,
+      "slopes": [
+        0.9990293870744509,
+        1.0009979292751736
+      ],
+      "relative_rms": [
+        0.012355397266179645,
+        0.008135060075298631
+      ],
+      "conditional_rms_uncertainty_J": [
+        1.105058585689782e-05,
+        1.2412668867455555e-05
+      ],
+      "five_times_effective_uncertainty_J": [
+        5.52529292844891e-05,
+        6.206334433727777e-05
+      ],
+      "signal_to_uncertainty": [
+        31.51164377695352,
+        28.05376738617422
+      ],
+      "nuisance_draws_passing_slope_and_residual_cuts": 128,
+      "resolvable_sign_bins": [
+        25,
+        28
+      ],
+      "matching_resolved_signs": [
+        25,
+        28
+      ],
+      "total_rms_defect_J": 4.797143277943389e-06,
+      "external_work_abs_sum_J": [
+        1.5079517535809729e-05,
+        1.7160388443215742e-05
+      ],
+      "aux_work_rms_J": [
+        3.993819848074876e-06,
+        5.182863139224973e-06
+      ],
+      "y_constraint_rms_m": 1.3035718874189972e-06
+    },
+    "one_way": {
+      "verdict": "fails_reciprocal_gates",
+      "signal_rms_J": 0.001106907367053745,
+      "n_positive": 14,
+      "n_negative": 16,
+      "slopes": [
+        -0.001893281412633899,
+        1.0002108676229549
+      ],
+      "relative_rms": [
+        1.0019033006793288,
+        0.0030649912900153568
+      ],
+      "conditional_rms_uncertainty_J": [
+        2.5183763965721636e-05,
+        2.0834532783057815e-05
+      ],
+      "five_times_effective_uncertainty_J": [
+        0.0001259188198286082,
+        0.00010417266391528907
+      ],
+      "signal_to_uncertainty": [
+        43.95321400567402,
+        53.12849482057297
+      ],
+      "nuisance_draws_passing_slope_and_residual_cuts": 0,
+      "resolvable_sign_bins": [
+        26,
+        26
+      ],
+      "matching_resolved_signs": [
+        11,
+        26
+      ],
+      "total_rms_defect_J": 0.0011092507251358155,
+      "external_work_abs_sum_J": [
+        2.0898806046145674e-05,
+        1.770493708302879e-05
+      ],
+      "aux_work_rms_J": [
+        1.7055251841698325e-05,
+        2.020060036544613e-05
+      ],
+      "y_constraint_rms_m": 1.3198643320951104e-06
+    },
+    "replay_metered": {
+      "verdict": "fails_reciprocal_gates",
+      "signal_rms_J": 0.0008764050241605034,
+      "n_positive": 16,
+      "n_negative": 14,
+      "slopes": [
+        0.0014505562744946275,
+        0.9983945581862322
+      ],
+      "relative_rms": [
+        0.9985646156051613,
+        0.006389824837390697
+      ],
+      "conditional_rms_uncertainty_J": [
+        2.1152266916791936e-05,
+        2.0095162065095285e-05
+      ],
+      "five_times_effective_uncertainty_J": [
+        0.00010576133458395968,
+        0.00010047581032547643
+      ],
+      "signal_to_uncertainty": [
+        41.433148872793424,
+        43.612737300725406
+      ],
+      "nuisance_draws_passing_slope_and_residual_cuts": 0,
+      "resolvable_sign_bins": [
+        26,
+        27
+      ],
+      "matching_resolved_signs": [
+        12,
+        27
+      ],
+      "total_rms_defect_J": 0.0008737616020075784,
+      "external_work_abs_sum_J": [
+        0.020890657713439918,
+        1.895133155764419e-05
+      ],
+      "aux_work_rms_J": [
+        9.324039208977574e-06,
+        1.2897992572006051e-05
+      ],
+      "y_constraint_rms_m": 1.2905962758539152e-06
+    },
+    "replay_unmetered": {
+      "verdict": "inconclusive_missing_port"
+    }
+  }
+}

@@ -6,9 +6,9 @@ Consider the original homogeneous scalar carrier in an isotropic three-spatial-d
 \[
  \delta g_{ij}=f(t,|k|)\delta_{ij}+b(t,|k|)k_i k_j .
 \]
-The coefficients may act on the mode's time history. Rotations about $k$ force the transverse block to be proportional to the identity and the transverse--longitudinal block to vanish. Consequently $\Pi\delta g\Pi-\Pi\,\mathrm{tr}(\Pi\delta g)/2=0$, with $\Pi=I-kk^T/|k|^2$. A linearly observable propagating helicity-two mode is impossible in this sector. In the third-edition inertial-bond extension, anisotropic perturbations of the link amplitudes can have a transverse trace-free projection. Linearizing the exact bond force about a uniform carrier instead gives $I\,\delta\ddot q_{ij}=0$, since the source contains $|U_i-U_j|^2$. These bond modes have no spatial restoring force or wave dispersion. A propagating shear degree of freedom requires both a tensor response and a propagating pole on this branch. The four-current cell below is one sufficient change. This argument concerns linear response about an isotropic branch. Finite cubic anisotropy, other phases and nonlinear composite excitations require their own tests.
+The coefficients may act on the mode's time history. Rotations about $k$ force the transverse block to be proportional to the identity and the transverse--longitudinal block to vanish. Consequently $\Pi\delta g\Pi-\Pi\,\mathrm{tr}(\Pi\delta g)/2=0$, with $\Pi=I-kk^T/|k|^2$. A linearly observable propagating helicity-two mode is impossible in this sector. In the \repo{research/archive/Unification-Theory-v3.pdf}{archived inertial-bond model}, anisotropic perturbations of the link amplitudes can have a transverse trace-free projection. Linearizing the exact bond force about a uniform carrier instead gives $I\,\delta\ddot q_{ij}=0$, since the source contains $|U_i-U_j|^2$. These bond modes have no spatial restoring force or wave dispersion. A propagating shear degree of freedom requires both a tensor response and a propagating pole on this branch. The four-current cell below is one sufficient change. This argument concerns linear response about an isotropic branch. Finite cubic anisotropy, other phases and nonlinear composite excitations require their own tests.
 
-There is a separate obstruction at finite carrier amplitude. For the cubic scalar-stiffness wave metric, $b=C^{1/4}$ and $d\tau=C^{3/4}dt$. At the reference beat minimum its comoving-normalized null Ricci contraction is $-\ddot C/(2 C^{5/2})=-0.05051069$ in model units. Positive Newton coupling to canonical matter gives a nonnegative null stress there. Both facts persist at arbitrarily small lattice spacing. This excludes that assignment of the beat metric to the Einstein geometry. The supplied \emph{Anchored Information and Emergent Geometry}, Sections 6--7, selects and lifts an action within a two-Killing symmetry sector using independent variations and calibration. Its sector assumptions do not supply a missing tensor pole for the original carrier.
+There is a separate obstruction at finite carrier amplitude. For the cubic scalar-stiffness wave metric, $b=C^{1/4}$ and $d\tau=C^{3/4}dt$. At the reference beat minimum its comoving-normalized null Ricci contraction is $-\ddot C/(2 C^{5/2})=-0.05051069$ in model units. Positive Newton coupling to canonical matter gives a nonnegative null stress there. Both facts persist at arbitrarily small lattice spacing. This excludes that assignment of the beat metric to the Einstein geometry. The \repo{research/archive/Anchored-Information-and-Emergent-Geometry.pdf}{archived derivation, Sections 6--7}, uses independent variations and calibration to select and lift an action in a two-Killing symmetry sector. Its sector assumptions do not supply a missing tensor pole for the original carrier.
 
 \subsection{A polynomial microscopic constitutive law}
 Take a four-indexed lattice with independent torsion-free transport coefficients. Let $K_{\mu\nu}$ denote the symmetric site input $R^h_{(\mu\nu)}-\kappa\sum_A D_\mu\phi_A D_\nu\phi_A$, using centered differences in the affine stencil. Give each cell four independent directed amplitudes $J^\mu{}_a$, one per internal channel, and a signed quadratic form $\eta=\mathrm{diag}(-1,1,1,1)$. In this section $\lambda$ is the cell-volume coefficient, independent of the oscillator spring coefficient of the same name. Define $P=J\eta J^T$ and the oriented contact volume $q=\det J$. Both are polynomials of the amplitudes. On the oriented branch $q>0$, take the local density
@@ -25,7 +25,7 @@ Free cell variation gives $KJ\eta=\lambda\,\mathrm{cof}(J)$. Left multiplication
  L_* =\frac{\sqrt{|\det K|}}{\lambda}.
  \label{eq:uderived}
 \end{equation}
-All $K$ of signature $(-,+,+,+)$ occur. write $K=S^T\eta S$, $\det S>0$, and set $J=\sqrt{\det S/\lambda}\,S^{-1}$. Local internal Lorentz rotations give the same $P$. Fewer than four channel vectors cannot give a rank-four response within this factorization. At $q=0$ the elimination fails; $J=0$ is itself stationary. Invertibility, branch preparation and the negative internal channel carry physical assumptions.
+All $K$ of signature $(-,+,+,+)$ occur. Write $K=S^T\eta S$, $\det S>0$, and set $J=\sqrt{\det S/\lambda}\,S^{-1}$. Local internal Lorentz rotations give the same $P$. Fewer than four channel vectors cannot give a rank-four response within this factorization. At $q=0$ the elimination fails; $J=0$ is itself stationary. Invertibility, branch preparation and the negative internal channel carry physical assumptions.
 
 Multiply (\ref{eq:ucell}) by $1/\kappa$ and sum with the coordinate cell volume $h^4$. Choosing $\lambda=\Lambda+\kappa V(\phi)>0$ gives the affine scalar action exactly after elimination. For an additional Abelian gauge field with field strength $F$, set $f=J^TFJ$. Add six independent antisymmetric amplitudes $B_{ab}$ and the polynomial
 \[
@@ -37,7 +37,17 @@ This construction derives the determinant from a specified polynomial contact an
 
 \subsection{Uniqueness, response measurements and finite-rate corrections}
 
-A stationary cell law with a single-valued effective density $W(K)$, no other spacetime tensors and the covariance $W(S^TKS)=(\det S) W(K)$ must give $W(K)=W(\eta)\sqrt{|\det K|}$ on its Lorentzian orbit. This follows immediately by setting $K=S^T\eta S$. The result allows independent scalar couplings in $W(\eta)$ and does not select the microscopic law or the definition of $K$. Infinitesimal congruences give the measurable identity $2W_K K=W I$. In (\ref{eq:ucell}), stationarity gives $2W_K=P$ by differentiation with respect to the applied $K$. A normalization-independent test is
+A stationary cell law with a single-valued effective density $W(K)$, no other spacetime tensors and the covariance $W(S^TKS)=(\det S) W(K)$ must give $W(K)=W(\eta)\sqrt{|\det K|}$ on its Lorentzian orbit. This follows immediately by setting $K=S^T\eta S$. The result allows independent scalar couplings in $W(\eta)$ and does not select the microscopic law or the definition of $K$. Choose a fixed matrix $H$ and let $S(s)=e^{sH}$. The anchor $a$ fixes the internal form, coupling and oriented branch. The reversible operation on the pair of cell inputs and currents is a basis change:
+\[
+ \LV_a^{[H]}(s)(K,J)=
+ \bigl(S(s)^T K S(s),\ e^{s\operatorname{tr}(H)/2}S(s)^{-1}J\bigr).
+\]
+The infinitesimal changes are $H^TK+KH$ and $[(\operatorname{tr}H)I/2-H]J$. Differentiating the density transformation at $s=0$ yields
+\[
+ 2\operatorname{tr}(W_K K H)=W\operatorname{tr}H
+ \qquad\text{for every }H,\qquad 2W_K K=W I .
+\]
+This identity compares measured responses to varied inputs; the parameter $s$ labels bases. In (\ref{eq:ucell}), stationarity gives $2W_K=P$ by differentiation with respect to the applied $K$. A normalization-independent test is
 \[
  \mathcal D=\frac{\|PK-I\,\mathrm{tr}(PK)/4\|_F}{\|PK\|_F}.
 \]

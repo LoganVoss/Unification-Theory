@@ -1,24 +1,57 @@
-# The illustrated LV operator
+# LV operator · copy and use
 
-The two letters come from the final chalkboard illustration in the supplied second version of *Anchored Information and Emergent Geometry* (4 December 2026). The source image is 1536 × 1024 pixels. This encoding preserves the capital L's upper and lower flourishes, its enclosed counter, the flared foot, both ends of the V, and the space between the letters.
+| Use | Copy | Encoding |
+|---|---|---|
+| Manuscript symbol, with the LV Manuscript font | **** | One private-use character, U+E000. [Copy the exact character from LV.txt](LV.txt). |
+| Portable plain text or Markdown | **ℒ𝒱** | Two Unicode script capitals, U+2112 and U+1D4B1. |
+| ASCII or a keyboard with standard ligatures enabled | **LV** | U+004C and U+0056. |
+| TeX math | `\LV` | Load the supplied macro package. |
 
-Select **LV Manuscript** and type **LV**. An OpenType standard ligature maps this pair to the operator. The same design is available directly at Unicode private-use U+E000. Both character outlines keep their original positions when ligatures are disabled. The font contains these characters, one space and the operator. Normal text should use the surrounding manuscript font.
+A blank box in the first row means that the viewer lacks a font for U+E000. The portable spelling works wherever the reader's fonts include both script capitals. Copying a ligature typed as two letters generally retains those two underlying characters. Use [LV.txt](LV.txt) when software requires one code point.
 
-The vector PDF and SVG use the same quadratic boundaries as the font. The PDF is suitable for LaTeX; scale it to 0.848 em in height and lower it by 0.080 em to reproduce the font's design size and baseline. The PNG has a transparent background. The facsimile PNG retains the chalk texture with the board removed. The source comparison aligns the crop, overlaid edge and printable outline. A second specimen shows the installed font at five raster sizes.
+## Read an equation
 
-## Trace and verification
+`ℒ𝒱_a(s)x` applies a specified reversible operation for parameter value *s* to state *x*, keeping reference *a* fixed. Identify the state, reference, and generator or control before evaluating it. The operation can be a time evolution, a calibrated change of preparation, or a change of basis.
 
-The lossless grayscale crop covers the half-open rectangle x = 922–1218, y = 301–513 in the native source. Its SHA-256 over raw grayscale pixels is recorded in `verification.json`. Broad selection polygons exclude the adjacent exponent, subscript, argument and ellipse. Local contrast, connected-component filtering and a subpixel quadratic approximation determine the outlines. The two letters use one shared coordinate transform. Stroke widths, relative position and spacing received no manual redesign. Paper grain and isolated chalk holes are consolidated for small type. The source crop remains available when the original tonal detail is required.
+| Expression in plain text | Meaning |
+|---|---|
+| `ℒ𝒱_a(0)x = x` | Zero parameter gives the identity. |
+| `ℒ𝒱_a(−s) ℒ𝒱_a(s)x = x` | The inverse restores the anchored state. |
+| `(ℒ𝒱_E^Σ)^n z` | On the two-sided return domain at fixed energy *E*, advance *z* by *n* upward probe crossings. |
+| `D(ℒ𝒱_a(s)x)` | Read detector *D* after advancing the state. An autonomous detector evolution requires the fiber criterion. |
 
-At the source resolution the TrueType glyph has 0.991 intersection-over-union with the selected one-color silhouette, and the rendered vector PDF has 0.995. The font covers 99.9% of the high-contrast pixels inside the two selection gates. The minimum distance of selected pixel centers between the letters is 6 native pixels. These metrics concern the geometric outline. The lossless source crop and texture facsimile preserve the distinct tonal records.
+The manuscript derives the detector criterion and the signed work per crossing. [Anchored evolution](../foundations/anchors.tex) · [Return-area theorem](../area/chapter.tex).
 
-Rebuild with Python 3, NumPy, SciPy, Pillow, contourpy, fontTools, ReportLab and pypdfium2. Running `python draw.py` uses the accompanying crop and verifies its pixel checksum. The optional `--source` accepts the original image or the companion PDF with its embedded image; the PDF path additionally uses pypdf. The optional `--out` selects a destination directory. The script independently rasterizes the output font and PDF and checks the source alignment, including literal L followed by V.
+## Use the font in a document
 
+Download [LV-Manuscript.ttf](LV-Manuscript.ttf). On macOS open the file in Font Book and select **Install**. On Windows open the font and select **Install**. On Linux install it with your font manager or copy it to `~/.local/share/fonts/` and refresh the font cache. In the editor, select **LV Manuscript** for just the symbol and paste ****. You can also type **LV** or **ℒ𝒱** in this font. Its OpenType standard ligature produces the same outline. Use the document's regular typeface for indices, arguments and surrounding text. [Actual-size specimen at 13–58 pixels](inline-sizes.png).
 
-For LaTeX, place [lv-notation.sty](lv-notation.sty) and [lv.pdf](lv.pdf) beside the document, then load the package. The anchor, iteration and argument are ordinary mathematical notation.
+## Typeset copyable mathematics
+
+Put [lv-notation.sty](lv-notation.sty), [LV-Manuscript.ttf](LV-Manuscript.ttf), and [lv.pdf](lv.pdf) beside the TeX document. This example compiles with Tectonic or XeLaTeX. Both load the font by filename. The package scales the mark for inline text, displayed equations, subscripts and nested subscripts.
 
 ```tex
+\documentclass{article}
 \usepackage{lv-notation}
-% In math mode
-\[ \LV_a^{\,n}(x) = U_a^n(x) \]
+\begin{document}
+The detector reads $D(\LV_a(s)x)$.
+\[
+  \LV_a(-s)\,\LV_a(s)x=x,\qquad
+  (\LV_E^{\Sigma})^{n}z .
+\]
+\end{document}
 ```
+
+On pdfLaTeX the package uses the vector PDF with the accessible text `LV`. For the single U+E000 character in extraction from a Tectonic PDF, compile with the font, then add its Unicode character map. From the repository root, with the original Tectonic output at `build/manuscript.pdf`, run
+
+```sh
+python research/unified/notation/embed_unicode.py build/manuscript.pdf build/manuscript-copyable.pdf
+```
+
+The mapping tool uses fontTools, pypdf and pypdfium2. It checks each page's extracted operator count with two readers before writing the requested output. It requires the embedded LV font and its accessibility spans. [Unicode mapping script](embed_unicode.py) · [Repository build instructions](../../../REPRODUCE.md).
+
+## Source and verification
+
+The outline follows the two letters in the author's archived chalkboard illustration. The 1536 × 1024 source was cropped at x = 922–1218 and y = 301–513 with the upper bounds excluded. The upper and lower flourishes and the space between the letters share one coordinate transformation. The TrueType outline has 0.991 intersection-over-union with the selected silhouette, and the vector PDF has 0.995. Both typed spellings render identically to the direct glyph in the font regression. [Source comparison](comparison.png) · [Texture facsimile](lv-facsimile.png) · [Verification data](verification.json).
+
+From this directory, `python draw.py` rebuilds the font and specimens from the checksum-verified crop using NumPy, SciPy, Pillow, contourpy, fontTools, ReportLab and pypdfium2. The optional `--out` argument selects a separate output directory. [Drawing and verification script](draw.py).

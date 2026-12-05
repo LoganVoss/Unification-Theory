@@ -1,0 +1,15 @@
+{
+  "classification": "Proposed conditional calibration-error half-widths, uniform within bounds; not measured specifications.",
+  "position_fraction": 0.0025,
+  "position_offset_m": 0.000004,
+  "y_fraction": 0.005,
+  "y_offset_m": 0.000003,
+  "port_fraction": 0.003,
+  "port_offset_N": 0.00020,
+  "stiffness_fraction": 0.005,
+  "coupling_fraction": 0.02,
+  "drag_fraction": 0.08,
+  "residual_sensor_skew_s": 0.0005,
+  "white_position_sd_m": [0.000004,0.000004,0.000003],
+  "white_port_sd_N": 0.00020
+}

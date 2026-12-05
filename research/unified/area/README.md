@@ -1,0 +1,7 @@
+# Work between crossings
+
+At two probe zeros the interaction energy vanishes. For the spring potential g X² W² / 2, close the measured path in (X²,W²) along W² = 0. The work into the probe equals −g/2 times the oriented area. Clockwise loops deliver energy to the probe. The carrier supplies the opposite amount for a reciprocal isolated pair. The article proves the identity and gives a sampled-polygon error bound.
+
+Run `python research/unified/area/check.py` at the repository root. Outputs include [every evaluated interval](returns.csv), [normalized discrepancies](results.json) and the [signed-area comparison](return-work.pdf). The inputs are the unchanged intact and deleted numerical stripes from the earlier archive and the nominal engineering simulation. None of the three records is a hardware release. The earlier stripe uses dimensionless unit mass. The apparatus calculation uses SI throughout and the figure converts to cm² and mJ.
+
+For reproducibility, positive-slope cubic-spline zeros define returns. The archived inputs use the recorded momenta for endpoint speeds. The 250 Hz design run uses centered 21-point quartic Savitzky–Golay filters for positions, velocities and follower acceleration and discards the first and last ten samples. Its nuisance coefficients come from the separate static, drag and instrument calibration records. Both bare energies, signed corrections, times and area appear in each released row. The analytic orientation check on a prescribed harmonic loop is independent of these recordings.

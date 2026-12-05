@@ -5,3 +5,4 @@ pdfplumber==0.11.9
 pypdf==6.21.4
 pypdfium2==5.13.0
 reportlab==4.4.9
+PyMuPDF==2.2
