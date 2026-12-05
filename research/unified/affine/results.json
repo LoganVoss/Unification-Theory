@@ -1,0 +1,44 @@
+{
+  "static": {
+    "cells": 48,
+    "raw_max_scaled_action_error": 4.440892098500626e-16,
+    "raw_max_relative_density_error": 7.889422205432134e-14,
+    "raw_max_ward": 8.79133569112431e-14,
+    "scaffold_ward_range": [
+      0.01729060527881914,
+      0.07141822275138215
+    ]
+  },
+  "dynamic": {
+    "raw_hessian_eigenvalues": [
+      -2.0,
+      -1.0000000000000004,
+      -1.0,
+      -0.9999999999999994,
+      1.0,
+      1.0,
+      1.0,
+      1.9999999999999998,
+      2.0,
+      2.0
+    ],
+    "stabilized_hessian_eigenvalues": [
+      -10.0,
+      -6.000000000000002,
+      -6.0,
+      -5.999999999999998,
+      -3.0000000000000004,
+      -3.0,
+      -2.9999999999999996,
+      -1.0000000000000002,
+      -1.0,
+      -0.9999999999999998
+    ],
+    "max_error_vs_predicted_gain": 4.537820563754735e-09
+  },
+  "Maxwell": {
+    "max_density_discrepancy": 1.1102230246251565e-14,
+    "small_field_response_order": 1.9992734894453952
+  },
+  "max_scalar_tt_projection": 3.109789262126746e-16
+}

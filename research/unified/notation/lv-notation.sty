@@ -1,0 +1,8 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{lv-notation}[2026/12/04 Chalkboard LV anchored evolution operator]
+\RequirePackage{graphicx}
+\RequirePackage{accsupp}
+\providecommand{\LVgraphic}{lv.pdf}
+\newcommand{\lvmarksize}[2]{\raisebox{-#2}{\includegraphics[height=#1]{\LVgraphic}}}
+\DeclareRobustCommand{\LV}{\mathord{\BeginAccSupp{method=escape,ActualText={LV}}\mathchoice{\lvmarksize{.848em}{.080em}}{\lvmarksize{.848em}{.080em}}{\lvmarksize{.635em}{.060em}}{\lvmarksize{.50em}{.047em}}\EndAccSupp{}}}
+\endinput

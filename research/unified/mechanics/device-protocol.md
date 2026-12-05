@@ -1,0 +1,18 @@
+# Physical test of a reciprocal midpoint spring
+
+This protocol is for a future device. The quarter-wave plate comparison, silicon ringdowns and digital-emulator results already reported in the paper are retrospective or separately dated as stated in their records. The protocol tests a different prediction on new data.
+
+## Force measurements
+
+Measure both signed real endpoint displacements and velocities on one clock. Measure masses, readout gains, offsets, cross-talk, phase lag, isolated-site forces and environmental work on separate calibration runs. Record calibration uncertainty in the same physical units used for the test. Transform to the midpoint and differential coordinates with the conjugate forces computed by virtual work. Use an actuator with measured work during preparation and record its switch-off. Record any active tracking feedback and its possible residual actuation.
+
+On a quasistatic grid use both carrier and probe signs at three nonzero probe widths and two carrier amplitudes. Freeze the grid, sampling clock, analysis window, noise model, coupling coefficients, phase convention and exclusion criteria before release. Estimate the four parity coefficients in the article from the first two widths. Hold out the third width and larger carrier amplitude. Record both channels on each trial. Repeated acquisition of one deterministic signal estimates readout noise only.
+
+## Falsification
+
+1. **Reciprocity.** Independently estimated force derivatives must satisfy the mixed-partial condition through the calibrated response range. With a bounded error δ on each force component, counterclockwise work around a quasistatic rectangle must satisfy `|W_loop| ≤ δ × perimeter + quadrature allowance` for a conservative force. Apply individual declared bounds or simultaneous confidence bands across rectangles. Change traversal direction and speed to distinguish memory and drag.
+2. **Amplitude law.** In the quartic-only model, the two estimated quartic coefficients must agree and remain constant across the held-out grid. A sextic potential adds terms proportional to squared probe width, with a two-to-one slope ratio in the force projections. A residual beyond the propagated input, calibration and discretization bound rejects the stated force model. A baseline-only control and an initially dark probe test ordinary linear leakage.
+3. **Metric modulation.** Use a training wavelength and two quadratures to estimate the spring modulation. Freeze the numerical predictions for a distinct wavelength, the circular-carrier control, and a mirror launch. Compare the observed time series against the frozen errors and constant-stiffness comparator. Exact dimensions and times must be specified for the built device. The numerical ring study has a separate public forecast record.
+4. **Energy transfer.** Assign the interaction potential to the probe throughout. For every predeclared interval retain the carrier loss, probe gain, drive work and dissipative loss on the same launches. Check both the predicted signed exchange and the total balance against independent uncertainties. A reproducible total residual exceeding that combined bound rejects closed-system accounting under the adopted model. A resolved reversal in both channels with incorrect phase dependence rejects the proposed current even when the total closes.
+
+A device unable to resolve the anticipated exchange above its independently measured uncertainty gives an inconclusive result. Archive all runs, gains, time columns, calibration fits and complete frozen predictions when testing the device. No physical results from this protocol are available in this release.

@@ -1,0 +1,48 @@
+{
+  "linear": {
+    "low_drive_fitted_parameters": [
+      [
+        -89.29976668161811
+      ],
+      [
+        -88.34393670335595
+      ]
+    ],
+    "drives_mV": {
+      "5": {
+        "amplitude_nrmse": 0.049438489348460055,
+        "complex_waveform_nrmse": 0.10244765694350037,
+        "independent_damped_amplitude_nrmse": 0.1078695733485911
+      },
+      "20": {
+        "amplitude_nrmse": 0.11338586871921959,
+        "complex_waveform_nrmse": 1.5025087812258304,
+        "independent_damped_amplitude_nrmse": 0.1535281605861824
+      }
+    }
+  },
+  "onsite_duffing": {
+    "low_drive_fitted_parameters": [
+      [
+        -95.17766839861795,
+        46771.2488551548
+      ],
+      [
+        -93.41290020252124,
+        25078.427499365134
+      ]
+    ],
+    "drives_mV": {
+      "5": {
+        "amplitude_nrmse": 0.051225166407334946,
+        "complex_waveform_nrmse": 0.058879891574110214,
+        "independent_damped_amplitude_nrmse": 0.1078695733485911
+      },
+      "20": {
+        "amplitude_nrmse": 0.11749265002454193,
+        "complex_waveform_nrmse": 0.635786093548323,
+        "independent_damped_amplitude_nrmse": 0.1535281605861824
+      }
+    }
+  }
+}

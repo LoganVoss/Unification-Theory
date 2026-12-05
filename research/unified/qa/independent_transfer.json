@@ -1,0 +1,44 @@
+{
+  "source_sha256": "a0bee883c8883904b8a7f88375d27239aec4fcecf424dc4dafce8d9ffea118fa",
+  "crc_verified_members": 41,
+  "paired_samples": 800000,
+  "independent_split_hz": 9.438530549154738,
+  "independent_gain": 1.1975885360273464,
+  "independent_bath_hz": [
+    1.4828227192443593,
+    1.512014574116698
+  ],
+  "calibration_convention": "Check alternative spectral fit, then freeze published calibration to compare estimators.",
+  "complex_phasors": 1600,
+  "max_phasor_error_V": 1.7439232700455008e-16,
+  "max_block_time_error_s": 0.0,
+  "current_windows": 34,
+  "drive_mV": {
+    "5": {
+      "linear_differential_nrmse": 0.06156320264149672,
+      "quartic_signed_fit_differential_nrmse": 0.3570122210650002,
+      "both_signs_agree": 16,
+      "cumulative_total_defect": -0.05560650824571434,
+      "max_normalized_window_difference": 1.4328815911568427e-15
+    },
+    "20": {
+      "linear_differential_nrmse": 0.044662688218577724,
+      "quartic_signed_fit_differential_nrmse": 6.435585036525625,
+      "both_signs_agree": 17,
+      "cumulative_total_defect": -0.08018383599626865,
+      "max_normalized_window_difference": 2.7755575615628914e-15
+    }
+  },
+  "free_20mV_rollout": {
+    "linear": {
+      "amplitude_nrmse": 0.11338586880377986,
+      "complex_waveform_nrmse": 1.50250878138582,
+      "max_difference_from_release": 1.5998957714202788e-10
+    },
+    "onsite_duffing": {
+      "amplitude_nrmse": 0.11749265006240991,
+      "complex_waveform_nrmse": 0.6357860936309447,
+      "max_difference_from_release": 8.262168726957952e-11
+    }
+  }
+}

@@ -1,0 +1,53 @@
+\subsection{A phase-resolved transfer test on two physical resonators}
+\label{sec:unified-paired-transfer}
+
+Does the energy lost by one resonator arrive at the other with the phase and sign predicted by a specified coupling? Zhang et al. released two capacitively sensed silicon resonators from feedback-maintained oscillation, leaving the tracking loop active as the actuation was switched off. Their source workbook contains paired signed voltage samples before and after release. The two columns in each run share a 1 MHz sampling grid with a measured maximum timing offset of 0.30 ns. We analyzed the first 400,000 pairs of each of the 5 and 20 mV initial-drive records in Figure 3a,d. Each pair measures both devices during the same transient. These are two drive settings; individual time bins do not constitute experimental replicates. \href{https://doi.org/10.1038/s41467-025-59292-2}{Zhang et al., \emph{Nature Communications} (2025)}; \href{https://doi.org/10.6084/m9.figshare.28714484.v1}{experimental source data}.
+
+\paragraph{Independent calibration.}
+On the source's undriven Figure 1c spectra, a simultaneous two-Lorentzian fit to the voltage power spectra, with separate affine noise backgrounds and shared centers and widths, gives a normal-mode split $\Delta f=9.439$ Hz. The authors report $9.6$ Hz. We use the symmetric splitting as the weak-link coefficient. Deep-detuning ringdowns from a separate low-drive sweep (Figure 4a,b, $-4.5$ V) give amplitude damping rates $\gamma_1=1.483$ and $\gamma_2=1.512$ Hz, fitting $A_i\propto\exp(-2\pi\gamma_i t)$ between 40 and 5 percent of the initial amplitude. Energy decays twice as fast in the exponent.
+
+The two mass-normalized normal modes have orthogonal eigenvectors in the conservative linear limit. If voltage sensitivities are constant, peaks are resolved and modal noise adds incoherently, the geometric product of their two channel-amplitude ratios cancels the mode mixing angle. With $H_{ik}$ the fitted spectral power height in readout $i$ at mode $k$, the resulting relative amplitude conversion for readout 2 is $r=(H_{11}H_{12}/H_{21}H_{22})^{1/4}=1.198$. Thermal and electrical noise both enter these spectra. This calibration is conditional on the noise and transduction model. It fixes a relative energy scale. Absolute effective masses and displacement gains would be needed to quote joules. We also report sensitivity to unit relative gain and to a near-symmetric sweep endpoint ratio of 0.931.
+
+\paragraph{Signed current from the measured phase.}
+In disjoint 1 ms blocks fit each voltage to the real part of $z_i e^{2\pi i f_*t}$ plus a constant at $f_*=122727$ Hz. The analysis frequency is a common phase reference. Pre-switch slopes measured over 5--25 ms correspond to 122708.9 and 122722.3 Hz for the two drives. A common frequency offset cancels from relative phase. Multiply the second phasor by $r$. Write $U_i=|z_i|^2$. These near-resonant energy proxies are proportional to mass-normalized squared velocity or displacement after a common change of units. The absolute constant cancels. For a weak mechanical spring $k_c(x_1-x_2)^2/2$, cycle-averaging $k_c\dot x_1x_2$ yields the current into resonator 1. Using the independently measured splitting gives
+\[
+ J_L=2\pi\Delta f\,\mathrm{Im}(z_2\bar z_1),\qquad
+ B_i[u,v]=U_i(v)-U_i(u)+4\pi\gamma_i\int_u^v U_i\,dt .
+\]
+To leading order in fractional detuning and weak coupling, $B_1=\int J_L\,dt$ and $B_2=-\int J_L\,dt$. The reported coupling-to-carrier frequency ratio is below $8\times10^{-5}$. We use seventeen contiguous 10 ms bins from about 45.5 to 215.5 ms after record start, following the visible release near 40 ms. We compare $D=(B_1-B_2)/2$ with the integrated current and independently retain the closure residual $B_1+B_2$. The phase observable and balance are computed from the same ADC data. This tests a constitutive law against two different reductions of a physical record.
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Measured or predicted quantity & 5 mV & 20 mV\\
+\midrule
+Bins agreeing in both signs ($/17$) & 16 & 17\\
+Reversals in $D$ / in the phase prediction & 3 / 3 & 4 / 4\\
+Relative RMS error on $D$ & 6.16\% & 4.47\%\\
+Relative RMS error on both ledgers jointly & 20.5\% & 25.0\%\\
+Accumulated closure residual / initial energy & $-5.56\%$ & $-8.02\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both nominal cumulative residuals are negative. In the 27 combinations of three gain choices, three damping choices and relative phase offsets $0,\pm0.05$ rad, at least 15 of 17 bins agree in both signs on each run. Differential relative RMS error ranges from 5.6 to 34.4 percent at 5 mV and from 3.3 to 31.1 percent at 20 mV. The nominal balance describes transfer reversals more accurately than it closes the separate energy budgets. These sensitivity ranges are deterministic, with no experimental coverage probability attached.
+
+\paragraph{Testing the midpoint term itself.}
+Cycle-averaging $-q_1q_2^2\dot q_1$ for two near-degenerate real coordinates gives a current with phase dependence $-\sin(2\phi)$, where $\phi=\arg(z_2\bar z_1)$. Thus define $Q=-\int\mathrm{Im}[(z_2\bar z_1)^2]\,dt$ on each bin. A pure quartic competitor $bQ$, allowing either sign, fitted on the 5 mV run gives relative error 35.7 percent there and 644 percent on the 20 mV run when the same coefficient is used in volts before normalization. The change of drive exposes the much steeper amplitude scaling of this term. Self-Duffing stiffness changes the measured phase, and can coexist with a primarily linear transfer current.
+
+The real restriction of the proposed midpoint bond expands as
+\[
+ V_{12}=\frac{c_0^2}{2a^2}(q_2-q_1)^2+
+ \frac{\lambda}{8a^2}(q_1^4+q_2^4-2q_1^2q_2^2).
+\]
+In these site coordinates its cross-quartic coefficient has sign $b\le0$ for $\lambda\ge0$; the positive $X^2W^2$ expression applies in midpoint and difference coordinates. Adding an unrestricted $bQ$ to the calibrated linear current and fitting $b$ on the lower drive moves the high-drive error from 4.47 to 5.75 percent. The sign-constrained site model selects $b=0$. At the nominal calibration, imposing a retrospective 10 percent tolerance on the high-drive differential error permits a site-sign correction no larger than 6.41 percent of the linear current's RMS, since $\|D-L-bQ\|^2$ is an explicit quadratic in $b$. This is a conditional model-compatibility bound, sensitive to gain, damping, phase and coupling calibration. It does not set a microscopic limit on $\lambda$ across other devices.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=.96\linewidth]{research/unified/transfer/transfer.png}
+\caption{Two physical ringdowns. The upper row compares the signed energy balances with the current inferred from the simultaneously measured relative phase. The lower row compares linear and quartic current laws. The pure quartic coefficient was fit at 5 mV and transferred unchanged to 20 mV. Each row uses the same voltage-to-energy conversion. This new analysis uses numerical data from Zhang et al., Figshare (2025), licensed CC BY 4.0.}
+\label{fig:unified-paired-transfer}
+\end{figure}
+
+\paragraph{Forecasting without the later measured phase.}
+For a stronger cross-drive test, fit $\dot z_i=(-2\pi\gamma_i+i\delta_i+i\eta_i|z_i|^2)z_i-i\pi\Delta f\,z_j$ on the 5 mV ringdown using weak integrals in 5 ms bins. The linear model fixes $\eta_i=0$; the Duffing model also fits $\eta_i$. Initialize each model once at 45.5 ms in the 20 mV record and integrate for 170 ms with no later test inputs. Two-channel amplitude NRMSE is 11.3 percent (linear), 11.7 percent (Duffing), or 15.4 percent for independent exponentially damped amplitudes. Complex-phasor NRMSE is 150 percent and 63.6 percent in the two coupled models. The lower current error uses the observed relative phase throughout the ringdown. An autonomous high-precision waveform forecast remains open.
+
+The paired hardware data resolve the direction and timing of transfer. They favor the source device's mechanical spring over a dominant cross-quartic current in its measured coordinates. A fabricated midpoint coupler with separately calibrated common and differential forces would be needed to test the specific beat-metric implementation. Signed transfer alone cannot identify that mechanism.

@@ -1,0 +1,80 @@
+\section{From field representation to constitutive measurements}
+\label{sec:fields}
+\subsection{A local Maxwell potential written in Gaussian variables}
+For a centered pure Gaussian in canonical coordinate $q$, write
+\[
+ \psi_{u,v}(q)=\left(\frac{v}{\pi\hbar}\right)^{1/4}
+  e^{-(v-iu)q^2/(2\hbar)},\qquad
+ M=\frac{2\,\mathrm{Cov}(q,\pi)}{\hbar}
+   =\frac{1}{v}\begin{pmatrix}1&u\\u&u^2+v^2\end{pmatrix},\quad v>0 .
+\]
+Here $\mathrm{Cov}(q,\pi)$ denotes the full symmetrized covariance matrix. Measuring $M$ determines $v=1/M_{11}$ and $u=M_{12}/M_{11}$. Integration of the Gaussian overlap gives squared fidelity $2/\sqrt{\det(M+N)}$ for a second such state with covariance $N$. The quantum geometric tensor gives the positive line element $(du^2+dv^2)/(8v^2)$ and connection $i\langle\psi|d\psi\rangle=-du/(4v)$. The latter follows directly from $\langle q^2\rangle=\hbar/(2v)$.
+
+\begin{proposition}[Independent field variations]
+On a relatively compact four-coordinate patch let $A=\sum a_I du^I$. Set $p_I=C_I-a_I>0$ with fixed $C_I>\sup a_I$ and give each of four product Gaussian factors width $v_I=(4p_I)^{-1}$. Then its Berry curvature is $F=dA$, including where $F$ changes rank. Stationarity of the Maxwell action in all four widths, with the reference coframe fixed, is equivalent to $\nabla_\mu F^{\mu\nu}=0$.
+\end{proposition}
+\begin{proof}
+The four connections add to $-\sum p_Idu^I=A-d(\sum C_Iu^I)$. Every compactly supported one-form variation is $-\sum \delta p_Idu^I$ in the reference coframe. The first variation of $-\int\sqrt{-g}F^2/(4e^2)$ therefore tests each component of the Maxwell residual. Positivity of each width is open under sufficiently small variations. The identity $dF=0$ follows by differentiation.
+\end{proof}
+One Gaussian gives a decomposable curvature with $F\wedge F=0$. Four factors supply a local redundant preparation dictionary that also covers non-null fields. It requires a coframe and a supplied field action. The positive metric on the parameter family measures state distinguishability. The Lorentzian metric that transports this field is a different tensor.
+
+\subsection{An independent test of the Einstein action in a symmetry sector}
+For a block metric $g=h\oplus\rho M$, let $h$ be a Lorentzian two-metric, $\rho>0$, $M$ positive symmetric with $\det M=1$, and $J_a=M^{-1}\partial_a M$. Assume two commuting spacelike Killing directions and orthogonal transitivity. The integrability of their orthogonal two-planes gives the local block decomposition in adapted coordinates. Among second-order parity-even actions with reduced density
+\[
+  \sqrt{-h}\left[F(\rho)R_h+U(\rho)(\nabla\rho)^2
+  -\tfrac14 W(\rho)\operatorname{tr}(J_a J^a)+V(\rho)\right],
+\]
+allow also the parity-odd pullback $2k(\rho)e^P dP\wedge dQ$, where $P,Q$ are shape coordinates with shape line element $dP^2+e^{2P}dQ^2$. Calibrate on flat spacetime $-dt^2+dr^2+t^2dz^2+r^2d\varphi^2$. It samples every $\rho=tr>0$ with $P=\log(t/r), Q=0$.
+
+\begin{proposition}[Single-chart calibration]
+If that flat chart is stationary under all compactly supported variations in this class, then $F=\alpha\rho+\beta$, $U=\alpha/(2\rho)$, $W=\alpha\rho$, $V=0$, and $k$ is constant. Positive shape kinetic energy fixes $\alpha>0$.
+\end{proposition}
+\begin{proof}
+The difference of the two diagonal metric variations gives $V(\rho)=F''(\rho)(t^2-r^2)$. At $(t,r)=(\sqrt\rho,\sqrt\rho)$ it forces $V=0$, while $(2\sqrt\rho,\sqrt\rho/2)$ forces $F''=0$. A diagonal and the mixed metric equation give $W=2\rho^2U$ and $W=\rho F'$. Variation of $Q$ gives $-4(t/r)k'(\rho)=0$. Conversely, the even density with these coefficients equals the reduced Einstein density up to the two-dimensional Euler term and a divergence. Indeed
+\[
+ \sqrt{-g}R_g=\sqrt{-h}\left[\rho R_h+\frac{(\nabla\rho)^2}{2\rho}
+     -\frac{\rho}{4}\operatorname{tr}(J_aJ^a)\right]
+     -2\partial_a(\sqrt{-h}\nabla^a\rho).
+\]
+The odd term with constant coefficient is exact. Flat space consequently solves the reduced equations.
+\end{proof}
+A term $R_g^2$ also has vanishing first variation on flat space. The selection therefore has power only within the stated action class. It furnishes an independent check on the Einstein term obtained from cell currents. It uses a different set of physical inputs.
+
+\subsection{Reading polarization and retaining a wave phase}
+For a null Maxwell plane wave use $ds^2=-2du\,dv+d\mathbf x^2+\mathbf x^TK(u)\mathbf x\,du^2$ and $F=du\wedge \mathbf E\cdot d\mathbf x$. Einstein--Maxwell equations require $Q=R_{uu}=-\mathrm{tr}\,K=\kappa|\mathbf E|^2/e^2$. Traceless gravitational data are freely specifiable. Polarizations on an entire circle give the same $Q$. Repeat the preparation with phase-calibrated fields $\mathbf E\pm r_j$. The differences give
+\[
+ Q_{+j}-Q_{-j}=4\kappa\,r_j^T\mathbf E/e^2 .
+\]
+Two independent reference directions recover the signed field. The contrast is a comparison of different exact source geometries. Identifying the matter as electromagnetic still requires control over what the reference apparatus prepares. Two independent scalar gradients can have the same null stress.
+
+The transverse ray equation is $x''=Kx$. The symplectic transfer $S$ propagates $(x,x')$. When a point-source Jacobi matrix $B$ is invertible, $K=B''B^{-1}$. A full calibrated position--direction bundle instead gives $S'S^{-1}$ through conjugate points. The quadratic test-wave Hamiltonian lifts that ray flow continuously to the metaplectic group once the initial phase and its Weyl-ordered homogeneous quadratic Hamiltonian have been set. A scalar Hamiltonian offset adds an independent dynamical phase to an interferometer. The comparison below fixes that offset in both arms. For constant $K=-\Omega^2\operatorname{diag}(1,m^2)$, $m\in\{1,2\}$, the two oscillators return every ray to its initial state after $2\pi/\Omega$. The phase on $|n_1,n_2\rangle$ is $e^{-2\pi i[n_1+mn_2+(1+m)/2]}$. Thus the ray map is $\LV^{\rm ray}_a(T)=I$ in both cases, while the anchored wave operator is $\LV^{\rm wave}_a(T)=(-1)^{1+m}I$. An interferometer comparing a reference path reads that sign. Intensity on a single output arm loses it. \href{https://arxiv.org/abs/1502.03658}{Harte (2015)} and \href{https://doi.org/10.1103/PhysRevA.23.2533}{Bacry and Cadilhac (1981)}.
+\begin{figure}[htbp]\centering\includegraphics[width=.97\linewidth]{research/unified/foundations/observations.png}
+\caption{Exact model predictions. A passive curvature trace is constant while a null electromagnetic field rotates. Two signed reference differences resolve its direction (left). In the quadratic test-wave problem two paths end at the same classical transfer matrix and have different ground-state interference signs (right).}\end{figure}
+
+\subsection{An inverse for the action and its unavoidable ambiguity}
+In $S=\int\sqrt{-g}[aR+L(I,J)]$ fix $a>0$ and zero cosmological constant, with $I=F^2$, $J=F\star F$. In a product of two constant-curvature surfaces prepare $F=E\,\mathrm{vol}_L+B\,\mathrm{vol}_S$. The covariantly constant forms solve both electromagnetic equations. Put $D=E^2+B^2$, $C=L-JL_J$ and $P=L_I$. Here $I=2(B^2-E^2)$ and $J=-4EB$. Gravity gives
+\[
+ k_S=-\frac{C+4E^2P}{2a},\qquad k_L=-\frac{C-4B^2P}{2a}.
+\]
+These equations follow from $T_{\mu\nu}=Cg_{\mu\nu}-4PF_{\mu\alpha}F_\nu{}^\alpha$ and $G|_L=-k_Sg_L$, $G|_S=-k_Lg_S$. Their inverse for $D>0$ reads
+\[
+ P=\frac{a(k_L-k_S)}{2D},\qquad C=-\frac{2a(B^2k_S+E^2k_L)}{D}.
+\]
+With calibrated oriented frames, geodesic deviation of a metric-null bundle with components in both factors samples both curvatures. A neutral probe or independent calibration is necessary when nonlinear electromagnetism has its own optical cone.
+
+\begin{theorem}[Bulk action from an open response family]
+Identical two-curvature responses on a connected open invariant domain determine a $C^2$ derivative-free $L$ up to $\theta J$ for a constant $\theta$.
+\end{theorem}
+\begin{proof}
+For the difference $f$ between two actions, the inverse gives $f_I=0$ and $f-Jf_J=0$. Locally at $J\ne0$, $f=\theta J$ with constant $\theta$. All second derivatives vanish there and by continuity throughout the open domain. Connectedness makes the gradient constant. Substitution removes the additive constant. Continuity extends the identities over the origin when it is included. The term $\theta F\wedge F$ is locally exact, so it is invisible in these bulk responses.
+\end{proof}
+This theorem uses an open family of calibrated preparations. A finite collection of samples leaves infinitely many possible smooth actions. Numerically, 400 synthetic product backgrounds in a polynomial model recover $L_I=-0.25+0.14I+0.025J$ to roundoff. Twenty-four independently integrated Gaussian overlaps and the two optical endpoints are recorded alongside the action checks.
+
+\subsection{A quantum-state analogue}
+On the two-boson code $\{|20\rangle,|02\rangle\}$ write the populations as $p,1-p$ and the lower off-diagonal element as $\zeta/2$. For a one-body readout $Z=d\Gamma(F)$ every mean omits $\zeta$. In $Z^2$ the intermediate state $|11\rangle$ contributes $\langle20|Z^2|02\rangle=2F_{ab}^2$. Four calibrated phase preparations give $V_\theta=V_{\rm base}+2B^2\Re(e^{i\theta}\zeta)$ for real $B=F_{ab}\ne0$ and a common baseline. Choose the two mean channels so that $(F_y-F_x)_{aa}=\alpha$, $(F_y-F_x)_{bb}=-\alpha$, $\alpha\ne0$, after subtracting known offsets. Their means give $\mu_y-\mu_x=2\alpha(2p-1)$. Thus
+\[
+ 2p-1=\frac{\mu_y-\mu_x}{2\alpha},\quad
+ \Re\zeta=\frac{V_0-V_\pi}{4B^2},\quad
+ \Im\zeta=\frac{V_{3\pi/2}-V_{\pi/2}}{4B^2}.
+\]
+This is an ensemble inverse on a prepared subspace. Its interpretation as exterior gravitational tomography assumes a calibrated stress-to-detector kernel, a phase-independent noise baseline and code confinement. An explicit three-state matrix computation retains $|11\rangle$ and recovers the simulated coherence to $2.1\times10^{-16}$. The measured resonator data later in the paper test classical mechanical exchange.

@@ -1,5 +1,18 @@
 # Evidence by claim
 
+## The Unified Field of Reality by Logan Voss
+
+| Claim or question | Evidence and reproducible record |
+| --- | --- |
+| Which change to the carrier can supply an affine law? | [Original scalar and bond obstruction, polynomial four-current action, Maxwell extension and finite-frequency response](research/unified/affine/chapter.tex) · [48 matrix inputs, four Maxwell comparisons and six frequency tests](research/unified/affine/results.json) |
+| When does the metric see each independent field? | [Einstein equations, mesh bound, common cone and proper-time clock](research/unified/foundations/einstein.tex) · [two-depth inverse, signed controls, affine null-field regularity and weak energy estimator](research/unified/bridge/chapter.tex) · [symbolic and numerical checks](research/unified/bridge/data/checks.json) |
+| What information survives a geometric observation? | [Anchors and reversible evolution](research/unified/foundations/anchors.tex) · [Gaussian Maxwell representation, symmetry-reduced action, phase and constitutive tomography](research/unified/foundations/response.tex) · [independent numerical checks](research/unified/foundations/results.json) |
+| Can force measurements distinguish coupling mechanisms? | [Parity and work-loop tests](research/unified/mechanics/chapter.tex) · [force samples](research/unified/mechanics/forces.csv) · [held-out amplitude and higher-order control](research/unified/mechanics/amplitudes.json) · [prospective physical protocol](research/unified/mechanics/device-protocol.md) |
+| Which coupling describes both physical MEMS channels? | [Inputs, license and calibration](research/unified/transfer/README.md) · [observed-phase fits](research/unified/transfer/results.json) · [separate autonomous forecast](research/unified/transfer/rollout.json) · [independent raw-voltage calculation](research/unified/qa/independent_transfer.py) |
+| Does a mixed quartic predict a physical transverse instability? | [Exact Lamé threshold and measured plate curves](research/unified/search/chapter.tex) · [Floquet checks and digitization windows](research/unified/search/plate_results.json) · [targeted primary-source screen](research/unified/search/screening.csv) |
+| What does independently predicted hinge work explain? | [Hardware provenance, SI units and archive identity](research/unified/pendulum/PROVENANCE.md) · [all 768 measured intervals](research/unified/pendulum/increments.csv) · [controls, calibration and sensitivity](research/unified/pendulum/results.json) |
+| Does the printed LV match the reference? | [Original and vector overlay](research/unified/notation/comparison.png) · [font alignment and contour overlap](research/unified/notation/verification.json) |
+
 ## Third edition
 
 | Question | Evidence and scope | Code and records |

@@ -1,0 +1,178 @@
+{
+  "thermal_calibration": {
+    "split": 9.438520270506142,
+    "gain": 1.19759211309196,
+    "widths": [
+      1.3537555189199977,
+      1.3774286971056378
+    ],
+    "centers_hz": [
+      122721.23880406398,
+      122730.6773243345
+    ],
+    "heights": [
+      0.28349791457960716,
+      0.21741897659911139,
+      0.2959070794519784,
+      0.1875737530484688
+    ]
+  },
+  "thermal_rebinning": {
+    "20": {
+      "split": 9.436655806076885,
+      "gain": 1.1975874554845378,
+      "widths": [
+        1.3541317412630434,
+        1.376897534301399
+      ],
+      "centers_hz": [
+        122721.2354037121,
+        122730.67205951818
+      ],
+      "heights": [
+        0.2833865927222418,
+        0.21747231142272544,
+        0.29617937641827374,
+        0.18762953000853555
+      ]
+    },
+    "80": {
+      "split": 9.43407248358308,
+      "gain": 1.1990036450769794,
+      "widths": [
+        1.3715726062998757,
+        1.4068197476705038
+      ],
+      "centers_hz": [
+        122721.25264217677,
+        122730.68671466035
+      ],
+      "heights": [
+        0.28209420178757405,
+        0.21583498347678828,
+        0.29359537600719443,
+        0.18566905161287983
+      ]
+    }
+  },
+  "deep_asymmetry_bath_amplitude_decay_hz": [
+    1.4828227192443604,
+    1.5120145741166946
+  ],
+  "gains": {
+    "thermal": 1.19759211309196,
+    "unit": 1.0,
+    "sweep_endpoint": 0.9305261529433464
+  },
+  "maximum_interchannel_time_offset_s": [
+    3.000000248221113e-10,
+    3.000000248221113e-10
+  ],
+  "signed_quartic_coefficient": -132917.89231095705,
+  "drives_mV": [
+    5,
+    20
+  ],
+  "outcomes": [
+    {
+      "windows": 17,
+      "energy_scale": 0.0006981161420523967,
+      "both_signs_agree": 16,
+      "channels_agree": 33,
+      "reversals": 3,
+      "observed_reversals": 3,
+      "linear_differential_nrmse": 0.06156320264150093,
+      "linear_joint_nrmse": 0.20482476344248476,
+      "quartic_signed_fit_differential_nrmse": 0.35701222106499814,
+      "nonnegative_quartic_differential_nrmse": 1.0,
+      "mixed_train_coefficient": 1317.1236304427077,
+      "mixed_local_best_coefficient": 1317.1236304427077,
+      "mixed_train_differential_nrmse": 0.06086336549144174,
+      "site_midpoint_sign_fit_differential_nrmse": 0.06156320264150093,
+      "mixed_ten_percent_compatibility_range": [
+        -9973.307366123889,
+        12607.554627009304
+      ],
+      "site_sign_ten_percent_rms_bound": 0.06848662288537727,
+      "cumulative_total_defect": -0.05560650824571558,
+      "max_per_bin_total_defect": 0.015905766426618822,
+      "dissipative_ledger_sum1": -0.015494920697394079,
+      "dissipative_ledger_sum2": -0.04011158754832148,
+      "total_exchange_absolute": 0.21376622072657733
+    },
+    {
+      "windows": 17,
+      "energy_scale": 0.006959078024083107,
+      "both_signs_agree": 17,
+      "channels_agree": 34,
+      "reversals": 4,
+      "observed_reversals": 4,
+      "linear_differential_nrmse": 0.0446626882185799,
+      "linear_joint_nrmse": 0.24977459050159717,
+      "quartic_signed_fit_differential_nrmse": 6.43558503652571,
+      "nonnegative_quartic_differential_nrmse": 1.0,
+      "mixed_train_coefficient": 1317.1236304427077,
+      "mixed_local_best_coefficient": 497.4456124138442,
+      "mixed_train_differential_nrmse": 0.05749004253907804,
+      "site_midpoint_sign_fit_differential_nrmse": 0.0446626882185799,
+      "mixed_ten_percent_compatibility_range": [
+        -1187.884396242261,
+        2182.775621069949
+      ],
+      "site_sign_ten_percent_rms_bound": 0.06412141468343917,
+      "cumulative_total_defect": -0.08018383599626802,
+      "max_per_bin_total_defect": 0.026271008108455257,
+      "dissipative_ledger_sum1": 0.041827099806167285,
+      "dissipative_ledger_sum2": -0.12201093580243529,
+      "total_exchange_absolute": 0.22487967701583506
+    }
+  ],
+  "demodulation_block_length_sensitivity": {
+    "500": [
+      0.05691564265168561,
+      0.04593449280734276
+    ],
+    "2000": [
+      0.05426131048271549,
+      0.04191974771429612
+    ]
+  },
+  "scenario_ranges": {
+    "5": {
+      "both_signs_agree": [
+        15,
+        16
+      ],
+      "linear_differential_nrmse": [
+        0.05577281924860205,
+        0.3435096022845548
+      ],
+      "quartic_signed_fit_differential_nrmse": [
+        0.2885894423762926,
+        0.4906912235853724
+      ],
+      "cumulative_total_defect": [
+        -0.12483923459413694,
+        -0.04929989851512667
+      ]
+    },
+    "20": {
+      "both_signs_agree": [
+        15,
+        17
+      ],
+      "linear_differential_nrmse": [
+        0.0332918804151078,
+        0.31108917398494923
+      ],
+      "quartic_signed_fit_differential_nrmse": [
+        4.802207066665232,
+        8.610143184274369
+      ],
+      "cumulative_total_defect": [
+        -0.14555281167799466,
+        -0.0412644543671553
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.91in,right=.91in,top=.81in,bottom=.80in,headheight=16pt,headsep=16pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,xcolor,fancyhdr,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,titlesec,caption,placeins}
+\definecolor{ink}{HTML}{211E22}\definecolor{wine}{HTML}{652A3D}\definecolor{soft}{HTML}{655F62}\definecolor{brass}{HTML}{986F45}
+\hypersetup{colorlinks=true,urlcolor=wine,linkcolor=wine,bookmarksopen=true,bookmarksnumbered=true,pdftitle={The Unified Field of Reality by Logan Voss},pdfauthor={Logan Voss},pdfsubject={Affine gravity, matter tomography and measured mechanical energy transfer}}
+\newcommand{\LVgraphic}{research/unified/notation/lv.pdf}
+\usepackage{lv-notation}
+\newcommand{\repo}[2]{\href{https://github.com/LoganVoss/The-Unified-Field-of-Reality/blob/main/#1}{#2}}
+\newcommand{\folder}[2]{\href{https://github.com/LoganVoss/The-Unified-Field-of-Reality/tree/main/#1}{#2}}
+\newcommand{\prior}[2]{\href{https://github.com/LoganVoss/The-Unified-Field-of-Reality/tree/b04577ca9de4c3b8844a920f25d3027ee002b83e/research/v3/#1}{#2}}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{proposition}[theorem]{Proposition}\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\kicker}[1]{{\color{wine}\sffamily\bfseries\small #1}}
+\newcommand{\thinrule}{{\color{brass}\hrule height .55pt}}
+\titleformat{\section}{\Large\bfseries\color{wine}}{\thesection}{.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{.5em}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 3pt}{3pt}
+\captionsetup{labelfont={bf,color=wine},font=small,justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}\fancyhf{}\lhead{\sffamily\footnotesize\color{soft}The Unified Field of Reality}\rhead{\sffamily\footnotesize\color{soft}Logan Voss}
+\lfoot{\sffamily\footnotesize\color{soft}Mathematical and experimental physics}\rfoot{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.4pt plus .7pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\setlength{\textfloatsep}{11pt plus 2pt}\setlength{\intextsep}{9pt plus 2pt}
+\numberwithin{equation}{section}\setcounter{tocdepth}{1}\color{ink}
+\begin{document}
+\thispagestyle{empty}\pdfbookmark[0]{The Unified Field of Reality by Logan Voss}{titlepage}
+\kicker{RESEARCH ARTICLE}\hfill{\sffamily\small 4 December 2026}\par\vspace{5pt}\thinrule
+\vspace{23pt}
+\begin{minipage}{.745\linewidth}{\fontsize{39}{40}\selectfont The Unified Field\\[-2pt]of Reality\par}
+\vspace{10pt}{\fontsize{17}{20}\selectfont\itshape by Logan Voss}\end{minipage}\hfill
+\begin{minipage}{.21\linewidth}\raggedleft\includegraphics[width=.93\linewidth]{research/unified/notation/lv.pdf}\end{minipage}
+\vspace{21pt}\par
+{\Large\itshape From carrier forces to affine geometry and measured energy exchange}\par
+\vspace{13pt}\thinrule\vspace{8pt}
+\kicker{ABSTRACT}\par
+Can a network that changes a probe's wave speed also generate Einstein gravity? For the original scalar carrier, an isotropic linear readout has no transverse spin-two response. Its measured wave metric has negative null curvature at a beat minimum. We give an explicit change to the microscopic law. Four signed current channels coupled to transport curvature and an oriented cell volume yield the affine determinant by stationary elimination. The current factorization realizes first-order Einstein--scalar--Maxwell dynamics on regular branches. A finite-frequency response bound and a finite-mesh residual specify two limits of that result. Four-dimensional connectivity and a signed internal form remain physical inputs.
+
+An anchored observation map connects this construction to gravity as an inverse problem. In an exact anti-de Sitter wave, curvature at two calibrated depths separates scalar flux from Maxwell intensity. A third depth can falsify that reconstruction. In the oscillator network the same question leads to an intensity-only estimator for windowed carrier and probe energies.
+
+We test transfer laws retrospectively on 800,000 paired voltage samples from two silicon-resonator ringdowns. An independently calibrated linear-link law, evaluated at the observed relative phase, resolves all seven transfer reversals with 6.16\% and 4.47\% differential errors. The corresponding two-channel energy budgets retain deficits of 5.56\% and 8.02\%. A quartic-only law fitted at the lower drive fails at the higher drive. For a thin plate, the conservative mixed-quartic law predicts a mode instability at 111.46 Hz. The measured branch extrapolates to 111.08 Hz. Three mechanical releases supply an independent moving-hinge work comparison. None of the apparatus implements the complete proposed gravitational cell.
+\vfill
+{\small\sffamily\textbf{Keywords}\enspace affine gravity $\cdot$ discrete dynamics $\cdot$ inverse problems $\cdot$ nonlinear oscillators}\par
+\href{https://github.com/LoganVoss/The-Unified-Field-of-Reality}{\small\sffamily Open research repository}\hfill\repo{EVIDENCE.md}{\small\sffamily Data, code and evidence by claim}
+\clearpage
+\section*{A guide to the evidence}\pdfbookmark[1]{A guide to the evidence}{guide}
+The word \emph{field} refers here to a quantity with an operational definition. For the oscillator it is the local stiffness reconstructed from a probe. For the affine cell it is the tensor conjugate to curvature. For tomography it is the field consistent with a family's calibrated responses. The paper connects these definitions by explicit equations and tests where they can agree.
+\begin{center}\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}p{.22\linewidth}p{.365\linewidth}p{.34\linewidth}@{}}\toprule
+System & Quantity fixed independently & Outcome \\\midrule
+Original carrier & Midpoint potential and cubic preparation & Lorentzian wave metric, finite-time convergence and an Einstein obstruction.\\
+Polynomial cell & Signed currents, contact volume, affine transport & Nonlinear tensor equations and a measurable constitutive identity.\\
+Mixed null sources & Identified source preparations and calibrated optical depths & Exact recovery of two stress contributions and a third-depth check.\\
+Prospective ring emulator & Coefficients and held-out forecast fixed before observation & Wavelength prediction and deletion of the recoil force.\\
+Physical resonators and plate & Independent spectra, signed channels or measured modal frequencies & Energy-current discrimination in two ringdowns and a quartic branch-onset comparison.\\
+Physical double pendulum & Two angle traces per release and component metrology & Hinge-work prediction tested against the lower body's energy change in joules.\\
+\bottomrule\end{tabular}\end{center}
+\tableofcontents
+\clearpage\input{research/unified/foundations/anchors.tex}
+\input{research/unified/foundations/continuum.tex}
+\input{research/unified/affine/chapter.tex}
+\input{research/unified/foundations/einstein.tex}
+\input{research/unified/foundations/response.tex}
+\input{research/unified/bridge/chapter.tex}
+\input{research/unified/mechanics/chapter.tex}
+\FloatBarrier\section{Which coupling is visible in physical resonators?}
+\label{sec:devices}
+\input{research/unified/transfer/chapter.tex}
+\FloatBarrier\input{research/unified/search/chapter.tex}
+\FloatBarrier\input{research/unified/pendulum/chapter.tex}
+\FloatBarrier\section{What the combined measurements establish}
+A probe can measure a wave metric. The ability of a medium to propagate that probe does not fix the medium's equations of motion. For the original carrier those are separate measurements even under arbitrarily fine lattice refinement. The finite null-curvature residual and the missing linear tensor pole rule out the proposed identification on its prepared isotropic branch. A gravitating carrier with tensor dynamics must change at least the response or the degrees of freedom relevant on that branch.
+
+The four-current cell shows a sufficient change. Its signed force balance yields the affine determinant, and the independent connection equation turns its density into the nonlinear metric that couples to two distinct types of matter. This is first-order gravity realized by explicit local variables. A microscopic derivation of four-dimensional connectivity, Lorentz signature and the curvature coupling from the unchanged scalar springs is still open. The relational clock and the finite-frequency cell response identify scales at which a physical realization could fail.
+
+The experiments demonstrate why that distinction matters. The two signed silicon readouts allow the transferred power and its phase dependence to be tested. The data favor linear coupling in those site coordinates and have a visible closure error. The plate's mixed cubic forces in the equations of motion have a separate measurable consequence in the frequency of a mode instability. The double pendulum measures another interaction by pin work in joules. These mechanisms have different force derivatives even when the time traces all show an exchange of energy.
+
+A direct physical test of the original bond would measure its force sum and difference on the same calibrated preparations, predict a new probe wavelength before launch, and close the carrier, probe and environmental work budgets on the same clock. The \repo{research/unified/mechanics/device-protocol.md}{physical protocol} specifies the simultaneous controls and error accounting. The quantitative acceptance criteria and deleted-recoil result already exist for the numerical emulator. For the affine extension, applying independently varied curvature matrices and measuring the tensor response $P$ would test the cell law itself. Neither a successful energy budget nor a shared causal cone would by itself establish that tensor response.
+
+\subsection*{Manuscripts, data and attribution}
+This article integrates Logan Voss's \repo{research/archive/Anchored-Information-and-Emergent-Geometry.pdf}{\emph{Anchored Information and Emergent Geometry}} and \repo{research/archive/Unification-Theory-v3.pdf}{\emph{Unification Theory III}}. The former supplies the anchored inverse, Gaussian representation, reduced-action selector, optical lift and action-tomography constructions. The latter supplies the network and registered numerical forecasts. Their full versions and the first two network editions remain in the \folder{research/archive}{archive}. New calculations and plots are linked from the \repo{EVIDENCE.md}{evidence index}. The earlier synthesis reported eight verification programs. Its supplied PDF survives in full. This edition releases independent checks for the cases identified in the text.
+
+The transfer reanalysis uses Zhang and colleagues' \href{https://doi.org/10.6084/m9.figshare.28714484.v1}{numerical data}. The hinge-work reanalysis uses the \href{https://doi.org/10.17632/7yd2ntbh3w.1}{tracking records of Myers and colleagues}. Both deposits are licensed \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Derived tables, code, calibration assumptions and newly drawn figures are included. The plate result uses reported frequencies and a published branch observation. The \folder{research/unified/notation}{LV typesetting files} carry the two letters from the author's supplied chalkboard illustration into the equations. OpenAI Codex assisted with derivations, implementation, data analysis, typesetting and drafting. This is a research manuscript for independent review.
+
+\section*{Selected primary references}\pdfbookmark[1]{Selected primary references}{references}
+\begingroup\small\setlength{\parskip}{4pt}
+M. Martellini (1984). Quantum gravity in the Eddington purely affine picture. \emph{Physical Review D} \textbf{29}, 2746--2755. \href{https://doi.org/10.1103/PhysRevD.29.2746}{Article}.
+
+J. Kijowski and R. Werpachowski (2007). Universality of affine formulation in General Relativity theory. \emph{Reports on Mathematical Physics} \textbf{59}, 1. \href{https://arxiv.org/abs/gr-qc/0406088}{Author manuscript}.
+
+H. F. Westman and T. G. Zlosnik (2013). Cartan gravity, matter fields, and the gauge principle. \emph{Annals of Physics} \textbf{334}, 157--197. \href{https://doi.org/10.1016/j.aop.2013.03.012}{Article}.
+
+A. I. Harte (2015). Optics in a nonlinear gravitational plane wave. \emph{Classical and Quantum Gravity} \textbf{32}, 175017. \href{https://arxiv.org/abs/1502.03658}{Author manuscript}.
+
+H. Bacry and M. Cadilhac (1981). Metaplectic group and Fourier optics. \emph{Physical Review A} \textbf{23}, 2533--2536. \href{https://doi.org/10.1103/PhysRevA.23.2533}{Article}.
+
+H. Zhang, H. Li, J. Sun et al. (2025). Coherent energy transfer in coupled nonlinear microelectromechanical resonators. \emph{Nature Communications} \textbf{16}, 3864. \href{https://doi.org/10.1038/s41467-025-59292-2}{Article} and \href{https://doi.org/10.6084/m9.figshare.28714484.v1}{source data}.
+
+A. Givois, J.-J. Tan, C. Touzé and O. Thomas (2020). Backbone curves of coupled cubic oscillators in one-to-one internal resonance: bifurcation scenario, measurements and parameter identification. \emph{Meccanica} \textbf{55}, 481--503. \href{https://doi.org/10.1007/s11012-020-01132-2}{Article}.
+
+A. D. Myers, J. R. Tempelman, D. Petrushenko and F. A. Khasawneh (2020). Low-cost double pendulum for high-quality data collection with open-source video tracking and analysis. \emph{HardwareX} \textbf{8}, e00138. \href{https://doi.org/10.1016/j.ohx.2020.e00138}{Article} and \href{https://doi.org/10.17632/7yd2ntbh3w.1}{tracking data}.
+\endgroup
+\end{document}

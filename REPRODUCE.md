@@ -1,5 +1,40 @@
 # Reproduce the research
 
+## The Unified Field of Reality by Logan Voss
+
+Use Python 3.12 and run from the repository root. The verifier builds outputs in a temporary directory. Its default checks reproduce the equations, synthetic measurements, weak-window estimator, amplitude controls, glyph and the autonomous MEMS forecast using the released phasors. Each input PDF in the historical archive is checked against its byte digest.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r research/unified/requirements.txt
+python research/unified/verify.py
+```
+
+For a raw-data replication, fetch the following three published inputs into a local directory. The source files remain with their publishers. All three analysis scripts reject mismatched SHA-256 digests.
+
+| Input | What it reproduces | Download and provenance |
+| --- | --- | --- |
+| `source.xlsx` | Raw ADC extraction, independent spectral calibration, integrated currents, 34 scored windows and full waveform comparison | [Figshare data](https://doi.org/10.6084/m9.figshare.28714484.v1) · [direct XLSX](https://ndownloader.figshare.com/files/53372669) · [complete method](research/unified/transfer/README.md) |
+| `Video_Tracking_Data.zip` | Energy and work per interval, differentiation and timing controls, held-out inertia calibration | [Mendeley deposit](https://doi.org/10.17632/7yd2ntbh3w.1) · [direct tracking archive](https://data.mendeley.com/public-files/datasets/7yd2ntbh3w/files/91cc2fa5-2640-404b-8696-05f0aede2f88/file_downloaded) · [calibration](research/unified/pendulum/PROVENANCE.md) |
+| `InternalResonance11_R1.pdf` | Plate frequency and phase curves, digitization windows, analytic onset and independent Floquet check | [Original author manuscript](https://hal.science/hal-02586115v1/file/InternalResonance11_R1.pdf) · [model and extraction notes](research/unified/search/README.md) |
+
+```sh
+python research/unified/verify.py --mems source.xlsx \
+  --pendulum Video_Tracking_Data.zip --plate InternalResonance11_R1.pdf
+```
+
+The [second implementation](research/unified/qa/independent_transfer.py) reads the MEMS workbook and compares the published phases, work integrals and autonomous forecasts. The [independent rerun report](research/unified/qa/rerun.txt) records raw archive integrity, the number of outputs checked and numerical differences.
+
+Build the [current manuscript](research/unified/manuscript.tex) with Tectonic. The shipped PDF uses the same artwork files as the installable LV font.
+
+```sh
+mkdir -p build
+SOURCE_DATE_EPOCH=1796428800 tectonic -X compile -Z search-path=. -Z search-path=research/unified/notation research/unified/manuscript.tex --outdir build
+```
+
+The typesetter writes `build/manuscript.pdf`. [Published paper](The-Unified-Field-of-Reality.pdf) · [LV operator and LaTeX package](research/unified/notation/README.md) · [Original manuscripts](research/archive/README.md). To verify every object in a release checkout or complete repository ZIP, run `shasum -a 256 -c SHA256SUMS` from its root.
+
 ## Third edition
 
 Use Python 3.12 and the pinned [requirements](requirements.txt). From the repository root:
@@ -24,7 +59,7 @@ mkdir -p build
 SOURCE_DATE_EPOCH=1796342400 tectonic -X compile -Z search-path=. research/v3/manuscript.tex --outdir build
 ```
 
-The output is `build/manuscript.pdf`. The [distributed paper](Unification-Theory.pdf) and the [edition archive](research/archive/README.md) identify the publication copies.
+The output is `build/manuscript.pdf`. The [third-edition paper](research/archive/Unification-Theory-v3.pdf) and the [edition archive](research/archive/README.md) identify the publication copies.
 
 ## Second edition
 
@@ -48,7 +83,7 @@ cd research/dynamics
 tectonic manuscript.tex
 ```
 
-This writes `manuscript.pdf`. The distributed copy is the [archived second edition](research/archive/Unification-Theory-v2.pdf). Figure data, derivations and implementations are linked from the [evidence index](EVIDENCE.md). Download and open the [interactive measurement figure](https://github.com/LoganVoss/Unification-Theory/raw/refs/heads/main/research/dynamics/visualizations/bond-probe.html) in a browser to compare finite-amplitude traces and theoretical offsets offline.
+This writes `manuscript.pdf`. The distributed copy is the [archived second edition](research/archive/Unification-Theory-v2.pdf). Figure data, derivations and implementations are linked from the [evidence index](EVIDENCE.md). Download and open the [interactive measurement figure](https://github.com/LoganVoss/The-Unified-Field-of-Reality/raw/refs/heads/main/research/dynamics/visualizations/bond-probe.html) in a browser to compare finite-amplitude traces and theoretical offsets offline.
 
 ## First edition
 

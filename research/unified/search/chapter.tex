@@ -1,0 +1,32 @@
+\section{A physical test of quartic cross-coupling at a mode bifurcation}
+\label{sec:plate_quartic}
+A circular plate supplies an independent experimental test of the mixed potential $x^2y^2$. Two accelerometers at selected mode antinodes resolved the first harmonics of two companion modes. A phase-locked loop sustained each periodic state. The measured small-amplitude frequencies were $f_1=104.66$ and $f_2=109.26$ Hz. The ideal plate calculation in Table~2 of the experiment gives equal dimensionless self- and cross-cubic coefficients, all $1.89$. We use the analytical ratio and those two frequencies alone to predict where the second mode first acquires a quadrature instability. The coefficients fitted to the mixed branch play no part in the prediction. \href{https://doi.org/10.1007/s11012-020-01132-2}{Givois, Tan, Touz\'e and Thomas, \emph{Meccanica} (2020), Figs.~9--11 and Table~2.}
+
+\paragraph{Exact crossing in the conservative, symmetric cubic model.}
+Use mass-normalized modal coordinates, angular frequencies $\omega_i=2\pi f_i$, and $g>0$. The ideal potential is
+\[
+ V=\tfrac12\omega_1^2 x^2+\tfrac12\omega_2^2 y^2+\tfrac g4(x^2+y^2)^2 .
+\]
+On $y=0$, the finite-amplitude orbit is $x=A\operatorname{cn}(\nu t\mid m)$, with $\nu^2=\omega_1^2+gA^2$ and $m=gA^2/(2\nu^2)$. The transverse displacement $u$ in $s=\nu t$ obeys
+\[
+ u_{ss}+[h-2m\operatorname{sn}^2(s\mid m)]u=0,\qquad
+ h=(\omega_2^2+gA^2)/\nu^2.
+\]
+The Jacobi identity $\operatorname{sn}''=-(1+m)\operatorname{sn}+2m\operatorname{sn}^3$ supplies the antiperiodic quadrature solution at $h=1+m$. The orbit $x$ has a turning point where $u=0$, and $u$ is extremal where $x=0$. The companion eigenfunctions $\operatorname{dn}$, $\operatorname{cn}$ and $\operatorname{sn}$ have eigenvalues $m,1,1+m$. The positive periodic ground state and the two once-nodal antiperiodic states identify the first band and the adjacent gap $(1,1+m)$ by Sturm--Floquet ordering on $[0,2K]$. The next periodic eigenvalue is at least $(\pi/K)^2$ by the min--max principle, since the potential $2m\operatorname{sn}^2$ is nonnegative. Up to the calculated crossing $m<0.077$, this lower bound exceeds $3.8$, while $h<1.09$. Increasing $A$ takes $h$ into the gap since $h-1>0$ and $h-1-m=[\omega_2^2-\omega_1^2-gA^2/2]/\nu^2$. The crossing occurs at $gA_*^2=2(\omega_2^2-\omega_1^2)$. Writing $K$ for the complete elliptic integral with parameter $m$, the measured units give
+\[
+ m_*=\frac{f_2^2-f_1^2}{2 f_2^2-f_1^2},\qquad
+ f_*=\frac{\pi\sqrt{2 f_2^2-f_1^2}}{2K(m_*)}=111.4561\ \mathrm{Hz}.
+\]
+Only equality of the self coefficient of $x$ and the transverse cross coefficient enters this linear-stability calculation. The reciprocal coefficient multiplying $xy^2$ remains unconstrained by the crossing itself. Direct numerical integration of the pump and two independent transverse initial conditions gives half-period Floquet traces $-1.998449$, $-2.000000$, and $-2.001486$ at $gA^2/(gA_*^2)=0.9,1,1.1$. The crossing separates stable and unstable transverse motion locally. The authors' first-order backbone equations (8), (10) give $f_*^{(1)}=(f_2-r f_1)/(1-r)=111.4177$ Hz with $r=f_1/(3 f_2)$.
+
+\paragraph{Physical measurement and discrepancy.}
+We read the experimental vector paths from Figure~10, identified the plot axes from their labeled ticks, and computed median amplitudes and phases in 0.1 Hz bins. The bifurcation is rounded by physical imperfections. Extrapolating squared mode-B amplitude linearly from 111.5--114.0 Hz gives a zero at 111.083 Hz. Seven stated fitting windows give 111.058--111.113 Hz. This spread describes sensitivity to the chosen interval. The exact ideal result overshoots the central estimate by 0.373 Hz, or 8.1\% of the 4.60 Hz linear splitting. Across 112--115 Hz the median phase difference is $-0.5013\pi$, with binned values from $-0.5064\pi$ to $-0.4996\pi$. The phase identifies the elliptic branch and the displacement measures departure from perfect-plate symmetry. Each bin derives from an already published single continuation curve. There are no replicate error bars or prospective registration. \href{https://hal.science/hal-02586115v1/file/InternalResonance11_R1.pdf}{Givois et al., author manuscript, Figure~10(a,b).}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.93\linewidth]{research/unified/search/plate_onset.pdf}
+\caption{Independent analysis of the two experimental plate readouts. Left, the emerging mode's squared amplitude and a linear extrapolation of the post-onset branch. Right, its relative phase approaches quadrature. Both panels mark the ideal conservative prediction derived from the small-amplitude frequencies. The instrument supplies sustained drive throughout the scan.}
+\label{fig:physical_plate_quartic}
+\end{figure}
+
+The experiment probes the quartic pump-induced transverse stiffness and phase of the mixed branch. A locked quadrature orbit has zero cycle-averaged conservative exchange, since its leading current is proportional to $\sin[2(\phi_x-\phi_y)]$. A finite pump release with simultaneous signed records of both coordinates, calibrated readout gains and quiescent actuator input would test reciprocal transient exchange. No such quartic release was located in the targeted primary-source screen. The published two-channel MEMS ringdown tests the competing linear coupling law. Neither plate mode is a second species of matter, and the bifurcation alone does not establish a spacetime geometry.

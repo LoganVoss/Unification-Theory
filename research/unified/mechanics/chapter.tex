@@ -1,0 +1,35 @@
+\section{How to distinguish reciprocal forces}
+\label{sec:force}
+For a real stripe on the bipartite oscillator ring, $U_j=X+(-1)^jW$ is an invariant subspace. The two equations in Section~\ref{sec:unified-source-inverse} follow exactly at $C=c_0^2+\lambda X^2$ and $M=\lambda W^2$. The interaction is $\lambda QX^2W^2/2$. The energy division used there assigns this potential to the probe. A different convention moves a total derivative between instantaneous channel powers. The total closed-system balance is invariant. With this Hamiltonian $H$ and the energy anchor $E$, $\LV_E^{[H]}(t)$ advances the joint state $(X,\dot X,W,\dot W)$ on $H=E$. A recording of $W$ alone need not carry this group action.
+
+A published numerical protocol tested independent endpoint forces, a held-out wavelength and total energy. On a 32-site ring, two training launches at mode 4 fixed predictions for mode 9 before the observation was generated. The beat prediction gave 1.524\% normalized RMS error and the constant-stiffness prediction 35.822\%. The intact stripe gained 14.915\% of the initial energy at peak while the carrier lost the same fraction to five decimal places in percent. Removing its common recoil gave a 38.009\% total-budget excess. The ring and its readout noise were generated from known equations. \href{https://github.com/LoganVoss/The-Unified-Field-of-Reality/commit/1120ece24b4a75841ffb65d48027f6cd5593e39a}{Registered numerical protocol} and \href{https://github.com/LoganVoss/The-Unified-Field-of-Reality/commit/2576375db4e1a162d52d1eb37853528a5457e51c}{frozen forecasts}.
+
+\subsection{A parity and work test for a candidate device}
+In physical coordinates with calibrated masses, subtract the isolated restoring and velocity-dependent forces. Let the remaining interaction forces in the candidate family be
+\[
+ F_X=-b_XW-d_XXW^2,\qquad F_W=-b_WX-d_WX^2W .
+\]
+This expansion permits independent linear and quartic coefficients in the two channels. A conservative reciprocal law in a simply connected open domain exists if and only if $b_X=b_W$ and $d_X=d_W$. Indeed equality of the mixed potential derivatives is equivalent to $(b_X-b_W)+2(d_X-d_W)XW=0$ throughout the domain. In that case the interaction potential is $bXW+dX^2W^2/2$ up to a constant. With force errors bounded per component by $\delta$, the bias in a directly integrated rectangular work measurement is bounded by its perimeter times $\delta$.
+
+\begin{proposition}[Four force preparations]
+Prepare $(X,W)=(s x,t w)$ with $x,w>0$ and $s,t=\pm1$. Denote the mean over these four preparations by angular brackets. Within this model the independently determined coefficients are
+\[
+ b_X=-\langle t F_X\rangle/w,\quad b_W=-\langle s F_W\rangle/x,\qquad
+ d_X=-\langle s F_X\rangle/(xw^2),\quad d_W=-\langle t F_W\rangle/(x^2w).
+\]
+\end{proposition}
+\begin{proof}
+Orthogonality of the two sign vectors gives $\langle st\rangle=0$ and $\langle s^2\rangle=\langle t^2\rangle=1$. Applying each projection to the measured force gives the displayed estimates. On a counterclockwise rectangle $[x_0,x_1]\times[w_0,w_1]$, Green's theorem gives
+\[
+ \oint F\cdot dq=(b_X-b_W)\Delta x\,\Delta w
+  +\frac{d_X-d_W}{2}(x_1^2-x_0^2)(w_1^2-w_0^2).
+\]
+This supplies an independent quasistatic work check. Several rectangles separate a linear mismatch from a quartic one.
+\end{proof}
+A zero probe at rest stays exactly dark under the pure quartic force by uniqueness of the probe equation. A linear term instead gives $W(t)=-b_W X(0)t^2/(2m_W)+O(t^3)$ at release. For a physical test, measure isolation leakage first and repeat across amplitudes. A term $XW^4$ can mimic $XW^2$ in one fixed-amplitude sign quartet. Hold out a second amplitude and wavelength, retain both signed trajectories and calibrate the common and differential forces separately. An environmental work estimate and its uncertainty set the tolerance for $\Delta E_{\rm total}+E_{\rm dissipated}-W_{\rm drive}$. A failure of this residual and a failure of the parity law are experimentally different outcomes.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.96\linewidth]{research/unified/mechanics/parity.png}
+\caption{Tests of the proposed force calibration, evaluated on synthetic data. A linear term excites a probe released at rest (left). Four signed preparations resolve both channels with independent force noise of standard deviation 0.003 in model units (right, bars show two noise standard errors). Removing recoil leaves the probe coefficient near 0.7 and the carrier coefficient near zero.}\end{figure}
+For the rectangle $[0.2,1.1]\times[0.3,0.9]$ that deletion gives signed loop work $-0.29484$. The conservative linear, quartic and mixed laws give zero within $7\times10^{-17}$ in an independent midpoint integration, exact for tangential force along each edge of this model. A time series of the probe alone cannot verify reciprocity. For any solution a driven stiffness can replay the measured $X^2(t)$ and reproduce the entire probe trajectory.
+
+A higher-order conservative interaction illustrates a possible false diagnosis. Add $sX^2W^4/2$ to the potential. A single quartet now reports $d_X^{\rm app}=d+s w^2$ and $d_W^{\rm app}=d+2s w^2$. Their difference can falsely suggest missing recoil when a higher-order potential is present. Two distinct nonzero widths separate $d$ and $s$ in each channel. A third checks the inferred dependence. With $s=0.19$, $d=0.7$ and independent synthetic force noise of standard deviation 0.003, sixteen repetitions of each sign quartet at $w=0.40,0.75$ predict the apparent coefficients at $w=1.05$ with errors 0.00694 and 0.00008. Reusing the coefficients at $w=0.75$ instead gives errors 0.1020 and 0.2051. These data test the diagnostic in a broader specified polynomial family.

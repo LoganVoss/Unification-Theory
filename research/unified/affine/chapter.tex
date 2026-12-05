@@ -1,0 +1,60 @@
+\section{From scalar bonds to an affine cell law}
+\label{sec:microaffine}
+\subsection{A perturbative obstruction for the original carrier}
+
+Consider the original homogeneous scalar carrier in an isotropic three-spatial-dimensional extension. Take a nonzero wave vector $k$. Any differentiable, translation- and rotation-equivariant linear readout of a symmetric spatial tensor from scalar perturbations has, for each scalar, the Fourier form
+\[
+ \delta g_{ij}=f(t,|k|)\delta_{ij}+b(t,|k|)k_i k_j .
+\]
+The coefficients may act on the mode's time history. Rotations about $k$ force the transverse block to be proportional to the identity and the transverse--longitudinal block to vanish. Consequently $\Pi\delta g\Pi-\Pi\,\mathrm{tr}(\Pi\delta g)/2=0$, with $\Pi=I-kk^T/|k|^2$. A linearly observable propagating helicity-two mode is impossible in this sector. In the third-edition inertial-bond extension, anisotropic perturbations of the link amplitudes can have a transverse trace-free projection. Linearizing the exact bond force about a uniform carrier instead gives $I\,\delta\ddot q_{ij}=0$, since the source contains $|U_i-U_j|^2$. These bond modes have no spatial restoring force or wave dispersion. A propagating shear degree of freedom requires both a tensor response and a propagating pole on this branch. The four-current cell below is one sufficient change. This argument concerns linear response about an isotropic branch. Finite cubic anisotropy, other phases and nonlinear composite excitations require their own tests.
+
+There is a separate obstruction at finite carrier amplitude. For the cubic scalar-stiffness wave metric, $b=C^{1/4}$ and $d\tau=C^{3/4}dt$. At the reference beat minimum its comoving-normalized null Ricci contraction is $-\ddot C/(2 C^{5/2})=-0.05051069$ in model units. Positive Newton coupling to canonical matter gives a nonnegative null stress there. Both facts persist at arbitrarily small lattice spacing. This excludes that assignment of the beat metric to the Einstein geometry. The supplied \emph{Anchored Information and Emergent Geometry}, Sections 6--7, selects and lifts an action within a two-Killing symmetry sector using independent variations and calibration. Its sector assumptions do not supply a missing tensor pole for the original carrier.
+
+\subsection{A polynomial microscopic constitutive law}
+Take a four-indexed lattice with independent torsion-free transport coefficients. Let $K_{\mu\nu}$ denote the symmetric site input $R^h_{(\mu\nu)}-\kappa\sum_A D_\mu\phi_A D_\nu\phi_A$, using centered differences in the affine stencil. Give each cell four independent directed amplitudes $J^\mu{}_a$, one per internal channel, and a signed quadratic form $\eta=\mathrm{diag}(-1,1,1,1)$. In this section $\lambda$ is the cell-volume coefficient, independent of the oscillator spring coefficient of the same name. Define $P=J\eta J^T$ and the oriented contact volume $q=\det J$. Both are polynomials of the amplitudes. On the oriented branch $q>0$, take the local density
+\begin{equation}
+  L(J,K)=\tfrac12\mathrm{tr}(KP)-\lambda q,\qquad \lambda>0 .
+  \label{eq:ucell}
+\end{equation}
+The contact term couples four directed amplitudes via the alternating volume. The quadratic term measures their signed response to applied transport curvature and scalar gradients. A spacetime basis change $K\mapsto S^TKS$, $\det S>0$, acts on $J$ by $J\mapsto(\det S)^{1/2} S^{-1}J$. Both terms then acquire the density factor $\det S$. This is an algebraic covariance assumption on the local constitutive law. A fixed finite-difference stencil still selects lattice axes.
+
+Free cell variation gives $KJ\eta=\lambda\,\mathrm{cof}(J)$. Left multiplication by $J^T$ and right multiplication by $\eta$ give $J^TKJ=\lambda q\eta$. Taking determinants and contracting the original equation gives
+\begin{equation}
+ q=\sqrt{|\det K|}/\lambda^2,\qquad
+ P=\frac{\sqrt{|\det K|}}{\lambda}K^{-1},\qquad
+ L_* =\frac{\sqrt{|\det K|}}{\lambda}.
+ \label{eq:uderived}
+\end{equation}
+All $K$ of signature $(-,+,+,+)$ occur. write $K=S^T\eta S$, $\det S>0$, and set $J=\sqrt{\det S/\lambda}\,S^{-1}$. Local internal Lorentz rotations give the same $P$. Fewer than four channel vectors cannot give a rank-four response within this factorization. At $q=0$ the elimination fails; $J=0$ is itself stationary. Invertibility, branch preparation and the negative internal channel carry physical assumptions.
+
+Multiply (\ref{eq:ucell}) by $1/\kappa$ and sum with the coordinate cell volume $h^4$. Choosing $\lambda=\Lambda+\kappa V(\phi)>0$ gives the affine scalar action exactly after elimination. For an additional Abelian gauge field with field strength $F$, set $f=J^TFJ$. Add six independent antisymmetric amplitudes $B_{ab}$ and the polynomial
+\[
+ L_{\rm em}=\frac{q B_{ab}B^{ab}-2B^{ab}f_{ab}}{4 e^2},
+\]
+outside the $1/\kappa$ factor, raising internal indices with $\eta$. Stationarity sets $qB=f$ and gives $-P^{\mu\rho}P^{\nu\sigma}F_{\mu\nu}F_{\rho\sigma}/(4 e^2 q)$. Since $q=\sqrt{|\det P|}$ and the map $J\mapsto P$ locally covers all ten symmetric variations for invertible $J$, this yields the full first-order Einstein--scalar--Maxwell cell action. The vacuum relation (\ref{eq:uderived}) applies at $F=0$; nonzero $F$ contributes its own stress. The regular branch persists at sufficiently small $F$ by the implicit function theorem in a local frame gauge.
+
+This construction derives the determinant from a specified polynomial contact and force law. Writing $J^\mu{}_a=\sqrt q\,e^\mu{}_a$ gives $q=\sqrt{-g}$ and $P=qg^{-1}$. Thus full-rank currents implement torsion-free Palatini gravity in densitized inverse-tetrad variables. For $\lambda<0$ the same elimination holds with $K/\lambda$ of signature $(-,+,+,+)$ and $L_*=\sqrt{|\det K|}/\lambda$. The case $\lambda=0$ is singular. Neither the four-channel representation, the curvature input nor the universal matter contractions follow from the scalar spring law. Covariant Legendre equivalence and polynomial formulations of affine gravity have prior treatments. Silva subsequently studied a hypercubic discretization of purely affine gravity in a statistical setting. \href{https://doi.org/10.1088/1361-6382/ae7ada}{Silva (2026)}. \href{https://doi.org/10.1103/PhysRevD.29.2746}{Martellini (1984)}, \href{https://doi.org/10.1016/S0034-4877(07)80001-2}{Kijowski and Werpachowski (2007)}, \href{https://doi.org/10.1016/j.aop.2013.03.012}{Westman and Zlosnik (2013)}.
+
+\subsection{Uniqueness, response measurements and finite-rate corrections}
+
+A stationary cell law with a single-valued effective density $W(K)$, no other spacetime tensors and the covariance $W(S^TKS)=(\det S) W(K)$ must give $W(K)=W(\eta)\sqrt{|\det K|}$ on its Lorentzian orbit. This follows immediately by setting $K=S^T\eta S$. The result allows independent scalar couplings in $W(\eta)$ and does not select the microscopic law or the definition of $K$. Infinitesimal congruences give the measurable identity $2W_K K=W I$. In (\ref{eq:ucell}), stationarity gives $2W_K=P$ by differentiation with respect to the applied $K$. A normalization-independent test is
+\[
+ \mathcal D=\frac{\|PK-I\,\mathrm{tr}(PK)/4\|_F}{\|PK\|_F}.
+\]
+Introduce a fixed directional contact $+\xi(P^{11})^2/2$ in cell units. The response still measures $P$, and the added spatial structure permits $\mathcal D>0$. For 48 synthetic Lorentzian matrices, solving the current balance from the identity frame gives a maximum relative density discrepancy of $7.9\times10^{-14}$ against (\ref{eq:uderived}). With $\xi=0.04$ the same inputs give $\mathcal D=0.0173$--$0.0714$. A separate calculation solves the sixteen coupled frame and electromagnetic equations in a local frame gauge, then solves the ten unconstrained density equations independently. Across four electromagnetic amplitudes the largest component discrepancy is $1.2\times10^{-14}$. The small-field density shift has observed order $1.999$.
+
+The algebraic equations impose stationarity. To examine an actual finite-rate realization, fix the upper-triangular frame chart locally near $K=\eta$, $J=I$, take $\lambda=1$ and denote the ten current coordinates by $y$. The Hessian $D=L_{yy}$ there has spectrum $\{-2,-1,-1,-1,1,1,1,2,2,2\}$. A positive kinetic term added to the raw density yields growing directions. A distinct calibrated law
+\[
+ L_{\rm dyn}=\tfrac\mu2|\dot y|^2+L(y,K)-\tfrac\beta2|L_y(y,K)|^2
+\]
+preserves every static stationary solution and its value. It uses a physical clock and a positive current norm in a chosen cell frame. Its Hessian at such a solution is $D-\beta D^2$, strictly negative here for $\beta=2$. Put $\Omega^2=(\beta D^2-D)/\mu$. For a small harmonic variation of $K$, the steady forced current obeys $(\Omega^2-\omega^2I)\delta y=\Omega^2\delta y_*$. Thus below the lowest internal frequency, in the absence of free ringing,
+\[
+ \frac{\|\delta y-\delta y_*\|}{\|\delta y_*\|}
+ \le \frac{\omega^2}{\Omega_{\min}^2-\omega^2}.
+\]
+For $\mu=1$, a spatial $K_{12}$ shear saturates the bound. Time integration across six drive frequencies agrees with the predicted gain within $4.6\times10^{-9}$. This is a controlled small-signal cell response. Nonlinear evolution of all cells with finite current inertia does not follow from the static elimination theorem.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.9\linewidth]{research/unified/affine/affine_cells.png}
+\caption{Local constitutive tests in dimensionless units. A calibrated fixed-axis contact violates the scalar-normalization-independent tensor identity (left). A harmonic shear of the stabilized current cell reveals its internal frequency scale (right). The calculations use synthetic applied matrices and forces.}
+\end{figure}

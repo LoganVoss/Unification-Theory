@@ -1,0 +1,102 @@
+{
+  "paper_doi": "10.1007/s11012-020-01132-2",
+  "figure_path": "https://hal.science/hal-02586115v1/file/InternalResonance11_R1.pdf",
+  "figure_sha256": "be7364996fd4899ef3634a8698b4a18687ce5cc6ea481d4027cb49a95d8c4da7",
+  "figure": "10a,b",
+  "linear_frequencies_Hz": [
+    104.66,
+    109.26
+  ],
+  "analytical_ratio_C2_over_Gamma1": 1,
+  "first_order_threshold_Hz": 111.4177447113661,
+  "exact_conservative_threshold_Hz": 111.45607712534246,
+  "elliptic_parameter_m": 0.07615297818576029,
+  "Floquet_half_period_checks": [
+    {
+      "gA2_over_omega1_sq": 0.1617038149137271,
+      "frequency_Hz": 110.79787840341935,
+      "trace": -1.9984490797920453,
+      "det": 0.9999999999989505,
+      "odd_solution_after_half_period": -0.011507740281096177
+    },
+    {
+      "gA2_over_omega1_sq": 0.17967090545969677,
+      "frequency_Hz": 111.45607712533698,
+      "trace": -1.9999999999999487,
+      "det": 0.9999999999999807,
+      "odd_solution_after_half_period": -2.38521008499859e-13
+    },
+    {
+      "gA2_over_omega1_sq": 0.19763799600566648,
+      "frequency_Hz": 112.10990438384829,
+      "trace": -2.001486233708477,
+      "det": 1.0000000000003344,
+      "odd_solution_after_half_period": 0.011183980751944538
+    }
+  ],
+  "posthoc_range_fits": [
+    {
+      "range_Hz": [
+        111.3,
+        112.5
+      ],
+      "intercept_Hz": 111.05808917318903,
+      "slope_mm2_per_Hz": 0.08258630817209406
+    },
+    {
+      "range_Hz": [
+        111.4,
+        113
+      ],
+      "intercept_Hz": 111.06606799609726,
+      "slope_mm2_per_Hz": 0.08338810962857415
+    },
+    {
+      "range_Hz": [
+        111.5,
+        113.5
+      ],
+      "intercept_Hz": 111.07394629284838,
+      "slope_mm2_per_Hz": 0.08399225622243596
+    },
+    {
+      "range_Hz": [
+        111.5,
+        114
+      ],
+      "intercept_Hz": 111.08321508595685,
+      "slope_mm2_per_Hz": 0.08467424637324139
+    },
+    {
+      "range_Hz": [
+        112,
+        114.5
+      ],
+      "intercept_Hz": 111.1126374062124,
+      "slope_mm2_per_Hz": 0.08596173428548895
+    },
+    {
+      "range_Hz": [
+        112,
+        115
+      ],
+      "intercept_Hz": 111.11267798856689,
+      "slope_mm2_per_Hz": 0.0859615646253475
+    },
+    {
+      "range_Hz": [
+        113,
+        116
+      ],
+      "intercept_Hz": 111.11142267951948,
+      "slope_mm2_per_Hz": 0.08587608933691998
+    }
+  ],
+  "central_window_residual_Hz": 0.372862039385609,
+  "residual_over_linear_detuning": 0.0810569650838279,
+  "median_relative_phase_over_pi_112_to_115_Hz": -0.5012648709754097,
+  "relative_phase_112_to_115_range_over_pi": [
+    -0.506440929778641,
+    -0.49955102039389665
+  ]
+}

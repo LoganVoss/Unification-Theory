@@ -1,0 +1,63 @@
+{
+  "tensor_checks": {
+    "einstein_components_zero": 16,
+    "maxwell_divergences_zero": 4,
+    "scalar_wave_residual_zero": true,
+    "dF_zero": true,
+    "ricci_scalar": "-12/L^2",
+    "projected_ricci_analytic": "kappa*(h^2+(z/L)^2*|E/e|^2)"
+  },
+  "affine_and_optics_checks": {
+    "symmetric_basis_dimension": 10,
+    "maxwell_variation_rank": 3,
+    "maxwell_variation_squared_rank": 1,
+    "maxwell_variation_cubed_zero": true,
+    "affine_determinant": "Lambda^10",
+    "flat_wave_spectator_Maxwell_components": 4,
+    "full_period_wave_return_signs": [
+      1,
+      -1
+    ]
+  },
+  "AdS_source_test": {
+    "units": "dimensionless, kappa=1",
+    "depth_squared": [
+      0.36,
+      1.96,
+      1.0
+    ],
+    "noise_bound": 0.002,
+    "fixed_rng_seed": 607311,
+    "samples": 521,
+    "singular_values": [
+      2.346545540327208,
+      0.6818533765924235
+    ],
+    "scalar_flux_bound": 0.0029,
+    "scalar_sampled_error": 0.0027984802991937174,
+    "em_intensity_bound": 0.0025,
+    "em_sampled_error": 0.002407736605719968,
+    "third_depth_bound": 0.004,
+    "largest_heldout_residual": 0.003559557879178721,
+    "smallest_injected_residual": 0.021088397425711974,
+    "injection": "0.04*d^2",
+    "coherent_scalar_max_error": 3.3306690738754696e-16,
+    "coherent_em_max_error": 4.440892098500626e-16
+  },
+  "archived_stripe": {
+    "trace_sha256": "29159ee27635893cd8eaefca8bc5227610fb2a9485614073c6cae2043663fddc",
+    "parameter_sha256": "0dd9c160eac13a1658309c9dfc08cced2cb42fa6adab522c878d74b924eef726",
+    "trace_source": "data/model_stripe.csv",
+    "constants_source": "data/model_summary.json",
+    "provenance": "archived synthetic finite-stripe model, time fixed by original clock",
+    "Q": 1.5996851486045958,
+    "nu": 1.225,
+    "lambda_value": 1,
+    "time_samples": 3401,
+    "window_count": 161,
+    "window_width": 5.129130863003742,
+    "carrier_max_abs_error": 2.2839672375596365e-09,
+    "probe_max_abs_error": 1.203176280828444e-09,
+    "max_recovered_window_probe": 0.3396792244949856
+  }
+}

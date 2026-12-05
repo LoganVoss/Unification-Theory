@@ -1,0 +1,23 @@
+\section{Two routes from links to geometry}
+\label{sec:continuum}
+The original bond compares two complex carrier coordinates $z_i,z_j$. Put $m=(z_i+z_j)/2$, $d=z_j-z_i$ and
+\[
+ V_{ij}=\frac{|d|^2}{2h^2}(c_0^2+\lambda |m|^2).
+\]
+Differentiation in the two real components gives $F_i=C_m d/h^2-\lambda |d|^2m/(2h^2)$ and $F_j=-C_m d/h^2-\lambda |d|^2m/(2h^2)$, where $C_m=c_0^2+\lambda |m|^2$. Their difference measures stiffness. Their sum measures recoil. Oppositely rotating components give a uniform co-rotating solution $U=Ae^{i\nu t}+Be^{-i\nu t}$. Their interference makes $C=c_0^2+\lambda|U|^2$ oscillate at $2\nu$. Circular motion with $B=0$ eliminates that beat.
+
+Prepare periodic graphs with active bonds along the three axes and an optional finite list of diagonal directions $r$. Give each bond an independent inertial amplitude with square $s_r$ on the prepared homogeneous carrier. The linear probe equation contains the second moment $K_s^{ij}=\sum_r W_r r^ir^j$, $W_r=s_r C$. Positive axial stiffness gives $K_s>0$. The density of the kinetic operator is $D=\operatorname{diag}(-1,K_s)$, so $g_{\rm wave}=\sqrt{\det K_s}\,D^{-1}$ has Lorentzian signature. It supplies the wave equation $(\Box_g-\nu^2/\sqrt{\det K_s})u=0$. At constant $W_r$, the spatial squared symbol is
+\[
+ \frac4{h^2}\sum_r W_r\sin^2(h r\!\cdot\! k/2)
+ = k^TK_sk - \frac{h^2}{12}\sum_r W_r(r\!\cdot\! k)^4 + O(h^4|k|^6).
+\]
+For a torus of side $L$ introduce the two quantities
+\[ f_r(s)=W_r(t,x+sr/2)[u(t,x+sr)-u(t,x)],\qquad M_4=\sup_{x,t}\sum_r\sup_{|s|\le h}|f_r^{(4)}(s)| .\] The symmetric difference has pointwise truncation at most $h^2 M_4/12$. For matching sampled initial data define $2E_h=\|\dot e\|_h^2+\nu^2\|e\|_h^2+\sum_r\|\sqrt{W_r}D^+_re\|_h^2$ on the error $e$, using the volume-weighted discrete norm. Summation by parts gives
+\[
+ \sup_{0\le t\le T}\sqrt{2E_h(t)}
+ \le \frac{L^{3/2} M_4 h^2}{12}T\exp\!\left[\frac T2\sup|\dot C/C|\right].
+\]
+The cubic dimension belongs to the prepared network. Bounded-range diagonals preserve the cubic ball-growth exponent. The same original law supports a chain. A three-dimensional phase selected from unstructured initial conditions would be a further dynamical result. \prior{geometry}{Derivation and spatial-refinement records}.
+
+\paragraph{Two different metric measurements.}
+The normalized kinetic density determines the wave metric, including its scale. The metric density in the next section instead measures a response to curvature. Equality of these tensors is a testable additional assertion. On the axial branch $K_s=C I$, the line element is $-C^{3/2}dt^2+C^{1/2}d\mathbf x^2$. At a strict beat minimum its comoving-normalized null curvature is negative. Matter with positive kinetic terms has nonnegative null stress, which makes the distinction decisive even in the continuum limit. A second test is whether spatial shear itself can propagate.

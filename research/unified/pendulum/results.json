@@ -1,0 +1,228 @@
+{
+  "source_doi": "10.17632/7yd2ntbh3w.1",
+  "source_sha256": "1e998d549726528d36a0de81f7e93b8756b10b53d18b2bbeaf08194fb22b8564",
+  "trial_rows": 38827,
+  "dt_s": 0.002,
+  "analysis_s": [
+    6.0,
+    70.0
+  ],
+  "nonoverlapping_intervals_per_trial": 256,
+  "parameters": {
+    "mass_kg": 0.116,
+    "com_radius_m": 0.0715,
+    "com_inertia_kg_m2": 0.000245,
+    "hinge_radius_m": 0.1719
+  },
+  "effective_inertia_trial1_kg_m2": 0.00030553075355723054,
+  "effective_inertia_resampling_interval": [
+    0.00030160002701261145,
+    0.00031123269598843875
+  ],
+  "results": [
+    {
+      "trial": 1,
+      "lab": {
+        "no_work_rms_J": 0.06513703966242936,
+        "work_error_rms_J": 0.009071645402077397,
+        "normalized_error": 0.13927015180749558,
+        "pearson": 0.9945130772277203,
+        "observed_gain_count": 128,
+        "observed_loss_count": 128,
+        "min_energy_increment_J": -0.24521905294025828,
+        "max_energy_increment_J": 0.21222754819108186
+      },
+      "relative": {
+        "no_work_rms_J": 0.10864026418727274,
+        "work_error_rms_J": 0.008314626593566687,
+        "normalized_error": 0.07653356382891371,
+        "pearson": 0.9990113542080192,
+        "observed_gain_count": 122,
+        "observed_loss_count": 134,
+        "min_energy_increment_J": -0.4663961502039268,
+        "max_energy_increment_J": 0.4368069015664306
+      },
+      "shift_025_lab_error": 4.46004296732395,
+      "shift_025_relative_error": 2.5860464952308018,
+      "lab_block_resampling_interval": [
+        0.12383547137008659,
+        0.16204271353368646
+      ],
+      "relative_block_resampling_interval": [
+        0.06588884911536394,
+        0.09080645470262844
+      ],
+      "trial1_effective_lab": {
+        "no_work_rms_J": 0.06886484670288336,
+        "work_error_rms_J": 0.0022326222424983145,
+        "normalized_error": 0.032420347236536216,
+        "pearson": 0.999535541541544,
+        "observed_gain_count": 129,
+        "observed_loss_count": 127,
+        "min_energy_increment_J": -0.26818025368834797,
+        "max_energy_increment_J": 0.20537952708669777
+      },
+      "trial1_effective_relative": {
+        "no_work_rms_J": 0.11519168065330364,
+        "work_error_rms_J": 0.0023276206938689223,
+        "normalized_error": 0.02020649998913066,
+        "pearson": 0.999813746224417,
+        "observed_gain_count": 123,
+        "observed_loss_count": 133,
+        "min_energy_increment_J": -0.4902739220406615,
+        "max_energy_increment_J": 0.46630401902858454
+      },
+      "upper_translation_only_error": 1.9876675587442947,
+      "marker_angle_sd_95th_deg": [
+        0.4600526773358689,
+        0.556491892156386
+      ],
+      "component_tolerance_corner_ranges": [
+        [
+          0.10913167393455685,
+          0.17041108511432582
+        ],
+        [
+          0.061347628055646364,
+          0.09201433943791323
+        ]
+      ]
+    },
+    {
+      "trial": 2,
+      "lab": {
+        "no_work_rms_J": 0.0769036824752359,
+        "work_error_rms_J": 0.01017649708747254,
+        "normalized_error": 0.13232782566360876,
+        "pearson": 0.9950535092780963,
+        "observed_gain_count": 122,
+        "observed_loss_count": 134,
+        "min_energy_increment_J": -0.2643422943525,
+        "max_energy_increment_J": 0.29277844455668617
+      },
+      "relative": {
+        "no_work_rms_J": 0.10111568148935261,
+        "work_error_rms_J": 0.008273373942150455,
+        "normalized_error": 0.08182087901985444,
+        "pearson": 0.9989034543778198,
+        "observed_gain_count": 122,
+        "observed_loss_count": 134,
+        "min_energy_increment_J": -0.3863865110811199,
+        "max_energy_increment_J": 0.5874448075859622
+      },
+      "shift_025_lab_error": 3.6292639616849693,
+      "shift_025_relative_error": 2.780699450686087,
+      "lab_block_resampling_interval": [
+        0.11852553969769418,
+        0.1462981440303057
+      ],
+      "relative_block_resampling_interval": [
+        0.07027582978332,
+        0.09794777372044741
+      ],
+      "trial1_effective_lab": {
+        "no_work_rms_J": 0.08092410784586866,
+        "work_error_rms_J": 0.00284676982773809,
+        "normalized_error": 0.03517826644638657,
+        "pearson": 0.9994295697824078,
+        "observed_gain_count": 118,
+        "observed_loss_count": 138,
+        "min_energy_increment_J": -0.28865130811938555,
+        "max_energy_increment_J": 0.31715232123194176
+      },
+      "trial1_effective_relative": {
+        "no_work_rms_J": 0.10788124616681125,
+        "work_error_rms_J": 0.0033258403028283345,
+        "normalized_error": 0.030828716028045856,
+        "pearson": 0.9995470024852456,
+        "observed_gain_count": 123,
+        "observed_loss_count": 133,
+        "min_energy_increment_J": -0.4037080523395955,
+        "max_energy_increment_J": 0.6236567347639913
+      },
+      "upper_translation_only_error": 1.9303682130770696,
+      "marker_angle_sd_95th_deg": [
+        0.4580202307145897,
+        0.5593106525572817
+      ],
+      "component_tolerance_corner_ranges": [
+        [
+          0.1042693102652372,
+          0.16138217069814434
+        ],
+        [
+          0.06652551979003023,
+          0.0977158461550574
+        ]
+      ]
+    },
+    {
+      "trial": 3,
+      "lab": {
+        "no_work_rms_J": 0.06464936396023475,
+        "work_error_rms_J": 0.00876333739794739,
+        "normalized_error": 0.1355517960445464,
+        "pearson": 0.9934678123447799,
+        "observed_gain_count": 118,
+        "observed_loss_count": 138,
+        "min_energy_increment_J": -0.2821195287105795,
+        "max_energy_increment_J": 0.30612900108860097
+      },
+      "relative": {
+        "no_work_rms_J": 0.08952315039177569,
+        "work_error_rms_J": 0.006813847413914553,
+        "normalized_error": 0.07611268575888419,
+        "pearson": 0.9989475332871675,
+        "observed_gain_count": 121,
+        "observed_loss_count": 135,
+        "min_energy_increment_J": -0.3394707505580652,
+        "max_energy_increment_J": 0.38804687647791425
+      },
+      "shift_025_lab_error": 4.6158782287871,
+      "shift_025_relative_error": 2.928747669660736,
+      "lab_block_resampling_interval": [
+        0.10012205856261645,
+        0.17835187814984627
+      ],
+      "relative_block_resampling_interval": [
+        0.06794657078663527,
+        0.08781949712378179
+      ],
+      "trial1_effective_lab": {
+        "no_work_rms_J": 0.06661856244647615,
+        "work_error_rms_J": 0.002880730733669272,
+        "normalized_error": 0.04324216296296935,
+        "pearson": 0.9991072795273325,
+        "observed_gain_count": 118,
+        "observed_loss_count": 138,
+        "min_energy_increment_J": -0.3061387680474965,
+        "max_energy_increment_J": 0.32971101833811306
+      },
+      "trial1_effective_relative": {
+        "no_work_rms_J": 0.09538071658010615,
+        "work_error_rms_J": 0.002858234542461716,
+        "normalized_error": 0.029966587009872255,
+        "pearson": 0.9995820338533745,
+        "observed_gain_count": 121,
+        "observed_loss_count": 135,
+        "min_energy_increment_J": -0.3566119381573439,
+        "max_energy_increment_J": 0.4099740899233462
+      },
+      "upper_translation_only_error": 1.9339555862674058,
+      "marker_angle_sd_95th_deg": [
+        0.4621514425779114,
+        0.6495155562050949
+      ],
+      "component_tolerance_corner_ranges": [
+        [
+          0.10771153462000352,
+          0.16429948440428446
+        ],
+        [
+          0.06074798528793475,
+          0.09211726385202136
+        ]
+      ]
+    }
+  ]
+}

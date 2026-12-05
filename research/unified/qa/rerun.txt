@@ -1,0 +1,59 @@
+Independent reproduction of the six integrated-edition physics analyses
+=======================================================================
+
+All eight released analysis scripts were copied outside the repository. All
+generated results were removed from that copy. The analyses then ran on the
+copied scripts, with the physical data read from the two original archives:
+
+Zhang et al., source data DOI 10.6084/m9.figshare.28714484.v1
+  data.xlsx, 108,928,277 bytes, 41 ZIP members passing CRC
+  SHA-256 a0bee883c8883904b8a7f88375d27239aec4fcecf424dc4dafce8d9ffea118fa
+  MD5 002e91e0b60c230a49ac98a2dd98b4f6, identical to Figshare metadata
+Myers et al., source data DOI 10.17632/7yd2ntbh3w.1
+  tracking archive, 7,362,421 bytes, 28 ZIP members passing CRC
+  SHA-256 1e998d549726528d36a0de81f7e93b8756b10b53d18b2bbeaf08194fb22b8564
+
+All 11 CSVs (2,568 data rows), seven JSON results, and six PNGs were
+byte-identical to the release under test. All parsed numeric fields and
+all six decoded pixel arrays also agreed exactly. The eight copied script
+files remained identical to their staged sources.
+
+Affine. Reproduced 96 equilibrium rows for 48 input matrices under two
+coupling laws, four Maxwell amplitudes, six driven shear frequencies and
+100 scalar-to-transverse-traceless projection trials. Largest raw Ward
+defect 8.79134e-14; largest difference between the two Maxwell evaluations
+1.11022e-14; weak-field response order estimated from the two smallest
+amplitudes 1.99927349.
+
+Bridge. Verified all 16 Einstein component identities, the four Maxwell
+divergences, the scalar equation and closure of F. In the null Maxwell
+example the first two ranks are 3 and 1, and the third power vanishes.
+All 521 synthetic source samples obey the 0.004 third-depth bound; all
+521 quadratic-depth distortions violate it. The archived 3,401-sample
+stripe trace yields 161 overlapping windows; maximum energy discrepancies
+are 2.28397e-9 for the carrier and 1.20318e-9 for the probe.
+
+Foundations and mechanical controls. Repeated the 24 Gaussian overlaps,
+400 constitutive samples, four two-boson coherence phases, two propagated
+ray endpoints, and 301 sampled polarization angles. Repeated 16 signed
+synthetic preparations across four force laws. The recoil-deleted loop
+returns -0.29484 work units. The conservative loop residuals are below
+4e-17 in magnitude.
+
+Physical MEMS. Independently reconstructed signed time-domain phasors in
+400 adjacent 1 ms blocks per run, on two channels and two drives. The
+independent implementation and numeric summary accompany this report.
+The conditional current error at 20 mV is 4.4663% for the calibrated linear
+law and 643.559% for the pure quartic law transferred from 5 mV. This is a retrospective
+cross-drive comparison on previously published acquisitions.
+The autonomous held-out prediction has 11.339% amplitude and 150.251%
+complex error for the linear model, or 11.749% and 63.579% with Duffing
+terms fitted at 5 mV.
+
+Physical pendulum. Recomputed from original NPY tracking angle arrays using
+independent fourth-degree local polynomial fits, Cartesian work/energy
+equations, and 256 nonoverlapping 250 ms intervals per trial. Independently
+recovered all four energy and work columns of the 768-interval table within
+1.53e-9 J. Lab-frame relative RMS errors were 13.9270%, 13.2328%, 13.5552%
+for trials 1, 2, 3, and moving-hinge errors were 7.6534%, 8.1821%, 7.6113%.
+These observations test mechanical work accounting for this apparatus.

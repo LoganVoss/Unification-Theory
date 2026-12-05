@@ -1,0 +1,9 @@
+# Three hardware double-pendulum records
+
+Myers, Tempelman, Petrushenko and Khasawneh describe the experimental apparatus, tracking, encoder validation, and component metrology in [HardwareX 8, e00138 (2020)](https://doi.org/10.1016/j.ohx.2020.e00138). Appendix Table 6 supplies the mass, centroidal inertia and center separation of the bare lower bar and the top-to-bottom pivot separation. It reports these values separately from the bearing, tape and tracker contributions. Upper and lower links are RB0 and RB1 in the author's archive loader.
+
+The article lists the repository identifier `10.17632/z4hvxjgtbz.2`. The actual file used here is `Video_Tracking_Data.zip` in the authors' [registered Mendeley release 10.17632/7yd2ntbh3w.1](https://doi.org/10.17632/7yd2ntbh3w.1), file ID `91cc2fa5-2640-404b-8696-05f0aede2f88`. That record declares [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These results are a new analysis of the published tracking outputs. Each paired angle record has 38,827 sampled times through 77.652 s. Degrees were converted to radians, retaining the distributed unwrapped angles. The analyzed timestamp rate is 500 Hz.
+
+The exact input has SHA-256 `1e998d549726528d36a0de81f7e93b8756b10b53d18b2bbeaf08194fb22b8564`. The numerical code downloads it to memory if `--source` is omitted. A local copy can be provided with `python check.py --source /path/to/Video_Tracking_Data.zip --out /path/to/results`. Both paths verify the same checksum. The deposited files here are window-level derived measurements, model predictions, parameter sensitivities and summary statistics. The raw video, source archive and apparatus CAD are available from the original deposit as applicable.
+
+The three sessions belong to one experimental setup. No hardware was operated for this reanalysis. No trajectory from these runs is evidence for a quartic coupling or for the emergence of gravitational dynamics.

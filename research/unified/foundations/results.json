@@ -1,0 +1,21 @@
+{
+  "gaussian_fidelity_max_abs": 1.0880185641326534e-14,
+  "product_constitutive_inverse_max_abs": 2.220446049250313e-16,
+  "action_I_gradient_fit": [
+    -0.25000000000000006,
+    0.13999999999999987,
+    0.024999999999999994
+  ],
+  "tomography_points": 400,
+  "quantum_population_abs_error": 0.0,
+  "quantum_coherence_abs_error": 2.0014830212433605e-16,
+  "ray_return_max_abs": [
+    4.440892098500626e-16,
+    1.3322676295501878e-15
+  ],
+  "metaplectic_end_sign": [
+    1,
+    -1
+  ],
+  "active_polarization_max_abs": 4.440892098500626e-16
+}

@@ -1,0 +1,41 @@
+\section{Measured hinge work in a double pendulum}
+\label{sec:measuredhinge}
+Two simultaneously tracked links permit a physical positive control for detecting energy exchange. Myers and colleagues deposited the angles of both links in three bench-top releases. Each archive record contains 38,827 paired samples at 0.002 s intervals. We used its timestamps; the instrument description gives a 1,000-frame/s camera rate. The study below uses published camera tracks and component metrology. The model supplies the pin force; the apparatus has no force sensor at that pin. \href{https://doi.org/10.1016/j.ohx.2020.e00138}{Myers et al., HardwareX (2020)}, \href{https://doi.org/10.17632/7yd2ntbh3w.1}{Mendeley tracking release}.
+
+With angles $\theta_i$ measured from downward vertical define $e_i=(\sin\theta_i,-\cos\theta_i)$, $t_i=\partial e_i/\partial\theta_i$, pivot position $p=L e_1$, lower-bar center $c=p+d e_2$, and gravity vector $g=(0,-9.80665)\;\mathrm{m\,s^{-2}}$. Appendix Table 6 gives $L=0.1719\pm0.0003$ m, bare lower-bar $m=0.116\pm0.002$ kg, $d=0.0715\pm0.0004$ m, and centroidal inertia $I_c=(2.45\pm0.05)\,10^{-4}\;\mathrm{kg\,m^2}$. With $I_p=I_c+md^2$, the lower-bar laboratory energy and ideal-pin prediction are
+\begin{align*}
+ E&=\tfrac12m|\dot c|^2+\tfrac12 I_c\dot\theta_2^2-mg\cdot c, &
+ \widehat\alpha_2&=md\,(g-\ddot p)\cdot t_2/I_p,\\
+ \widehat F&=m[\ddot p+d(\widehat\alpha_2t_2-\dot\theta_2^2 e_2)-g], &
+ \widehat W&=\int\widehat F\cdot\dot p\,dt .
+\end{align*}
+The torque equation about the translating hinge supplies $\widehat\alpha_2$ using upper-link acceleration and lower-link angle. The power at an ideal pin is $F\cdot\dot p$. This tests the lower energy change without feeding a measured lower angular acceleration into the work predictor. If the hinge also applies a couple $M$, its power includes $M\dot\theta_2$ and the torque equation gains $M$. Bearing friction, attached parts and tracking errors can therefore enter the residual.
+
+A second check removes the measured translational energy of the moving hinge. In the translating, nonrotating hinge frame,
+\[
+ E_{\rm rel}=\tfrac12 I_p\dot\theta_2^2-mdg\cdot e_2,\qquad
+ W_{\rm rel}=-md\int \dot\theta_2\,\ddot p\cdot t_2\,dt .
+\]
+In this frame the predictor measures work by the inertial force. Signed increments were computed on 256 disjoint 0.25 s intervals per run from 6 to 70 s, after manual positioning and before the quiet tail. A centered fourth-degree, 31-sample Savitzky--Golay polynomial supplied velocities and upper acceleration, followed by trapezoidal work integration. This is a retrospective analysis of the deposited angle traces.
+
+\begin{center}\small
+\begin{tabular}{crrrrr}\toprule
+Run & RMS $\Delta E$ (J) & RMS error (J) & Pin error & Shifted error & Hinge-frame error\\\midrule
+1 & 0.06514 & 0.00907 & 0.139 & 4.460 & 0.077\\
+2 & 0.07690 & 0.01018 & 0.132 & 3.629 & 0.082\\
+3 & 0.06465 & 0.00876 & 0.136 & 4.616 & 0.076\\\bottomrule
+\end{tabular}
+\end{center}
+The last three columns normalize RMS error by RMS observed increment in the corresponding frame. Zero work gives 1.000. The shifted control advances upper-link inputs by 0.25 s only in the work calculation. A predictor using only the hinge's translational kinetic and gravitational energy gives errors of 1.99, 1.93 and 1.93 in the laboratory frame. The recorded lower-bar energy both rises and falls in all runs; individual quarter-second changes range from $-0.282$ to $+0.306$ J across the three records.
+
+
+\subsection{Sensitivity to inertia, timing and video differentiation}
+A one-parameter calibration makes the systematic discrepancy testable on different releases. In run 1, regress $W_{\rm rel}-\Delta E_{\rm rel}$ on $\Delta(\dot\theta_2^2)/2$ through the origin. Add its slope to $I_c$, keep the published $m,d,L$ and apply the new value to both laboratory energy and force. The effective inertia is $3.0553\times10^{-4}\;\mathrm{kg\,m^2}$, 24.7\% above the bare-bar value. This exceeds the component's stated tolerance. It absorbs errors of the idealized rigid-assembly and tracking model; the fitted value has no independent status as an inertia measurement. The laboratory-frame normalized error becomes 0.0324 on the fitting run and 0.0352 and 0.0432 on the other runs. These are held-out releases for this parameter fit. The common acquisition setup and retrospective choice of analysis remain shared.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.92\linewidth]{research/unified/pendulum/measured_work.png}
+\caption{Bare-component calibration applied to measured double-pendulum trajectories. Each point compares a lower-bar energy increment with simultaneous model-predicted hinge work over 0.25 s. The diagonal denotes ideal agreement. Shifting the upper trajectory degrades the work prediction on every release.}\end{figure}
+
+At the primary horizon, varying the differentiator across 21, 31, 41 and 51 samples gives laboratory errors between 0.129 and 0.143 across all three runs. Recomputing all 16 corners of the tabulated $m,d,I_c,L$ tolerances gives 0.104--0.170. These are sensitivity ranges. Resampling full 2 s groups of paired intervals within each record gives descriptive 95\% ranges of [0.124, 0.162], [0.119, 0.146] and [0.100, 0.178] for the primary bare-component laboratory errors. The same block calculation gives $[3.016,3.112]\times10^{-4}\;\mathrm{kg\,m^2}$ for the run-1 effective inertia. Adjacent blocks in a decaying time series can remain correlated. The three releases do not establish a between-apparatus confidence interval. The archived across-marker angular spread has 95th percentiles up to $0.47^\circ$ for the upper link and $0.65^\circ$ for the lower link. It omits systematic angle errors.
+
+The measured apparatus demonstrates that a calibrated moving-joint work signal can resolve energy exchange and that synchronization matters. The force and energy estimates share measured velocities, and the geometry is that of a pin joint. This dataset contains no implementation of a midpoint quartic spring, metric-curvature readout or gravitational backreaction. The accompanying code verifies the source checksum, records every interval, and repeats the timing, parameter and smoothing controls.

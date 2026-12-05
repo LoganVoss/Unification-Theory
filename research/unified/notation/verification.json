@@ -1,0 +1,39 @@
+{
+  "source_crop_native_coordinates": [
+    922,
+    301,
+    1218,
+    513
+  ],
+  "grayscale_pixel_sha256": "5ffac576d0c09205950d13fb6a2efffc09ec95ba201dca18d04e1a4a1b5036ee",
+  "glyph": "U+E000 or standard LV ligature",
+  "normalized_cap_baseline_source_y": 493,
+  "units_per_em": 1000,
+  "glyph_width_em": 1.184,
+  "contours_per_letter": [
+    2,
+    1
+  ],
+  "native_silhouette_iou": 0.9909579667644184,
+  "native_boundary_distance_px_median": 0.0,
+  "native_boundary_distance_px_95th": 0.0,
+  "all_high_contrast_pixels_in_selection_gates_captured": 0.9991517036618125,
+  "local_high_contrast_chalk_support_in_outline": 0.9992929864253394,
+  "interletter_min_center_distance_px": 6.0,
+  "mask_pixel_bounds": [
+    [
+      926,
+      307,
+      1078,
+      510
+    ],
+    [
+      1051,
+      305,
+      1214,
+      492
+    ]
+  ],
+  "vector_pdf_to_native_silhouette_iou": 0.9948623853211009,
+  "typed_LV_to_single_glyph_iou": 1.0
+}

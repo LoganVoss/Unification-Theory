@@ -1,0 +1,84 @@
+\section{Which source energies does a measured geometry determine?}
+\label{sec:unified-source-inverse}
+
+Theorem~\ref{th:fiber} gives a concrete question for a mixed source. Can the same curved spacetime distinguish two fields that carry energy together? The answer depends on where the curvature is sampled and how the source is prepared.
+
+\subsection{Curvature at two depths separates electromagnetic and scalar flux}
+
+Use Einstein gravity with $\kappa=8\pi G>0$, $\Lambda=-3/L^2$, Maxwell Lagrangian $-F^2/(4e^2)$ and one canonical massless scalar. On $z>0$ take
+\begin{align}
+ g&=\frac{L^2}{z^2}\left[-2\,du\,dv+dx^2+dz^2+H\,du^2\right],\qquad
+ F=du\wedge(E_1(u)dx+E_2(u)dz),\nonumber\\
+ \phi'&=h(u),\qquad \mathbf p=\mathbf E/e,\qquad
+ H=\kappa h^2z^2-\frac{\kappa\|\mathbf p\|^2}{2L^2}z^4 .
+ \label{eq:unified-ads}
+\end{align}
+These are exact local solutions for arbitrary smooth profiles. Each source preparation includes its gravitational response. The background belongs to the class of anti-de Sitter waves studied by \href{https://doi.org/10.1088/0264-9381/15/3/019}{Podolsk\'y}. In four dimensions the conformal factor cancels in $\sqrt{-g}F^{ab}$. Both Maxwell equations hold. The raised scalar gradient has only a $v$ component independent of $v$, giving $\Box_g\phi=0$. Both sources have null stress. The only nonzero component of $G+\Lambda g$ is
+\[
+ (G+\Lambda g)_{uu}
+ =-\tfrac12(H_{xx}+H_{zz}-2H_z/z)
+ =\kappa[h^2+(z/L)^2\|\mathbf p\|^2] .
+\]
+The spatial operator in parentheses maps $z^2$ to $-2$ and $z^4$ to $4z^2$. The scalar curvature is $R=-12/L^2$. The verification constructs the connection, all sixteen Einstein components, Maxwell divergences and scalar equation directly from the fields.
+
+\paragraph{A regular affine branch.}
+The earlier scalar determinant construction used $\Lambda>0$. Here the auxiliary-metric formulation admits local elimination of the metric at negative $\Lambda$. At fixed scalar gradient and two-form $F$, its trace-reversed algebraic equation is
+\[
+ R_{ab}=\Lambda g_{ab}+\kappa\phi_a\phi_b+
+ \frac{\kappa}{e^2}\left(F_{ac}g^{cd}F_{bd}-\tfrac14 F^2g_{ab}\right).
+\]
+Write its differential in the ten metric directions as $\Lambda{\bf1}+N$. At a null field choose a coframe with $F=n\wedge p$, $n$ null and $p$ transverse. A Lorentz boost sending $n$ to $t n$ sends $F$ to $tF$. Covariance conjugates $N$ by the boost on symmetric tensors, while its quadratic dependence on $F$ multiplies it by $t^2$. Hence $N$ raises boost weight by two. Symmetric rank-two tensors have weights from $-2$ to $2$, so $N^3=0$. The case $F=0$ is immediate. Consequently
+\[
+ \det(\Lambda{\bf1}+N)=\Lambda^{10},\qquad
+ (\Lambda{\bf1}+N)^{-1}=\Lambda^{-1}{\bf1}-\Lambda^{-2}N+\Lambda^{-3}N^2 .
+\]
+The scalar-gradient term is fixed in this variation. Metric and inverse metric density are locally interchangeable on a nondegenerate Lorentzian branch. The implicit function theorem therefore gives a local solution for the metric in terms of symmetric affine Ricci and matter at every finite-amplitude null configuration of this family. Direct differentiation in a normalized coframe gives ranks $3,1,0$ for $N,N^2,N^3$ at nonzero $F$. Equation~\eqref{eq:unified-ads} is a continuum solution. Convergence of discrete extrema to this branch requires a separate estimate.
+
+\paragraph{The observation and its inverse.}
+Choose the null vector $k=\partial_u+(H/2)\partial_v$ with $du(k)=1$ relative to the common source label. A local geodesic bundle with this initial tangent measures $R(k,k)$ through the trace of its calibrated optical tidal matrix. Each depth uses a new initial tangent. Depth and relative tangent scale require calibration. For example, the norm of the anchored translation generator $\partial_x$ is $L/z$. Put $d=(z/L)^2$ and $y=R(k,k)/\kappa$. Then
+\[
+ y(d)=S+dP,\qquad S=h^2,\qquad P=\|\mathbf p\|^2 .
+\]
+These are contributions to a specified null stress projection. For $0<d_1<d_2$, subtraction yields
+\[
+ \widehat P=\frac{y_2-y_1}{d_2-d_1},\qquad
+ \widehat S=\frac{d_2y_1-d_1y_2}{d_2-d_1}.
+\]
+With $|\delta y_i|\le\epsilon$ and exact depths,
+$|\delta P|\le2\epsilon/(d_2-d_1)$ and
+$|\delta S|\le(d_1+d_2)\epsilon/(d_2-d_1)$. Both bounds are attained by opposite signed errors. At one depth all nonnegative pairs on the same response line are indistinguishable. Uncontrolled transverse variation of the sources invalidates the inverse. A common unknown instrument offset is exactly degenerate with $S$.
+
+At a third depth $d_3$ between the first two, put $v=(d_3-d_1)/(d_2-d_1)$. A valid run with bounded errors must satisfy $|y_3-(1-v)y_1-vy_2|\le2\epsilon$. Exceeding this threshold rejects the linear dependence on squared depth together with the declared calibration and error model.
+
+\paragraph{What a signed reference resolves.}
+Two passive readings omit the polarization and sign of $h$. At one fixed depth apply independently identified coherent Maxwell increments $\mathbf p\mapsto\mathbf p\pm r_j$. The difference of the two $y$ values is $4d\,r_j^T\mathbf p$. A spanning reference matrix $R$ recovers $\mathbf p$ with error at most $\|R^\dagger\|_2\|\delta y^+-\delta y^-\|_2/(4d)$. Every electromagnetic preparation gives identical data for $h$ and $-h$. A scalar derivative reference $h\mapsto h\pm s$, $s\ne0$, gives $y^+-y^-=4sh$, resolving the sign and amplitude even with a common offset. A baseline then estimates the offset. The additive constant in $\phi$ remains invisible. Several equally normalized hidden scalars retain an orthogonal-rotation ambiguity under passive and electromagnetic-only observations. The signed preparations are physically labeled, separate exact solutions.
+
+At $d_1=0.36,d_2=1.96,d_3=1$ and $\epsilon=0.002$, the largest errors in $S,P$ across 521 synthetic events were 0.002799 and 0.002408, within 0.0029 and 0.0025. The largest third-depth residual was 0.003560. Adding the distortion $0.04d^2$ to every readout gave a smallest absolute residual of 0.02109, exceeding 0.004 at every event. We prepared $h=0.6\,dC_{\rm harm}/du$ from the archived harmonic beat $C_{\rm harm}=1+|A e^{i(9/20)u}+B e^{-2iu}|^2$. This prescribes null-boundary data. A physical conversion of carrier motion into scalar flux would require a transducer model.
+
+\subsection{The reciprocal stripe's energy from two intensity records}
+
+In the archived stripe use complex carrier $X$ and alternating probe $W$, with $C=c+\lambda|X|^2$, $M=\lambda|W|^2$, $D=C-c$, $c=c_0^2$ and $Q=4/a^2$. The exact equations are $\ddot X=-(\nu^2+QM)X$ and $\ddot W=-(\nu^2+QC)W$. Assign the interaction energy to the probe as in the archival energy ledger. Differentiating squared moduli gives
+\[
+ E_X=\frac{\ddot D}{4\lambda}+\frac{(\nu^2+QM/2)D}{\lambda},\qquad
+ E_{W+\mathrm{int}}=\frac{\ddot M}{4\lambda}+\frac{(\nu^2+QC)M}{\lambda}.
+\]
+Here $E_X=(|\dot X|^2+\nu^2|X|^2)/2$ and $E_{W+\mathrm{int}}=(|\dot W|^2+(\nu^2+QC)|W|^2)/2$. The exchange obeys $dE_X=-QM\,dC/(2\lambda)$. Both energies and the exchanged work are invariant under independent constant phase rotations of $X,W$. At one event fixed intensities alone allow arbitrarily large kinetic energies through the unobserved velocities.
+
+\paragraph{A stable window observable.}
+Choose nonnegative $w$ on a window of duration $T$ with $w=w'=0$ at both ends and $\int w=1$. Two integrations by parts give the window means from the displayed equations by replacing $\int w\ddot D$ and $\int w\ddot M$ by $\int w''D$ and $\int w''M$. Only a known window needs differentiation. For $w=[1-\cos(2\pi t/T)]/T$, $\|w''\|_1=8\pi/T^2$. Suppose $|\delta C|\le\epsilon_C$, $|\delta M|\le\epsilon_M$, $0\le D\le D_*$ and $0\le M\le M_*$. Expanding the product of the measured intensities bounds the carrier error by
+\[
+ |\delta\langle E_X\rangle_w|\le\frac1\lambda\left[
+ \left(\frac{2\pi}{T^2}+\nu^2+\frac{QM_*}{2}\right)\epsilon_C
+ +\frac{Q}{2}(D_*+\epsilon_C)\epsilon_M\right].
+\]
+This is a continuous readout-error bound with calibrated time and parameters. Sample quadrature contributes a separate error. The $T^{-2}$ term quantifies the cost of approaching an instantaneous kinetic-energy measurement.
+
+Using only the archived displacements to form $C,M$, we compared the reconstructed means with the separately stored energy columns. No coefficient was fitted. On 161 overlapping two-beat windows of the 3,401-sample simulated trajectory, the largest absolute discrepancies were below $2.29\times10^{-9}$ for the carrier and $1.21\times10^{-9}$ for the probe including its interaction energy. The windows check numerical consistency on one trajectory. Application to experimental signals requires the original Hamiltonian time scale and calibrated stiffness and intensity. \href{https://github.com/LoganVoss/The-Unified-Field-of-Reality/blob/b6a52811e73cb010f94cf8279a7af2cbd8f25a93/data/model_stripe.csv}{Archived trajectory and energy ledger}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{research/unified/bridge/figures/source_identifiability.png}
+\caption{Two calibrated depths recover a simulated scalar flux and Maxwell intensity. A distortion violates the third-depth consistency bound. The weak-window estimator reads energy from the archived mechanical stripe. The two systems obey different microscopic actions.}
+\end{figure}
+
+\paragraph{Which time is being read?}
+A fixed-null-frequency Maxwell spectator on a prescribed plane wave can measure the wave lift in Section~\ref{sec:fields}. Perturbing the background Maxwell source itself also introduces a term linear in $F_0\delta F$ in Einstein's equation. A coupled perturbation must account for it. Along a null ray the metric proper time is zero. In Eq.~\eqref{eq:unified-ads}, a timelike detector held at fixed $x,z$ with $dv=du$ and $H<2$ registers $d\tau=(L/z)\sqrt{2-H}\,du$. Clocks at different depths therefore require registration before their curvature readings can be compared.

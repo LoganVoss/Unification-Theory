@@ -1,0 +1,53 @@
+\section{The Einstein equations, their accuracy and a clock}
+\label{sec:common}
+\subsection{From the stationarity law to field equations}
+Let $P=\sqrt{-g}\,g^{-1}$ and $q=\sqrt{-g}$. Eliminate the electromagnetic auxiliary field in Section~\ref{sec:microaffine} and keep $P$ for variation. The continuum action density is
+\[
+ \frac{1}{2\kappa}P^{ab}R_{(ab)}(\Gamma)-\frac{\Lambda}{\kappa}q
+ -\frac12\sum_A P^{ab}\partial_a\phi_A\partial_b\phi_A-qV
+ -\frac{P^{ac}P^{bd}F_{ab}F_{cd}}{4e^2 q}.
+\]
+Symmetric-connection variation, integration by parts and contraction give $\nabla^\Gamma_\rho P^{ab}=0$. In four dimensions this determines the Levi-Civita connection of $g$ uniquely. Variation of $g$ and the matter fields yields
+\begin{align*}
+ G_{ab}+\Lambda g_{ab}&=\kappa\left[\sum_A\partial_a\phi_A\partial_b\phi_A
+ -g_{ab}\!\left(\tfrac12\sum_A(\partial\phi_A)^2+V\right)
+ +\frac{F_{ac}F_b{}^{c}-g_{ab}F^2/4}{e^2}\right],\\
+ \Box_g\phi_A&=\partial_A V,\qquad \nabla_a F^{ab}=0,\qquad dF=0 .
+\end{align*}
+These equations vary a full tensor at every point. No plane-wave profile has entered the derivation. The four chart directions, signed current form, nondegenerate branch and common matter contractions are supplied by the construction. Diffeomorphism invariance of the continuum action gives covariant conservation of the full matter stress on solutions.
+
+\paragraph{A finite-spacing bound.}
+For one scalar at $V=0,F=0$, centered chart derivatives give an exact finite-mesh equation $R^h-\kappa(D\phi)(D\phi)^T=\Lambda g$. Discrete metricity solves $\Gamma_h=B(P)DP$ at each site. Here $B(P)$ converts a density derivative $U_i$ into the corresponding metric derivative $q[\mathrm{tr}(P^{-1}U_i)P^{-1}/2-P^{-1}U_iP^{-1}]$, then applies the Christoffel formula. For smooth stationary interpolants and a uniformly bounded inverse, use max-component norms, $M_j(f)=\max_{|\alpha|=j}\|\partial^\alpha f\|_\infty$ and set
+\begin{align*}
+ b&=\|B(P)\|,\quad b_1=\max_i\|\partial_iB(P)\|,\quad
+ e_0=bM_3(P)/6,\quad e_1=[b_1M_3(P)+bM_4(P)]/6,\\
+ s&=M_3(\phi)/6,\quad u=M_1(\phi),\quad \Gamma=B(P)\partial P.
+\end{align*}
+At every interior stencil the trace-reversed residual obeys
+\begin{align*}
+ \|R[g]-\Lambda g-\kappa\,d\phi\,d\phi^T\|_\infty
+ \le h^2\{8[e_1+M_3(\Gamma)/6]+32(2\|\Gamma\|_\infty+h^2e_0)e_0
+             +\kappa(2u+h^2s)s\}.
+\end{align*}
+Taylor's centered-difference bound gives errors $h^2 e_0$ for $\Gamma_h$ and $h^2 e_1$ for its first derivative as an interpolated expression. The two Ricci contractions contain at most eight derivative and 32 quadratic contributions per component. Applying the product bound to the scalar gradient completes the estimate. The $h^2$ terms involve fourth metric derivatives and remember the lattice axes. This is a consistency result on smooth stationary sequences. The size of its coefficients can grow near a singular density. General existence and stability for arbitrary discrete initial data are open. A manufactured anisotropic solution with a sheared coordinate system gives finest observed order 2.0004. \prior{affine}{Full stencil, stationary examples and tables}.
+
+\subsection{Independently constituted matter and an internal clock}
+The scalar has an independent canonical phase space. The gauge field lives on links, has Gauss constraints and carries measurable plaquette flux. After gauge reduction their common continuum characteristic is $g^{ab}k_a k_b=0$ on this engineered branch. For a frozen centered stencil, $\widetilde k_i=\sin(hk_i)/h$ for each component. Thus
+\[
+ |g^{ab}(\widetilde k_a\widetilde k_b-k_a k_b)|
+ \le \frac{h^2}{3}\|g^{-1}\|_2 |k|_2^4 .
+\]
+This bound follows by expanding the difference of the two quadratic forms and using $|\widetilde k-k|\le h^2|k|^3/6$. It concerns the long-wave branch. Scalar mass affects packet velocities at finite frequency.
+
+A separate matter construction starts with speeds $v_s=\sqrt C$ and $v_A=e^{b/2}$ and a positive locking potential $K(b-\log C)^2/2$ for a homogeneous degree of freedom. On a nonnegative energy budget $E_*$ excluding a conserved rotor energy,
+\[
+ |v_A/v_s-1|\le \exp\!\sqrt{E_*/(2K)}-1 .
+\]
+The inequality follows by dropping positive terms in the Hamiltonian. At $K=0$ an independently prepared gauge speed can differ by order one under refinement. On the affine branch the two fields share a metric by constitutive design. In the locking model a specified finite coupling bounds how far they can depart. \prior{matter}{Hamiltonian, two-clock comparisons and finite-locking controls}.
+
+Let a complex massive scalar $\Phi=\mathcal A e^{i\theta}$ with $m>0$ provide a clock on the affine geometry. Where $\mathcal A>0$ and $|\Box_g\mathcal A|/(m^2\mathcal A)\le\varepsilon<1$, the real Klein--Gordon equation gives $-(\nabla\theta)^2=m^2-\Box_g\mathcal A/\mathcal A$. On a future-directed phase-gradient trajectory, $-d\theta/d\tau=\sqrt{m^2-\Box_g\mathcal A/\mathcal A}$ after fixing orientation. Hence
+\[
+ \left|\frac{-\Delta\theta}{m\Delta\tau}-1\right|\le
+ \frac{\varepsilon}{1+\sqrt{1-\varepsilon}} .
+\]
+The observer counts unwrapped phase cycles in rest-frequency units. The definition uses no laboratory time. A homogeneous test clock on $a(t)=e^{Ht}$ saturates the bound since its amplitude decays as $e^{-3Ht/2}$ and its proper frequency is $\sqrt{m^2-9H^2/4}$. The construction requires a timelike gradient, known rest mass and controlled amplitude variation. The elapsed time on a null ray vanishes.
